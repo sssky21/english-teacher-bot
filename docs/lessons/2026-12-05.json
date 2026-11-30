@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-05",
+  "type": "news",
+  "topic": "immigration",
+  "videoId": "f2vtpD3z2PA",
+  "title": "South Bay activist seeks to reframe immigration debate through an Indigenous lens",
+  "channel": "KPIX | CBS NEWS BAY AREA",
+  "seconds": 326,
+  "title_ko": "'이민자'가 아닌 '원주민'으로: 이민 논쟁을 다시 보려는 사우스베이 활동가",
+  "summary_ko": "세 살 때 부모와 함께 멕시코 국경을 넘어 미국에 온 활동가 플로르 마르티네스는 '이민자가 아니라 원주민(Indigenous, not immigrant)'이라는 캠페인을 벌이고 있습니다. 이민 논쟁의 틀을 바꾸려는 시도입니다. 트럼프 등 정치인들의 반이민 발언 영상과 그녀의 성장 과정, 그리고 '이민자'라는 단어에 이미 부정적인 의미가 너무 많이 붙었다는 홍보학 교수의 분석이 함께 소개됩니다. 끝에서는 캘리포니아 법무장관이 '혼합 체류 신분 가정'의 공공주택 거주를 막는 연방 규정을 두고 소송을 냈다는 소식을 전합니다.",
+  "level": "C1",
+  "wordCount": 830,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 7.46,
+      "speaker": "Anchor",
+      "en": "Right now at 5:30 on this Thanksgiving, an effort to reframe the immigration debate through an Indigenous lens.",
+      "ko": "추수감사절 5시 30분 뉴스, 이민 논쟁을 원주민의 시각으로 새롭게 바라보려는 움직임을 전해 드립니다."
+    },
+    {
+      "start": 7.05,
+      "end": 14.05,
+      "speaker": "Anchor",
+      "en": "Immigration has been one of the signature issues of Donald Trump's three political campaigns and two presidencies.",
+      "ko": "이민 문제는 도널드 트럼프의 세 번의 선거 운동과 두 번의 임기 내내 그를 대표하는 이슈 중 하나였습니다."
+    },
+    {
+      "start": 13.65,
+      "end": 23.05,
+      "speaker": "Anchor",
+      "en": "It is the thorny question of what to do with the estimated 10 to 15 million people living in the United States illegally.",
+      "ko": "미국에 불법으로 거주하는 것으로 추산되는 1천만에서 1천5백만 명을 어떻게 할 것인가 하는 까다로운 문제입니다."
+    },
+    {
+      "start": 22.65,
+      "end": 32.05,
+      "speaker": "Anchor",
+      "en": "A young woman in the South Bay who has often found herself on the receiving end of that hurtful rhetoric is trying to reframe the discussion about immigration and immigrants.",
+      "ko": "그런 상처 주는 발언의 표적이 되곤 했던 사우스베이의 한 젊은 여성이 이민과 이민자에 대한 논의의 틀을 바꾸려 하고 있습니다."
+    },
+    {
+      "start": 31.65,
+      "end": 39.45,
+      "speaker": "Anchor",
+      "en": "She's calling her efforts Indigenous, not immigrant. David Devon Feeley has her story.",
+      "ko": "그녀는 자신의 활동을 '이민자가 아닌 원주민'이라고 부릅니다. 데이비드 데본 필리 기자가 그녀의 이야기를 전합니다."
+    },
+    {
+      "start": 41.15,
+      "end": 43.75,
+      "speaker": "Donald Trump",
+      "en": "We're going to build the wall. We have no choice.",
+      "ko": "우리는 장벽을 세울 겁니다. 다른 선택지가 없어요."
+    },
+    {
+      "start": 43.35,
+      "end": 49.45,
+      "speaker": "Donald Trump",
+      "en": "They're bringing drugs. They're bringing crime. They're rapists.",
+      "ko": "그들은 마약을 들여옵니다. 범죄를 들여옵니다. 그들은 강간범입니다."
+    },
+    {
+      "start": 49.55,
+      "end": 53.65,
+      "speaker": "Donald Trump",
+      "en": "They're going to pay for the wall and they're going to enjoy it, okay?",
+      "ko": "그들이 장벽 비용을 낼 거고, 기꺼이 즐기면서 낼 겁니다, 아시겠죠?"
+    },
+    {
+      "start": 53.25,
+      "end": 60.65,
+      "speaker": "Crowd",
+      "en": "Build that wall. Build that wall. Build that wall. Build that wall.",
+      "ko": "장벽을 세워라! 장벽을 세워라! 장벽을 세워라! 장벽을 세워라!"
+    },
+    {
+      "start": 63.15,
+      "end": 72.35,
+      "speaker": "Flor Martinez",
+      "en": "We are not immigrants. We're actually the Indigenous people of the Americas. Our roots run deeper than borders.",
+      "ko": "우리는 이민자가 아니에요. 사실 우리는 아메리카 대륙의 원주민이에요. 우리의 뿌리는 국경보다 더 깊습니다."
+    },
+    {
+      "start": 74.85,
+      "end": 83.75,
+      "speaker": "Reporter",
+      "en": "Flor Martinez was barely out of diapers when she crossed the Mexico border into the United States with her parents.",
+      "ko": "플로르 마르티네스는 기저귀를 갓 뗐을 무렵 부모와 함께 멕시코 국경을 넘어 미국에 왔습니다."
+    },
+    {
+      "start": 85.75,
+      "end": 92.55,
+      "speaker": "Flor Martinez",
+      "en": "When I first came, when I was 3 years old, I don't really remember much of it.",
+      "ko": "처음 왔을 때가 세 살이었는데, 사실 기억나는 건 별로 없어요."
+    },
+    {
+      "start": 92.15,
+      "end": 98.55,
+      "speaker": "Flor Martinez",
+      "en": "I know we came into LA first and then we migrated over to the Bay Area.",
+      "ko": "처음엔 LA로 왔다가 그다음에 베이 에어리어로 옮겨 왔다는 건 알아요."
+    },
+    {
+      "start": 98.15,
+      "end": 101.85,
+      "speaker": "Reporter",
+      "en": "She grew up longing to belong in a country",
+      "ko": "그녀는 한 나라에 소속되기를 갈망하며 자랐지만,"
+    },
+    {
+      "start": 101.45,
+      "end": 106.45,
+      "speaker": "Politician (archival)",
+      "en": "We are a nation of immigrants, but we are also a nation of laws.",
+      "ko": "우리는 이민자의 나라이지만, 동시에 법치의 나라이기도 합니다."
+    },
+    {
+      "start": 106.05,
+      "end": 109.45,
+      "speaker": "Reporter",
+      "en": "But more often than not, it treated her like an outsider.",
+      "ko": "그 나라는 대개 그녀를 이방인처럼 대했습니다."
+    },
+    {
+      "start": 109.05,
+      "end": 115.15,
+      "speaker": "Politician (archival)",
+      "en": "The presence of so many illegal immigrants makes a mockery of all those who are trying to immigrate legally.",
+      "ko": "이토록 많은 불법 이민자의 존재는 합법적으로 이민하려는 모든 사람들을 우롱하는 것입니다."
+    },
+    {
+      "start": 114.75,
+      "end": 116.05,
+      "speaker": "Reporter",
+      "en": "An intruder.",
+      "ko": "침입자처럼,"
+    },
+    {
+      "start": 115.65,
+      "end": 118.85,
+      "speaker": "Politician (archival)",
+      "en": "It is wrong and ultimately self-defeating.",
+      "ko": "그것은 잘못된 일이며 결국 스스로를 해치는 일입니다."
+    },
+    {
+      "start": 118.45,
+      "end": 120.05,
+      "speaker": "Reporter",
+      "en": "An uninvited...",
+      "ko": "초대받지 않은..."
+    },
+    {
+      "start": 119.65,
+      "end": 123.04,
+      "speaker": "Donald Trump",
+      "en": "They're poisoning the blood of our country. That's what they've done.",
+      "ko": "그들은 우리나라의 피를 오염시키고 있습니다. 그게 그들이 한 짓이에요."
+    },
+    {
+      "start": 122.64,
+      "end": 125.14,
+      "speaker": "Reporter",
+      "en": "...and equally unwelcome guest.",
+      "ko": "...그리고 똑같이 환영받지 못하는 손님처럼요."
+    },
+    {
+      "start": 124.74,
+      "end": 127.84,
+      "speaker": "Donald Trump",
+      "en": "I said, I'll use the word 'animal' because that's what they are.",
+      "ko": "내가 말했죠, '동물'이라는 단어를 쓰겠다고요. 그들이 바로 그런 존재니까요."
+    },
+    {
+      "start": 127.44,
+      "end": 130.54,
+      "speaker": "Flor Martinez",
+      "en": "It wasn't easy growing up undocumented.",
+      "ko": "서류 미비자로 자라는 건 쉽지 않았어요."
+    },
+    {
+      "start": 130.14,
+      "end": 138.34,
+      "speaker": "Flor Martinez",
+      "en": "I know we had to stay in the shadows. I remember being afraid to go to school, that our parents would get detained.",
+      "ko": "우리는 숨어 지내야 했어요. 학교에 가는 게 무서웠던 기억이 나요. 그사이 부모님이 붙잡혀 갈까 봐서요."
+    },
+    {
+      "start": 138.14,
+      "end": 143.14,
+      "speaker": "Reporter",
+      "en": "But Flor's activism wouldn't flourish in las sombras, the shadows.",
+      "ko": "하지만 플로르의 활동은 '라스 솜브라스', 즉 그늘 속에서는 꽃피울 수 없었습니다."
+    },
+    {
+      "start": 142.74,
+      "end": 154.94,
+      "speaker": "Flor Martinez",
+      "en": "Who loses? Farmworker families that work the land. This war started almost 500 years ago. We are not immigrants. We are Indigenous people. Be proud of your roots and where you're coming from.",
+      "ko": "누가 손해를 보나요? 땅을 일구는 농장 노동자 가족들이에요. 이 전쟁은 거의 500년 전에 시작됐어요. 우리는 이민자가 아니에요. 우리는 원주민이에요. 여러분의 뿌리와 출신을 자랑스러워하세요."
+    },
+    {
+      "start": 154.54,
+      "end": 163.74,
+      "speaker": "Reporter",
+      "en": "To an ever-expanding online audience, she has become a fierce and fearless advocate for immigrant rights, the environment, and cultural pride.",
+      "ko": "계속 늘어나는 온라인 팔로워들에게 그녀는 이민자 권리와 환경, 문화적 자긍심을 위해 맹렬하고 거침없이 목소리를 내는 옹호자가 되었습니다."
+    },
+    {
+      "start": 163.34,
+      "end": 170.04,
+      "speaker": "Flor Martinez",
+      "en": "Now my activism is more radical. Like, why are we asking permission to be on land we were already on?",
+      "ko": "지금 제 활동은 더 급진적이에요. 그러니까, 우리가 원래 살던 땅에 있겠다고 왜 허락을 구해야 하죠?"
+    },
+    {
+      "start": 169.64,
+      "end": 173.74,
+      "speaker": "Flor Martinez",
+      "en": "No one is illegal on stolen land.",
+      "ko": "빼앗긴 땅에서 불법인 사람은 아무도 없어요."
+    },
+    {
+      "start": 179.34,
+      "end": 183.84,
+      "speaker": "Reporter",
+      "en": "That is the heart of her latest campaign, Indigenous not immigrant.",
+      "ko": "그것이 그녀의 최신 캠페인, '이민자가 아닌 원주민'의 핵심입니다."
+    },
+    {
+      "start": 183.44,
+      "end": 185.24,
+      "speaker": "Flor Martinez",
+      "en": "We're already here.",
+      "ko": "우리는 이미 여기 있어요."
+    },
+    {
+      "start": 184.84,
+      "end": 191.84,
+      "speaker": "Reporter",
+      "en": "A radical reframing of the immigration debate and her stab at reclaiming a place in her adoptive home,",
+      "ko": "이민 논쟁의 틀을 급진적으로 바꾸는 시도이자, 그녀가 제2의 고향에서 자기 자리를 되찾으려는 도전입니다."
+    },
+    {
+      "start": 191.44,
+      "end": 194.04,
+      "speaker": "Flor Martinez",
+      "en": "We're here fighting for our basic human rights.",
+      "ko": "우리는 기본적인 인권을 위해 여기서 싸우고 있어요."
+    },
+    {
+      "start": 193.64,
+      "end": 197.64,
+      "speaker": "Reporter",
+      "en": "which has become more and more hostile to people like herself.",
+      "ko": "그 고향은 그녀 같은 사람들에게 점점 더 적대적으로 변해 왔습니다."
+    },
+    {
+      "start": 197.24,
+      "end": 203.24,
+      "speaker": "Flor Martinez",
+      "en": "The truth isn't supposed to be comfortable, because the truth is as ugly as it sounds.",
+      "ko": "진실이 편할 리가 없죠. 진실은 들리는 그대로 추하니까요."
+    },
+    {
+      "start": 202.84,
+      "end": 208.34,
+      "speaker": "Flor Martinez",
+      "en": "Again, this country was founded on genocide, and there is nothing pretty about that.",
+      "ko": "다시 말하지만, 이 나라는 집단 학살 위에 세워졌고, 거기엔 아름다운 구석이 전혀 없어요."
+    },
+    {
+      "start": 207.94,
+      "end": 212.74,
+      "speaker": "Reporter",
+      "en": "You might be asking yourself at this point, do words really matter that much?",
+      "ko": "이쯤에서 이렇게 생각하실지도 모르겠습니다. 단어가 정말 그렇게 중요할까?"
+    },
+    {
+      "start": 212.34,
+      "end": 224.32,
+      "speaker": "Reporter",
+      "en": "Is the term Indigenous truly different or better than immigrant, or is it just a distinction without any real difference?",
+      "ko": "'원주민'이라는 말이 '이민자'와 정말 다르거나 더 나은 걸까요, 아니면 실질적 차이는 없는 말장난에 불과할까요?"
+    },
+    {
+      "start": 226.34,
+      "end": 234.04,
+      "speaker": "Prof. Sean Fletcher",
+      "en": "Immigrant has turned into a dog whistle that signals danger, illegal, threatening.",
+      "ko": "'이민자'라는 말은 위험하다, 불법이다, 위협적이다라는 신호를 은근히 보내는 '개 호루라기'가 돼 버렸습니다."
+    },
+    {
+      "start": 233.64,
+      "end": 241.04,
+      "speaker": "Reporter",
+      "en": "San Jose State University public relations professor Sean Fletcher says that words have power.",
+      "ko": "새너제이 주립대학교 홍보학과 숀 플레처 교수는 단어에는 힘이 있다고 말합니다."
+    },
+    {
+      "start": 240.64,
+      "end": 245.84,
+      "speaker": "Reporter",
+      "en": "They can shift the narrative, change how a group is perceived, or more importantly, how they perceive themselves.",
+      "ko": "단어는 서사를 바꾸고, 어떤 집단이 어떻게 인식되는지, 더 중요하게는 그들이 스스로를 어떻게 인식하는지를 바꿀 수 있다는 겁니다."
+    },
+    {
+      "start": 245.44,
+      "end": 252.94,
+      "speaker": "Reporter",
+      "en": "And he says the rhetoric around the word immigrant has rendered it radioactive.",
+      "ko": "그리고 그는 '이민자'라는 단어를 둘러싼 발언들 때문에 그 단어가 아무도 손대고 싶지 않은 말이 되어 버렸다고 말합니다."
+    },
+    {
+      "start": 252.54,
+      "end": 256.94,
+      "speaker": "Prof. Sean Fletcher",
+      "en": "It is actively being used as a divisive term.",
+      "ko": "그 말은 적극적으로 분열을 조장하는 용어로 쓰이고 있어요."
+    },
+    {
+      "start": 256.54,
+      "end": 266.24,
+      "speaker": "Prof. Sean Fletcher",
+      "en": "So turning away from it to move towards a term like Indigenous, it is a more apt term. It is a more empowering term.",
+      "ko": "그러니 그 말에서 벗어나 '원주민' 같은 용어로 옮겨 가는 것, 그게 더 적절한 용어이고 더 힘을 실어 주는 용어입니다."
+    },
+    {
+      "start": 265.84,
+      "end": 273.64,
+      "speaker": "Reporter",
+      "en": "Flor says the work of activists is to agitate, to dare to dream, and sometimes to be provocative by design,",
+      "ko": "플로르는 활동가의 일이란 문제를 들쑤시고, 감히 꿈꾸고, 때로는 의도적으로 도발하는 것이라고 말합니다."
+    },
+    {
+      "start": 273.24,
+      "end": 280.04,
+      "speaker": "Reporter",
+      "en": "and then fight to meaningfully close the distance between the dream and present-day reality.",
+      "ko": "그리고 그 꿈과 지금의 현실 사이의 거리를 실질적으로 좁히기 위해 싸우는 것이라고요."
+    },
+    {
+      "start": 279.64,
+      "end": 288.74,
+      "speaker": "Reporter",
+      "en": "It is a lesson she says that she learned while fighting for legal status for so-called Dreamers like herself, young adults brought to the United States illegally as children.",
+      "ko": "그녀는 이 교훈을 자신과 같은 이른바 '드리머', 즉 어릴 때 불법으로 미국에 오게 된 청년들의 합법적 체류 자격을 위해 싸우면서 배웠다고 말합니다."
+    },
+    {
+      "start": 288.34,
+      "end": 294.94,
+      "speaker": "Flor Martinez",
+      "en": "I was able to see what a victory looks like when people come together and fight for a common goal.",
+      "ko": "사람들이 힘을 모아 공동의 목표를 위해 싸울 때 승리가 어떤 모습인지 볼 수 있었어요."
+    },
+    {
+      "start": 294.54,
+      "end": 299.74,
+      "speaker": "Reporter",
+      "en": "She is hoping for an equally improbable victory now:",
+      "ko": "그녀는 이제 그만큼이나 가능성이 희박한 또 하나의 승리를 바라고 있습니다."
+    },
+    {
+      "start": 299.34,
+      "end": 307.44,
+      "speaker": "Reporter",
+      "en": "snatch the dream of belonging from the gnashing nightmare jaws of a world where immigrants are unwelcome and unwanted.",
+      "ko": "이민자가 환영받지 못하고 원치 않는 존재가 되는 세상, 그 이를 갈며 물어뜯는 악몽 같은 아가리에서 소속의 꿈을 낚아채 오는 것입니다."
+    },
+    {
+      "start": 307.04,
+      "end": 313.14,
+      "speaker": "Flor Martinez",
+      "en": "Anyone could wear the truth on them. It's like a walking protest sign.",
+      "ko": "누구나 이 진실을 몸에 걸칠 수 있어요. 걸어 다니는 시위 피켓 같은 거죠."
+    },
+    {
+      "start": 312.74,
+      "end": 327.44,
+      "speaker": "Anchor",
+      "en": "This week, California Attorney General Rob Bonta sued the federal government over a new rule that would prohibit mixed-status families from living in public housing and receiving other federal housing assistance.",
+      "ko": "이번 주 롭 본타 캘리포니아주 법무장관은 혼합 체류 신분 가정이 공공주택에 살거나 기타 연방 주거 지원을 받지 못하게 하는 새 규정을 두고 연방 정부를 상대로 소송을 제기했습니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "reframe ~ through a(n) ... lens",
+      "category": "metaphor",
+      "meaning_ko": "~을 …의 관점으로 새롭게 바라보다",
+      "explanation_ko": "reframe은 '틀(frame)을 다시 짜다', lens는 '렌즈', 즉 '관점'이라는 뜻입니다. 뉴스나 학술 글에서 '새로운 시각으로 접근한다'는 뜻으로 아주 자주 씁니다.",
+      "example_en": "The film reframes the war through a child's lens.",
+      "example_ko": "그 영화는 전쟁을 아이의 시선으로 새롭게 그려 낸다.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "signature issue",
+      "category": "news_jargon",
+      "meaning_ko": "(정치인을) 대표하는 핵심 이슈",
+      "explanation_ko": "signature는 '서명'처럼 그 사람을 상징하는 것을 말합니다. signature dish(대표 요리)와 같은 쓰임으로, 정치 기사에서 자주 나옵니다.",
+      "example_en": "Healthcare was her signature issue in the campaign.",
+      "example_ko": "의료 문제는 그 선거에서 그녀의 대표 공약이었다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "thorny question",
+      "category": "metaphor",
+      "meaning_ko": "까다롭고 골치 아픈 문제",
+      "explanation_ko": "thorny는 '가시가 많은'이라는 뜻입니다. 건드리면 찔리는 가시처럼 다루기 어렵고 논란이 많은 문제를 가리킵니다. thorny issue라고도 합니다.",
+      "example_en": "Who pays for it is still a thorny question.",
+      "example_ko": "비용을 누가 낼지는 여전히 골치 아픈 문제다.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "on the receiving end (of)",
+      "category": "idiom",
+      "meaning_ko": "(부정적인 것을) 당하는 쪽에 있는",
+      "explanation_ko": "비난, 공격, 차별처럼 안 좋은 것을 받는 입장이라는 뜻입니다. 주로 부정적인 일에 씁니다.",
+      "example_en": "I've been on the receiving end of his jokes for years.",
+      "example_ko": "나는 몇 년째 그 사람 농담의 희생양이었다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "Build the wall",
+      "category": "cultural",
+      "meaning_ko": "(멕시코 국경에) 장벽을 세우자",
+      "explanation_ko": "트럼프가 2016년 대선 때부터 내건 대표 구호로, 미국-멕시코 국경에 장벽을 세우고 비용은 멕시코가 내게 하겠다는 공약입니다. 유세장에서 지지자들이 'Build that wall!'을 연호하던 장면이 유명합니다.",
+      "example_en": "The crowd started chanting 'Build the wall!'",
+      "example_ko": "군중이 '장벽을 세워라!'를 외치기 시작했다.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "Our roots run deeper than borders",
+      "category": "metaphor",
+      "meaning_ko": "우리 뿌리는 국경보다 깊다(국경이 생기기 전부터 이 땅에 살았다)",
+      "explanation_ko": "'roots run deep'은 뿌리가 깊다, 즉 오랜 역사와 유대가 있다는 관용 표현입니다. 국경이라는 인위적인 선보다 조상 대대로 이어진 연결이 먼저라는 주장을 담고 있습니다.",
+      "example_en": "Our family's roots run deep in this town.",
+      "example_ko": "우리 집안은 이 마을에 뿌리가 깊다.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "barely out of diapers",
+      "category": "idiom",
+      "meaning_ko": "기저귀를 갓 뗀, 아주 어린",
+      "explanation_ko": "'겨우 기저귀를 벗어난'이라는 말로, 아주 어린 나이를 과장해서 표현합니다. 비슷한 표현으로 barely out of high school(고등학교를 갓 졸업한)이 있습니다.",
+      "example_en": "He started playing piano when he was barely out of diapers.",
+      "example_ko": "그는 기저귀를 갓 뗐을 때부터 피아노를 쳤다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "more often than not",
+      "category": "idiom",
+      "meaning_ko": "대개, 십중팔구",
+      "explanation_ko": "'그렇지 않은 경우보다 그런 경우가 더 많다'는 뜻으로 usually보다 조금 격식 있는 느낌입니다.",
+      "example_en": "More often than not, he's late.",
+      "example_ko": "그는 대개 늦는다.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "make a mockery of",
+      "category": "idiom",
+      "meaning_ko": "~을 웃음거리로 만들다, 무색하게 하다",
+      "explanation_ko": "제도나 원칙을 무의미하고 우스꽝스럽게 만든다는 뜻입니다. 정치 연설이나 비판 기사에서 자주 씁니다.",
+      "example_en": "The scandal made a mockery of the whole election.",
+      "example_ko": "그 스캔들 때문에 선거 전체가 웃음거리가 됐다.",
+      "sentence_no": 15
+    },
+    {
+      "phrase": "poisoning the blood (of our country)",
+      "category": "cultural",
+      "meaning_ko": "(이민자가) 나라의 피를 오염시킨다",
+      "explanation_ko": "트럼프가 2023년 유세에서 한 발언입니다. 나치 시대 인종주의 선전과 비슷하다는 거센 비판을 받았습니다. 뉴스에서는 혐오 발언의 사례로 인용되며, 일상에서 따라 하면 안 되는 표현입니다.",
+      "example_en": "Critics condemned the remark about immigrants 'poisoning the blood' of the nation.",
+      "example_ko": "비평가들은 이민자들이 나라의 '피를 오염시킨다'는 발언을 규탄했다.",
+      "sentence_no": 20
+    },
+    {
+      "phrase": "stay in the shadows",
+      "category": "metaphor",
+      "meaning_ko": "남의 눈에 띄지 않게 숨어 살다",
+      "explanation_ko": "서류 미비 이민자들이 추방될까 봐 드러나지 않게 사는 상황을 말할 때 자주 쓰는 표현입니다. 'live in the shadows', 'come out of the shadows(양지로 나오다)'도 이민 관련 뉴스에서 흔히 나옵니다.",
+      "example_en": "Millions of workers live in the shadows of the economy.",
+      "example_ko": "수백만 명의 노동자가 경제의 그늘 속에서 살아간다.",
+      "sentence_no": 24
+    },
+    {
+      "phrase": "No one is illegal on stolen land",
+      "category": "cultural",
+      "meaning_ko": "빼앗긴 땅 위에서 불법인 사람은 없다",
+      "explanation_ko": "이민자 권리 운동의 유명한 구호입니다. 미국 땅 자체가 원주민에게서 빼앗은 것이므로 누구를 '불법'이라 부를 자격이 없다는 주장입니다. 시위 피켓이나 티셔츠에 자주 등장합니다.",
+      "example_en": "Protesters held signs reading 'No one is illegal on stolen land.'",
+      "example_ko": "시위대는 '빼앗긴 땅에서 불법인 사람은 없다'라고 쓴 피켓을 들었다.",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "stab at",
+      "category": "idiom",
+      "meaning_ko": "~에 대한 시도, 도전",
+      "explanation_ko": "'take a stab at ~'은 '~을 한번 해 보다'라는 구어 표현입니다. 성공이 확실하지 않은 시도라는 뉘앙스가 있습니다.",
+      "example_en": "Let me take a stab at fixing it.",
+      "example_ko": "내가 한번 고쳐 볼게.",
+      "sentence_no": 31
+    },
+    {
+      "phrase": "adoptive home",
+      "category": "news_jargon",
+      "meaning_ko": "제2의 고향, 이주해 와서 정착한 나라",
+      "explanation_ko": "adoptive는 '입양한'이라는 뜻입니다. 태어난 곳은 아니지만 스스로 택해 정착한 곳을 말합니다. 'adopted home'이라고도 합니다.",
+      "example_en": "Paris became her adoptive home.",
+      "example_ko": "파리는 그녀의 제2의 고향이 되었다.",
+      "sentence_no": 31
+    },
+    {
+      "phrase": "a distinction without a difference",
+      "category": "idiom",
+      "meaning_ko": "이름만 다르고 실제 차이는 없는 구분",
+      "explanation_ko": "원래 논리학과 법률에서 쓰던 표현입니다. 말만 바꿨을 뿐 실질은 같다고 비판할 때 씁니다.",
+      "example_en": "Calling it a 'fee' instead of a 'tax' is a distinction without a difference.",
+      "example_ko": "그걸 '세금' 대신 '수수료'라고 부르는 건 이름만 바꾼 거다.",
+      "sentence_no": 37
+    },
+    {
+      "phrase": "dog whistle",
+      "category": "news_jargon",
+      "meaning_ko": "특정 집단만 알아듣게 숨겨 보내는 정치적 메시지",
+      "explanation_ko": "개만 들을 수 있는 고주파 호루라기에서 나온 말입니다. 겉으로는 중립적인 말이지만 지지층에게는 인종차별 같은 숨은 의미로 전달되는 표현을 가리킵니다. 미국 정치 뉴스에서 아주 자주 나옵니다.",
+      "example_en": "Critics called the slogan a racist dog whistle.",
+      "example_ko": "비평가들은 그 구호를 인종차별적인 숨은 신호라고 불렀다.",
+      "sentence_no": 38
+    },
+    {
+      "phrase": "render it radioactive",
+      "category": "metaphor",
+      "meaning_ko": "(그 말을) 아무도 건드리기 싫은 것으로 만들다",
+      "explanation_ko": "radioactive는 '방사능이 있는'이라는 뜻입니다. 정치에서는 너무 논란이 많고 위험해서 아무도 가까이하려 하지 않는 주제나 인물을 비유합니다.",
+      "example_en": "After the scandal, he became politically radioactive.",
+      "example_ko": "그 스캔들 이후 그는 정치적으로 아무도 가까이하지 않는 인물이 됐다.",
+      "sentence_no": 41
+    },
+    {
+      "phrase": "Dreamers",
+      "category": "cultural",
+      "meaning_ko": "어릴 때 불법으로 미국에 오게 된 청년들",
+      "explanation_ko": "이들에게 합법적 체류 자격을 주자는 법안 'DREAM Act'에서 나온 이름입니다. 오바마 정부의 DACA 프로그램으로 추방을 유예받았습니다.",
+      "example_en": "The program protects Dreamers from deportation.",
+      "example_ko": "그 프로그램은 드리머들을 추방으로부터 보호한다.",
+      "sentence_no": 46
+    },
+    {
+      "phrase": "wear ~ on (one's sleeve) / walking protest sign",
+      "category": "metaphor",
+      "meaning_ko": "메시지를 몸에 걸치다 / 걸어 다니는 시위 피켓",
+      "explanation_ko": "구호가 적힌 옷이나 굿즈를 입고 다니면 그 사람 자체가 움직이는 시위 피켓이 된다는 비유입니다.",
+      "example_en": "Her T-shirt was a walking protest sign.",
+      "example_ko": "그녀의 티셔츠는 걸어 다니는 시위 피켓이었다.",
+      "sentence_no": 51
+    },
+    {
+      "phrase": "mixed-status families",
+      "category": "news_jargon",
+      "meaning_ko": "구성원의 체류 신분이 서로 다른 가정",
+      "explanation_ko": "예를 들어 부모는 서류 미비자이고 자녀는 미국 시민권자인 가정을 말합니다. 미국 이민·복지 정책 뉴스의 단골 용어입니다.",
+      "example_en": "Mixed-status families fear being separated.",
+      "example_ko": "혼합 체류 신분 가정들은 이산가족이 될까 봐 두려워한다.",
+      "sentence_no": 52
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "We're going to build the wall",
+      "sounds_like": "위어 거나 빌(드) 더 월",
+      "tip_ko": "going to는 '거나(gonna)'로 줄여 말하고, build의 d는 거의 안 들리게 다음 단어 the로 넘어갑니다."
+    },
+    {
+      "phrase": "what to do with",
+      "sounds_like": "왓터 두 위드",
+      "tip_ko": "what과 to의 t가 겹쳐서 하나로 소리 나고, to는 '터'로 약하게 발음합니다. 문장의 강세는 do에 둡니다."
+    },
+    {
+      "phrase": "barely out of diapers",
+      "sounds_like": "베얼리 아우러(브) 다이퍼즈",
+      "tip_ko": "out of는 미국식으로 t가 부드러운 'ㄹ'로 바뀌어 '아우러'처럼 들립니다. of의 v는 거의 사라집니다."
+    },
+    {
+      "phrase": "It wasn't easy",
+      "sounds_like": "잇 워즌 이지",
+      "tip_ko": "wasn't의 t는 거의 소리 나지 않아 '워즌'처럼 들리고, 바로 easy로 이어집니다."
+    },
+    {
+      "phrase": "used as a divisive term",
+      "sounds_like": "유즈더저 디바이시브 텀",
+      "tip_ko": "used의 d가 as, a와 연음되어 '유즈더저'처럼 한 덩어리로 들립니다. 강세는 divisive의 '바이'에 줍니다."
+    },
+    {
+      "phrase": "Build that wall",
+      "sounds_like": "빌 댓 월",
+      "tip_ko": "구호라서 세 단어를 모두 또박또박 강하게 끊어 말합니다. build의 d는 that의 th 앞에서 거의 사라집니다."
+    }
+  ],
+  "createdAt": "2026-11-30T06:37:53.983Z"
+}

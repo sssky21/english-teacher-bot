@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-02",
+  "type": "drama",
+  "topic": "Inside Out",
+  "videoId": "0adjUjhjEFs",
+  "title": "Inside Out: Riley's First Day of School | Pixar Side by Side",
+  "channel": "Pixar",
+  "seconds": 238,
+  "title_ko": "인사이드 아웃: 라일리의 전학 첫날",
+  "summary_ko": "미네소타에서 이사 온 라일리가 새 학교에 처음 가는 날입니다. 머릿속 감정들(기쁨, 소심, 까칠, 버럭, 슬픔)이 쿨한 친구들을 분석하고 최악의 상황을 걱정합니다. 그러던 중 선생님이 라일리에게 반 친구들 앞에서 자기소개를 시킵니다. 고향의 하키 이야기를 하다가 슬픔이 기억을 건드리는 바람에 라일리는 교실에서 울음을 터뜨리고, 처음으로 '파란(슬픈) 핵심 기억'이 생깁니다.",
+  "level": "B1",
+  "wordCount": 517,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 1.83,
+      "speaker": "Mom",
+      "en": "So, the big day.",
+      "ko": "자, 드디어 그날이네."
+    },
+    {
+      "start": 1.43,
+      "end": 3.81,
+      "speaker": "Mom",
+      "en": "New school, new friends, huh?",
+      "ko": "새 학교, 새 친구들, 그치?"
+    },
+    {
+      "start": 3.41,
+      "end": 6.22,
+      "speaker": "Riley",
+      "en": "I know. I'm kind of nervous, but I'm mostly excited.",
+      "ko": "그러게요. 좀 떨리긴 하는데 그래도 설레는 게 더 커요."
+    },
+    {
+      "start": 5.82,
+      "end": 8.52,
+      "speaker": "Riley",
+      "en": "How do I look? You like my shirt?",
+      "ko": "나 어때요? 셔츠 괜찮아요?"
+    },
+    {
+      "start": 8.12,
+      "end": 9.32,
+      "speaker": "Mom",
+      "en": "Very cute.",
+      "ko": "아주 귀여워."
+    },
+    {
+      "start": 8.92,
+      "end": 10.19,
+      "speaker": "Mom",
+      "en": "Are you going to be OK?",
+      "ko": "괜찮겠어?"
+    },
+    {
+      "start": 9.79,
+      "end": 11.26,
+      "speaker": "Dad",
+      "en": "Do you want us to walk with you?",
+      "ko": "엄마 아빠가 같이 걸어가 줄까?"
+    },
+    {
+      "start": 10.86,
+      "end": 14.09,
+      "speaker": "Disgust / Joy",
+      "en": "Mom and Dad with us in public? No, thank you. — Yep.",
+      "ko": "사람들 앞에서 엄마 아빠랑 같이? 사양할게. — 그래."
+    },
+    {
+      "start": 13.69,
+      "end": 14.89,
+      "speaker": "Joy",
+      "en": "I'm on it.",
+      "ko": "내가 처리할게."
+    },
+    {
+      "start": 14.49,
+      "end": 17.47,
+      "speaker": "Riley",
+      "en": "Nope, I'm fine. Bye, Mom. Bye, Dad.",
+      "ko": "아뇨, 괜찮아요. 엄마 안녕, 아빠 안녕."
+    },
+    {
+      "start": 17.07,
+      "end": 24.34,
+      "speaker": "Dad",
+      "en": "Have a good day at school, Monkey.",
+      "ko": "학교 잘 다녀와, 우리 원숭이."
+    },
+    {
+      "start": 23.94,
+      "end": 25.96,
+      "speaker": "Mom",
+      "en": "Have a great day, sweetheart.",
+      "ko": "좋은 하루 보내, 우리 딸."
+    },
+    {
+      "start": 31.77,
+      "end": 33.57,
+      "speaker": "Fear",
+      "en": "Are you sure we want to do this?",
+      "ko": "진짜 이거 해도 되는 거 맞아?"
+    },
+    {
+      "start": 33.17,
+      "end": 34.37,
+      "speaker": "Joy",
+      "en": "In we go!",
+      "ko": "자, 들어가자!"
+    },
+    {
+      "start": 33.97,
+      "end": 36.92,
+      "speaker": "Fear",
+      "en": "OK! Going in! Yes.",
+      "ko": "알았어! 들어간다! 좋아."
+    },
+    {
+      "start": 41.34,
+      "end": 44.17,
+      "speaker": "Disgust",
+      "en": "OK, we got a group of cool girls, like, two o'clock.",
+      "ko": "좋아, 2시 방향에 잘나가는 여자애들 무리 발견."
+    },
+    {
+      "start": 43.77,
+      "end": 44.97,
+      "speaker": "Joy",
+      "en": "How do you know?",
+      "ko": "그걸 어떻게 알아?"
+    },
+    {
+      "start": 44.57,
+      "end": 46.51,
+      "speaker": "Disgust",
+      "en": "Double ears pierced, infinity scarf.",
+      "ko": "귀를 두 군데 뚫었고 인피니티 스카프까지 했잖아."
+    },
+    {
+      "start": 46.11,
+      "end": 48.55,
+      "speaker": "Joy / Disgust",
+      "en": "Whoa. Is she wearing eyeshadow? — Yeah.",
+      "ko": "우와. 쟤 아이섀도 한 거야? — 응."
+    },
+    {
+      "start": 48.15,
+      "end": 49.62,
+      "speaker": "Disgust",
+      "en": "We want to be friends with them.",
+      "ko": "우린 쟤네랑 친구가 돼야 해."
+    },
+    {
+      "start": 49.22,
+      "end": 50.59,
+      "speaker": "Joy",
+      "en": "Let's go talk to them!",
+      "ko": "가서 말 걸어 보자!"
+    },
+    {
+      "start": 50.19,
+      "end": 52.39,
+      "speaker": "Disgust",
+      "en": "Are you kidding? We're not talking to them.",
+      "ko": "장난해? 말은 안 걸 거야."
+    },
+    {
+      "start": 51.99,
+      "end": 53.73,
+      "speaker": "Disgust",
+      "en": "We want them to like us.",
+      "ko": "쟤네가 우릴 좋아하게 만들어야지."
+    },
+    {
+      "start": 53.33,
+      "end": 55.33,
+      "speaker": "Joy",
+      "en": "Oh, yeah. Wait, what?",
+      "ko": "아, 그렇지. 잠깐, 뭐라고?"
+    },
+    {
+      "start": 54.93,
+      "end": 57.03,
+      "speaker": "Fear",
+      "en": "Almost finished with the potential disasters.",
+      "ko": "일어날 수 있는 재앙 목록 거의 다 정리했어."
+    },
+    {
+      "start": 56.63,
+      "end": 62.62,
+      "speaker": "Fear",
+      "en": "Worst scenario is either quicksand, spontaneous combustion, or getting called on by the teacher.",
+      "ko": "최악의 시나리오는 늪에 빠지거나, 몸에서 갑자기 불이 나거나, 선생님한테 지목당하는 거야."
+    },
+    {
+      "start": 62.22,
+      "end": 63.82,
+      "speaker": "Fear",
+      "en": "So as long as none of those happen—",
+      "ko": "그러니까 그중에 아무 일도 안 일어나기만 하면—"
+    },
+    {
+      "start": 63.42,
+      "end": 66.7,
+      "speaker": "Teacher",
+      "en": "OK, everybody. We have a new student in class today.",
+      "ko": "자, 여러분. 오늘 우리 반에 새 친구가 왔어요."
+    },
+    {
+      "start": 66.3,
+      "end": 70.02,
+      "speaker": "Fear",
+      "en": "Are you kidding me? Out of the gate?! This is not happening!",
+      "ko": "장난해? 시작하자마자?! 이건 말도 안 돼!"
+    },
+    {
+      "start": 69.62,
+      "end": 72.94,
+      "speaker": "Teacher",
+      "en": "Riley, would you like to tell us something about yourself?",
+      "ko": "라일리, 자기소개 좀 해 줄래요?"
+    },
+    {
+      "start": 72.54,
+      "end": 75.06,
+      "speaker": "Fear",
+      "en": "Noooo! Pretend we can't speak English!",
+      "ko": "안 돼! 영어 못하는 척해!"
+    },
+    {
+      "start": 74.66,
+      "end": 77.44,
+      "speaker": "Joy",
+      "en": "Don't worry. I got this.",
+      "ko": "걱정 마. 나한테 맡겨."
+    },
+    {
+      "start": 77.04,
+      "end": 86.21,
+      "speaker": "Riley",
+      "en": "Uh, OK. My name is Riley Anderson. I'm from Minnesota. And now, I live here.",
+      "ko": "어, 네. 제 이름은 라일리 앤더슨이고, 미네소타에서 왔어요. 그리고 이제 여기 살아요."
+    },
+    {
+      "start": 85.81,
+      "end": 90.31,
+      "speaker": "Teacher",
+      "en": "And how about Minnesota? Can you tell us something about it?",
+      "ko": "미네소타는 어때요? 미네소타 얘기 좀 해 줄래요?"
+    },
+    {
+      "start": 89.91,
+      "end": 92.56,
+      "speaker": "Teacher",
+      "en": "Well, you certainly get a lot more snow than we do.",
+      "ko": "거긴 확실히 여기보다 눈이 훨씬 많이 오겠죠."
+    },
+    {
+      "start": 92.16,
+      "end": 97.26,
+      "speaker": "Joy",
+      "en": "She's hilarious.",
+      "ko": "선생님 진짜 웃기다."
+    },
+    {
+      "start": 96.86,
+      "end": 99.83,
+      "speaker": "Riley",
+      "en": "Yeah, it gets pretty cold.",
+      "ko": "네, 꽤 추워요."
+    },
+    {
+      "start": 99.43,
+      "end": 102.37,
+      "speaker": "Riley",
+      "en": "The lake freezes over, and that's when we play hockey.",
+      "ko": "호수가 꽁꽁 얼면 그때 하키를 해요."
+    },
+    {
+      "start": 101.97,
+      "end": 104.8,
+      "speaker": "Riley",
+      "en": "I'm on a great team. We're called the Prairie Dogs.",
+      "ko": "저는 아주 좋은 팀에 있어요. 팀 이름은 프레리 독스예요."
+    },
+    {
+      "start": 104.4,
+      "end": 108.13,
+      "speaker": "Riley",
+      "en": "My friend Meg plays forward. And my dad's the coach.",
+      "ko": "제 친구 멕은 공격수고, 우리 아빠가 코치예요."
+    },
+    {
+      "start": 107.73,
+      "end": 112.06,
+      "speaker": "Riley",
+      "en": "Pretty much everyone in my family skates. It's kind of a family tradition.",
+      "ko": "우리 가족은 거의 다 스케이트를 타요. 일종의 집안 전통이에요."
+    },
+    {
+      "start": 111.66,
+      "end": 113.87,
+      "speaker": "Riley",
+      "en": "We go out on the lake almost every weekend.",
+      "ko": "거의 주말마다 호수에 나가요."
+    },
+    {
+      "start": 116.41,
+      "end": 119.72,
+      "speaker": "Riley",
+      "en": "Or we did, 'til I moved away.",
+      "ko": "아니, 나갔었죠. 제가 이사 오기 전까지는."
+    },
+    {
+      "start": 119.32,
+      "end": 120.87,
+      "speaker": "Anger / Joy",
+      "en": "Hey, what gives? — Wait, what?",
+      "ko": "야, 이게 어떻게 된 거야? — 잠깐, 뭐야?"
+    },
+    {
+      "start": 120.47,
+      "end": 122.51,
+      "speaker": "Joy",
+      "en": "Hey! Sadness!",
+      "ko": "야! 슬픔!"
+    },
+    {
+      "start": 122.11,
+      "end": 125.1,
+      "speaker": "Joy / Sadness",
+      "en": "You touched a memory? We talked about this! — Oh, yeah.",
+      "ko": "기억을 건드렸어? 그러지 말자고 했잖아! — 아, 맞다."
+    },
+    {
+      "start": 124.7,
+      "end": 126.7,
+      "speaker": "Sadness",
+      "en": "I know. I'm sorry.",
+      "ko": "알아. 미안해."
+    },
+    {
+      "start": 126.3,
+      "end": 128.28,
+      "speaker": "Joy",
+      "en": "Get back in your circle.",
+      "ko": "네 동그라미 안으로 돌아가."
+    },
+    {
+      "start": 127.88,
+      "end": 129.36,
+      "speaker": "Disgust",
+      "en": "Ugh, what's going on?",
+      "ko": "으, 무슨 일이야?"
+    },
+    {
+      "start": 128.96,
+      "end": 130.16,
+      "speaker": "Anger",
+      "en": "Get out of there, Joy!",
+      "ko": "거기서 빼, 기쁨!"
+    },
+    {
+      "start": 129.76,
+      "end": 131.91,
+      "speaker": "Joy",
+      "en": "Why won't it eject?",
+      "ko": "왜 안 빠지는 거야?"
+    },
+    {
+      "start": 131.51,
+      "end": 134.37,
+      "speaker": "Riley",
+      "en": "We used to play tag and stuff.",
+      "ko": "예전엔 술래잡기 같은 것도 하고 놀았어요."
+    },
+    {
+      "start": 133.97,
+      "end": 136.1,
+      "speaker": "Disgust",
+      "en": "Cool kids whispering at three o'clock.",
+      "ko": "3시 방향, 잘나가는 애들이 수군거리고 있어."
+    },
+    {
+      "start": 135.7,
+      "end": 136.95,
+      "speaker": "Disgust",
+      "en": "Did you see that look?",
+      "ko": "저 표정 봤어?"
+    },
+    {
+      "start": 136.55,
+      "end": 138.61,
+      "speaker": "Fear",
+      "en": "Oh, no. They're judging us!",
+      "ko": "안 돼. 쟤네가 우릴 평가하고 있어!"
+    },
+    {
+      "start": 138.21,
+      "end": 142.43,
+      "speaker": "Fear / Joy",
+      "en": "Come on! Somebody help! Grab that! Everybody put—",
+      "ko": "제발! 누가 좀 도와줘! 그거 잡아! 다들—"
+    },
+    {
+      "start": 142.03,
+      "end": 149.19,
+      "speaker": "Riley",
+      "en": "But everything's different now, since we moved.",
+      "ko": "그런데 이사 온 뒤로 이제 다 달라졌어요."
+    },
+    {
+      "start": 148.79,
+      "end": 152.57,
+      "speaker": "Fear",
+      "en": "Oh, no. We're crying at school!",
+      "ko": "안 돼. 우리 학교에서 울고 있어!"
+    },
+    {
+      "start": 152.17,
+      "end": 155.65,
+      "speaker": "Joy",
+      "en": "What? Sadness, what are you doing?",
+      "ko": "뭐? 슬픔, 너 뭐 하는 거야?"
+    },
+    {
+      "start": 155.25,
+      "end": 159.66,
+      "speaker": "Joy / Sadness",
+      "en": "Oh, no! Oh. I'm sorry.",
+      "ko": "안 돼! 아… 미안해."
+    },
+    {
+      "start": 159.26,
+      "end": 161.43,
+      "speaker": "Fear",
+      "en": "It's a core memory.",
+      "ko": "핵심 기억이야."
+    },
+    {
+      "start": 161.03,
+      "end": 164.84,
+      "speaker": "Joy",
+      "en": "But it's blue.",
+      "ko": "근데 파란색이잖아."
+    },
+    {
+      "start": 164.44,
+      "end": 168.59,
+      "speaker": "Joy",
+      "en": "No, wait! Stop it! No! Ah! No!",
+      "ko": "안 돼, 잠깐! 그만해! 안 돼! 아! 안 돼!"
+    },
+    {
+      "start": 174.77,
+      "end": 178,
+      "speaker": "Sadness",
+      "en": "Joy, no. That's a core memory, Joy!",
+      "ko": "기쁨, 안 돼. 그건 핵심 기억이야, 기쁨!"
+    },
+    {
+      "start": 177.6,
+      "end": 180.28,
+      "speaker": "Joy",
+      "en": "Hey! Stop it! Let go!",
+      "ko": "야! 그만해! 놔!"
+    },
+    {
+      "start": 179.88,
+      "end": 211.17,
+      "speaker": "Fear",
+      "en": "The core memories! No, no, no, no...",
+      "ko": "핵심 기억들이! 안 돼, 안 돼, 안 돼…"
+    },
+    {
+      "start": 210.77,
+      "end": 212.49,
+      "speaker": "Teacher",
+      "en": "Thank you, Riley.",
+      "ko": "고마워요, 라일리."
+    },
+    {
+      "start": 212.09,
+      "end": 217.72,
+      "speaker": "Teacher",
+      "en": "I know it can be tough moving to a new place, but we are happy to have you here.",
+      "ko": "새로운 곳으로 이사 오는 게 힘들 수 있다는 거 알아요. 그래도 라일리가 와서 우린 정말 기뻐요."
+    },
+    {
+      "start": 217.32,
+      "end": 222.32,
+      "speaker": "Teacher",
+      "en": "All right, everyone. Get out your history books and turn to chapter seven.",
+      "ko": "자, 여러분. 역사책 꺼내서 7장 펴세요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "the big day",
+      "category": "idiom",
+      "meaning_ko": "중요한 날, 기다리던 그날",
+      "explanation_ko": "결혼식, 첫 출근, 입학처럼 인생에서 의미 있는 날을 가리킬 때 씁니다. 'So, the big day.'처럼 동사 없이 말하면 '드디어 그날이네'라는 느낌이 납니다.",
+      "example_en": "Tomorrow's the big day — your first job interview!",
+      "example_ko": "내일이 드디어 그날이네. 첫 면접이잖아!",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "I'm on it",
+      "category": "colloquial",
+      "meaning_ko": "내가 처리할게, 지금 바로 할게",
+      "explanation_ko": "일을 맡아서 바로 처리하겠다는 뜻의 아주 흔한 구어 표현입니다. 직장에서도 자연스럽게 쓸 수 있습니다.",
+      "example_en": "Can someone call the client? — I'm on it.",
+      "example_ko": "누가 고객한테 전화 좀 해 줄래요? — 제가 할게요.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "Monkey",
+      "category": "cultural",
+      "meaning_ko": "(아이를 부르는 애칭) 우리 꼬맹이",
+      "explanation_ko": "미국 부모들은 장난기 많은 어린 자녀를 'monkey', 'munchkin', 'bug' 같은 애칭으로 부르곤 합니다. 원숭이라는 뜻이지만 놀리는 말이 아니라 애정 표현입니다.",
+      "example_en": "Time for bed, monkey.",
+      "example_ko": "우리 꼬맹이, 잘 시간이야.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "two o'clock / three o'clock",
+      "category": "colloquial",
+      "meaning_ko": "2시 방향 / 3시 방향",
+      "explanation_ko": "자기 정면을 12시로 놓고 시계 방향으로 위치를 알려 주는 방식입니다. 원래 군대나 조종사가 쓰던 말인데, 일상에서도 다른 사람 몰래 누군가의 위치를 알려 줄 때 많이 씁니다.",
+      "example_en": "Cute guy at your six o'clock. Don't look!",
+      "example_ko": "네 바로 뒤에 잘생긴 남자 있어. 쳐다보지 마!",
+      "sentence_no": 15
+    },
+    {
+      "phrase": "infinity scarf",
+      "category": "cultural",
+      "meaning_ko": "고리 모양 스카프",
+      "explanation_ko": "끝이 없이 원형으로 이어진 스카프로, 2010년대 미국 10대 사이에서 유행하던 아이템입니다. 까칠이는 이걸 보고 '잘나가는 애들'이라고 판단합니다.",
+      "example_en": "She paired her coat with a gray infinity scarf.",
+      "example_ko": "그녀는 코트에 회색 고리 스카프를 매치했다.",
+      "sentence_no": 17
+    },
+    {
+      "phrase": "Are you kidding (me)?",
+      "category": "colloquial",
+      "meaning_ko": "장난해? 말도 안 돼!",
+      "explanation_ko": "상대의 말이나 상황이 믿기지 않거나 어이없을 때 쓰는 감탄 표현입니다. 화가 났을 때도, 놀랐을 때도 쓸 수 있습니다.",
+      "example_en": "The flight's canceled again? Are you kidding me?",
+      "example_ko": "비행기가 또 취소됐다고? 장난해?",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "get called on",
+      "category": "phrasal_verb",
+      "meaning_ko": "(수업 중에) 지목당하다",
+      "explanation_ko": "'call on someone'은 선생님이 학생을 지목해서 대답이나 발표를 시킨다는 뜻입니다. 여기서는 수동형으로 쓰였습니다.",
+      "example_en": "I hate getting called on in class.",
+      "example_ko": "나는 수업 시간에 지목당하는 게 정말 싫어.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "spontaneous combustion",
+      "category": "cultural",
+      "meaning_ko": "인체 자연 발화",
+      "explanation_ko": "사람 몸에서 저절로 불이 난다는 도시 전설입니다. 소심이가 말도 안 되는 최악의 상황까지 걱정하는 모습을 우스꽝스럽게 보여 줍니다.",
+      "example_en": "I'm so stressed I might spontaneously combust.",
+      "example_ko": "스트레스 받아서 몸에서 불이 날 것 같아.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "out of the gate",
+      "category": "idiom",
+      "meaning_ko": "시작하자마자, 처음부터 바로",
+      "explanation_ko": "경마에서 말이 출발 게이트를 뛰쳐나오는 모습에서 나온 표현입니다. 'right out of the gate'라고도 합니다.",
+      "example_en": "The new phone sold a million units right out of the gate.",
+      "example_ko": "새 휴대폰은 출시되자마자 백만 대가 팔렸다.",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "This is not happening!",
+      "category": "colloquial",
+      "meaning_ko": "이럴 수는 없어! 말도 안 돼!",
+      "explanation_ko": "믿고 싶지 않은 일이 실제로 벌어지고 있을 때 현실을 부정하며 외치는 말입니다.",
+      "example_en": "My car won't start? This is not happening!",
+      "example_ko": "차 시동이 안 걸린다고? 말도 안 돼!",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "I got this",
+      "category": "colloquial",
+      "meaning_ko": "나한테 맡겨, 내가 할 수 있어",
+      "explanation_ko": "원래 문법대로는 'I've got this'지만 구어에서는 've를 빼고 말하는 경우가 많습니다. 자신감을 보이거나 상대를 안심시킬 때 씁니다.",
+      "example_en": "Don't worry about the presentation. I got this.",
+      "example_ko": "발표는 걱정 마. 내가 알아서 할게.",
+      "sentence_no": 31
+    },
+    {
+      "phrase": "freeze over",
+      "category": "phrasal_verb",
+      "meaning_ko": "(호수·강 등의 수면이) 완전히 얼어붙다",
+      "explanation_ko": "물 표면 전체가 얼음으로 덮인다는 뜻입니다. 'when hell freezes over'(절대 그럴 일 없어)라는 관용구로도 자주 쓰입니다.",
+      "example_en": "I'll apologize to him when hell freezes over.",
+      "example_ko": "내가 걔한테 사과하는 일은 절대 없을 거야.",
+      "sentence_no": 37
+    },
+    {
+      "phrase": "What gives?",
+      "category": "slang",
+      "meaning_ko": "어떻게 된 거야? 왜 이래?",
+      "explanation_ko": "예상 밖의 일이 생겼을 때 이유를 묻는 구어 표현입니다. 약간 불만이 섞인 느낌이며, 친구 사이에서 쓰기 좋습니다.",
+      "example_en": "You said you'd come, and then you didn't. What gives?",
+      "example_ko": "온다고 해 놓고 안 왔잖아. 어떻게 된 거야?",
+      "sentence_no": 43
+    },
+    {
+      "phrase": "We talked about this!",
+      "category": "colloquial",
+      "meaning_ko": "그러지 말자고 했잖아!",
+      "explanation_ko": "이미 하지 말자고 얘기했는데 상대가 또 그랬을 때 나무라며 하는 말입니다. 부모가 아이에게 자주 씁니다.",
+      "example_en": "No phones at the dinner table — we talked about this!",
+      "example_ko": "밥 먹을 땐 휴대폰 안 돼. 얘기했잖아!",
+      "sentence_no": 45
+    },
+    {
+      "phrase": "core memory",
+      "category": "cultural",
+      "meaning_ko": "핵심 기억",
+      "explanation_ko": "영화 속에서 성격을 만드는 중요한 기억을 가리키는 말입니다. 영화가 나온 뒤로 '평생 기억에 남을 순간'이라는 뜻의 인터넷 유행어가 되었습니다(예: That was a core memory).",
+      "example_en": "Watching fireworks with my grandpa is a core memory for me.",
+      "example_ko": "할아버지랑 불꽃놀이 본 건 내 인생 기억이야.",
+      "sentence_no": 60
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "Are you going to be OK?",
+      "sounds_like": "아유 거나 비 오케이?",
+      "tip_ko": "going to는 빠르게 말하면 'gonna(거나)'로 줄어듭니다. 'are you'도 '아유'처럼 하나로 이어서 발음하세요."
+    },
+    {
+      "phrase": "Do you want us to",
+      "sounds_like": "주 원어스 투",
+      "tip_ko": "Do you는 '쥬/주'처럼 뭉개지고, want us는 t가 거의 들리지 않아 '원어스'로 이어집니다."
+    },
+    {
+      "phrase": "Are you kidding me?",
+      "sounds_like": "아유 키딩 미? / 야 키린 미?",
+      "tip_ko": "kidding의 dd는 미국식으로 혀를 한 번 튕기는 소리(ㄹ에 가까움)가 되고, 끝의 -ing는 '-in'으로 약하게 납니다."
+    },
+    {
+      "phrase": "Get out of there",
+      "sounds_like": "게라우러데어",
+      "tip_ko": "get out의 t와 out of의 t가 모두 ㄹ처럼 부드럽게 바뀌고, of는 '어'로 약해져 한 단어처럼 들립니다."
+    },
+    {
+      "phrase": "We talked about this",
+      "sounds_like": "위 톡터바웃 디스",
+      "tip_ko": "talked의 -ed는 [t] 소리로 나고, 뒤의 about과 이어져 '톡터바웃'이 됩니다."
+    },
+    {
+      "phrase": "Get out your history books",
+      "sounds_like": "게라웃츄어 히스토리 북스",
+      "tip_ko": "out your에서 t와 y가 만나 '츄' 소리가 납니다(Don't you → 돈츄와 같은 원리)."
+    }
+  ],
+  "createdAt": "2026-11-30T06:32:31.096Z"
+}

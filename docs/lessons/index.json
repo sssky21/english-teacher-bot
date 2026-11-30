@@ -8,6 +8,60 @@
       "title": "First Aid Fail - The Office US",
       "title_ko": "오피스 – 엉망진창 응급처치(CPR) 교육",
       "level": "B2"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "news",
+      "topic": "health medicine",
+      "videoId": "Socw2PMLiAk",
+      "title": "World Health Organization officials meet to evaluate revoking the U.S.' measles-free status",
+      "title_ko": "미국, '홍역 퇴치국' 지위 잃나? WHO 회의 앞두고 커지는 우려",
+      "level": "B2"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "drama",
+      "topic": "Inside Out",
+      "videoId": "0adjUjhjEFs",
+      "title": "Inside Out: Riley's First Day of School | Pixar Side by Side",
+      "title_ko": "인사이드 아웃: 라일리의 전학 첫날",
+      "level": "B1"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "news",
+      "topic": "energy oil prices",
+      "videoId": "cyYNPjvKIBY",
+      "title": "Total Gulf oil exports are back at two-thirds of pre-war levels, says Goldman's Daan Struyven",
+      "title_ko": "골드만삭스 \"걸프 지역 원유 수출, 전쟁 전의 3분의 2 수준까지 회복\"",
+      "level": "C1"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "drama",
+      "topic": "The Social Network",
+      "videoId": "tjMGuJMIgwM",
+      "title": "I'm Coming Back For Everything | The Social Network",
+      "title_ko": "소셜 네트워크 – \"난 전부 되찾으러 올 거야\"",
+      "level": "C1"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "topic": "immigration",
+      "videoId": "f2vtpD3z2PA",
+      "title": "South Bay activist seeks to reframe immigration debate through an Indigenous lens",
+      "title_ko": "'이민자'가 아닌 '원주민'으로: 이민 논쟁을 다시 보려는 사우스베이 활동가",
+      "level": "C1"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "drama",
+      "topic": "Gilmore Girls",
+      "videoId": "Q2XPW6mFEXU",
+      "title": "Luke and Lorelai Bickering Part 5 |Gilmore Girls Out of Context|",
+      "title_ko": "길모어 걸스: 루크와 로렐라이의 티격태격 모음 5탄",
+      "level": "B2"
     }
   ]
 }

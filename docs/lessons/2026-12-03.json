@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-03",
+  "type": "news",
+  "topic": "energy oil prices",
+  "videoId": "cyYNPjvKIBY",
+  "title": "Total Gulf oil exports are back at two-thirds of pre-war levels, says Goldman's Daan Struyven",
+  "channel": "CNBC Television",
+  "seconds": 201,
+  "title_ko": "골드만삭스 \"걸프 지역 원유 수출, 전쟁 전의 3분의 2 수준까지 회복\"",
+  "summary_ko": "CNBC 앵커가 골드만삭스 원자재 리서치 책임자 단 스트라위번(Daan Struyven)을 인터뷰합니다. 골드만삭스는 유가 전망치를 배럴당 5달러 올렸습니다. 스트라위번은 유가를 좌우하는 핵심 변수로 두 가지를 꼽습니다. 하나는 걸프 지역에서 빠져나오는 원유 물량이고, 다른 하나는 중국의 수요입니다. 중동 수출이 10% 줄 때마다 원유 적정가는 20달러씩 올라간다고 설명합니다. 현재 걸프 지역 수출은 하루 약 1,600만 배럴로, 전쟁 전(하루 2,300만 배럴)의 3분의 2 수준까지 회복됐습니다. 그래도 시장은 여전히 공급 부족 상태입니다. 그는 공급 차질과, 수요 감소·우회 파이프라인 같은 시장의 적응이 서로 줄다리기를 벌이고 있다고 진단합니다.",
+  "level": "C1",
+  "wordCount": 655,
+  "sentences": [
+    {
+      "start": 0.21,
+      "end": 9.53,
+      "speaker": "Anchor",
+      "en": "Now, recently, the team at Goldman Sachs nudging up their oil price target by $5 a barrel, and Daan Struyven is here now to talk about that and more. Daan, good to have you on the program.",
+      "ko": "최근 골드만삭스 팀이 유가 목표치를 배럴당 5달러 소폭 올렸는데요, 이 얘기를 포함해 여러 이야기를 나누기 위해 단 스트라위번 씨를 모셨습니다. 단, 출연해 주셔서 반갑습니다."
+    },
+    {
+      "start": 9.13,
+      "end": 10.21,
+      "speaker": "Daan Struyven",
+      "en": "Thanks for having me.",
+      "ko": "불러 주셔서 감사합니다."
+    },
+    {
+      "start": 9.81,
+      "end": 21.57,
+      "speaker": "Anchor",
+      "en": "All right. Lot going on. What, what exactly... There's so much going on. What right now do you and your team, Neil and others, what do you focus on the most right now?",
+      "ko": "자, 지금 일이 정말 많은데요. 정확히 뭘… 워낙 많은 일이 벌어지고 있어서요. 지금 당신과 닐을 비롯한 팀원들이 가장 집중해서 보는 게 뭔가요?"
+    },
+    {
+      "start": 21.17,
+      "end": 40.01,
+      "speaker": "Daan Struyven",
+      "en": "Two key variables. One, how much oil is getting out of the, out of the Gulf; it's the single most important variable for the oil market outlook. For every 10% reduction in exports from the Middle East, the fair value of crude should be $20 higher. So, that's, that's a huge effect.",
+      "ko": "핵심 변수는 두 가지입니다. 첫째, 걸프 지역에서 원유가 얼마나 빠져나오느냐입니다. 원유 시장 전망에서 단연 가장 중요한 변수죠. 중동 수출이 10% 줄 때마다 원유 적정가는 20달러씩 올라가야 합니다. 그러니까 영향이 엄청나죠."
+    },
+    {
+      "start": 39.61,
+      "end": 46.57,
+      "speaker": "Daan Struyven",
+      "en": "And second, demand from China. There are some signs that crude import demand from China is picking up from low levels.",
+      "ko": "둘째는 중국의 수요입니다. 바닥 수준이던 중국의 원유 수입 수요가 살아나고 있다는 신호가 일부 보입니다."
+    },
+    {
+      "start": 46.17,
+      "end": 57.69,
+      "speaker": "Daan Struyven",
+      "en": "Those two factors, fears that exports from the Middle East remain low and, and might be falling, plus signs that China is back in the market at least partially, have driven the large rally of the last week.",
+      "ko": "중동 수출이 여전히 적고 더 줄 수도 있다는 우려, 그리고 중국이 적어도 부분적으로는 다시 원유를 사들이고 있다는 신호. 이 두 가지가 지난주 유가 급등을 이끌었습니다."
+    },
+    {
+      "start": 57.29,
+      "end": 72.89,
+      "speaker": "Anchor",
+      "en": "Let's, let's take those one by one. First one, how much oil is getting out of the Strait of Hormuz? I interviewed the Secretary of Energy, you might have seen that, in Venezuela last week, and he said one day they had 17 million. That's still well below where they were. I get it.",
+      "ko": "하나씩 짚어 보죠. 먼저, 호르무즈 해협에서 원유가 얼마나 빠져나오고 있나요? 제가 지난주 베네수엘라에서 에너지 장관을 인터뷰했는데, 보셨을지도 모르겠네요. 장관 말로는 하루 1,700만 배럴이 나온 날도 있었다고 하더군요. 예전보다는 한참 낮은 수준이란 건 저도 압니다."
+    },
+    {
+      "start": 72.49,
+      "end": 73.41,
+      "speaker": "Daan Struyven",
+      "en": "Yeah. Yeah.",
+      "ko": "네, 네."
+    },
+    {
+      "start": 73.01,
+      "end": 80.97,
+      "speaker": "Anchor",
+      "en": "But it's higher than a lot of other numbers. And then we, we used to look at a lot of these maps of these ships. Now, they're all turning off their transponders.",
+      "ko": "그래도 다른 많은 수치보다는 높죠. 그리고 예전엔 선박 위치를 보여주는 지도를 많이 봤는데, 요즘은 배들이 전부 위치 발신기를 꺼 버려요."
+    },
+    {
+      "start": 80.57,
+      "end": 81.93,
+      "speaker": "Daan Struyven",
+      "en": "Yeah.",
+      "ko": "그렇죠."
+    },
+    {
+      "start": 81.53,
+      "end": 88.29,
+      "speaker": "Anchor",
+      "en": "How good is the data? I'm sure you have the access to the best data in the world. How good is that data?",
+      "ko": "데이터는 얼마나 믿을 만한가요? 세계 최고 수준의 데이터를 보실 텐데요. 그 데이터, 얼마나 정확한가요?"
+    },
+    {
+      "start": 87.89,
+      "end": 103.85,
+      "speaker": "Daan Struyven",
+      "en": "Data are not perfect, but our best estimate for how much oil is getting out of the, the Gulf, so not only Hormuz, but also the Red Sea, is that total oil exports are back at roughly two-thirds of pre-war levels.",
+      "ko": "데이터가 완벽하진 않습니다. 그래도 호르무즈뿐 아니라 홍해 쪽까지 포함해 걸프 지역에서 나오는 원유를 저희가 최대한 추정해 보면, 전체 원유 수출은 전쟁 전의 약 3분의 2 수준까지 회복됐습니다."
+    },
+    {
+      "start": 103.45,
+      "end": 104.09,
+      "speaker": "Anchor",
+      "en": "Wow.",
+      "ko": "와."
+    },
+    {
+      "start": 103.69,
+      "end": 111.77,
+      "speaker": "Daan Struyven",
+      "en": "That is roughly 16 million barrels per day out of a pre-war level of 23 million barrels per day.",
+      "ko": "전쟁 전 하루 2,300만 배럴이었던 것이 지금은 약 1,600만 배럴입니다."
+    },
+    {
+      "start": 111.37,
+      "end": 127.61,
+      "speaker": "Daan Struyven",
+      "en": "That's a nice pickup from the March lows, but still significantly low. The oil market is in a deficit, and unless exports from the Middle East recover further, prices might have to rise further to encourage softer demand to rebalance.",
+      "ko": "3월 저점에 비하면 꽤 회복됐지만 여전히 크게 낮은 수준입니다. 원유 시장은 공급 부족 상태이고, 중동 수출이 더 회복되지 않으면 수요를 줄여 수급 균형을 맞추기 위해 가격이 더 올라야 할 수도 있습니다."
+    },
+    {
+      "start": 127.21,
+      "end": 135.05,
+      "speaker": "Anchor",
+      "en": "I read your Sunday evening piece, maybe it's just me, as kind of bearish for the following reason: at that point we already knew there'd been escalation,",
+      "ko": "일요일 저녁에 쓰신 보고서를 읽었는데, 저만 그런지 모르겠지만 좀 약세 쪽으로 읽혔어요. 이유는 이렇습니다. 그때 이미 확전이 있었다는 걸 다들 알고 있었는데,"
+    },
+    {
+      "start": 134.65,
+      "end": 144.41,
+      "speaker": "Anchor",
+      "en": "they're already... and I thought, well, his forecast isn't up that much. I mean, it was just... What were you intending to convey with that? 'Cause to me it was more a sense of, okay, this is the worst-case scenario.",
+      "ko": "이미… 그래서 저는 '어, 전망치를 그렇게 많이 올리진 않았네' 싶었거든요. 그러니까… 무엇을 전달하려고 하신 건가요? 제겐 '자, 이게 최악의 시나리오다'라는 느낌에 더 가까웠거든요."
+    },
+    {
+      "start": 144.01,
+      "end": 149.81,
+      "speaker": "Anchor",
+      "en": "That worst-case scenario is still below where... maybe it wasn't the worst-case scenario. But you know what I'm saying? Where...",
+      "ko": "그런데 그 최악의 시나리오도 여전히… 아니, 최악의 시나리오가 아니었을 수도 있고요. 무슨 말인지 아시겠죠?"
+    },
+    {
+      "start": 149.41,
+      "end": 163.49,
+      "speaker": "Anchor",
+      "en": "Where do you... How would you broadly describe the state of play? It could, could have been so much worse, to not only have this strait, but to have the Red Sea, all the headlines, and to be sitting here at 100 and not, you know... I'm just curious how bad things really are.",
+      "ko": "현재 상황을 전반적으로 어떻게 보시나요? 훨씬 더 나빴을 수도 있잖아요. 이 해협 문제에 홍해 문제까지, 온갖 뉴스가 쏟아지는데도 유가가 100달러에 머물러 있다는 게… 실제로 상황이 얼마나 나쁜지 궁금합니다."
+    },
+    {
+      "start": 163.09,
+      "end": 180.73,
+      "speaker": "Daan Struyven",
+      "en": "Two main messages. One, it has been a remarkable tug-of-war between broadening and intensifying supply disruptions, negative supply, positive for prices, and on the other hand, adaptation, remarkable changes on the demand side, weaker Asia demand; on",
+      "ko": "두 가지를 말씀드리겠습니다. 첫째, 놀라운 줄다리기가 벌어지고 있습니다. 한쪽에는 점점 넓어지고 심해지는 공급 차질이 있습니다. 공급엔 악재고 가격엔 상승 요인이죠. 다른 한쪽에는 시장의 적응이 있습니다. 수요 측면에서 아시아 수요가 약해지는 등 큰 변화가 있었고,"
+    },
+    {
+      "start": 180.33,
+      "end": 187.49,
+      "speaker": "Daan Struyven",
+      "en": "the supply side, with dark flows, usage of pipelines limiting the size of the supply shock. And if you, for instance,",
+      "ko": "공급 측면에서는 추적되지 않는 '다크' 물량과 파이프라인 활용이 공급 충격의 규모를 줄여 줬습니다. 예를 들어,"
+    },
+    {
+      "start": 187.09,
+      "end": 200.37,
+      "speaker": "Daan Struyven",
+      "en": "look at estimates from our team or the International Energy Agency for the supply-demand balance of the global oil market in July, the market was almost balanced, which is just unbelievable in light of this Middle East supply...",
+      "ko": "저희 팀이나 국제에너지기구(IEA)가 추정한 7월 세계 원유 시장의 수급을 보면 거의 균형 상태였습니다. 이번 중동 공급 사태를 생각하면 정말 믿기 어려운 일이죠."
+    },
+    {
+      "start": 199.97,
+      "end": 203.17,
+      "speaker": "Anchor",
+      "en": "Was also your...",
+      "ko": "그것도 당신의…"
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "nudge up",
+      "category": "phrasal_verb",
+      "meaning_ko": "(수치를) 살짝 올리다",
+      "explanation_ko": "nudge는 '팔꿈치로 슬쩍 찌르다'라는 뜻입니다. nudge up은 전망치나 금리 같은 수치를 조금 올릴 때 경제 뉴스에서 자주 씁니다. 반대말은 nudge down입니다.",
+      "example_en": "The bank nudged up its growth forecast for next year.",
+      "example_ko": "그 은행은 내년 성장률 전망치를 소폭 올렸다.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "fair value",
+      "category": "news_jargon",
+      "meaning_ko": "적정 가치, 이론상 적정 가격",
+      "explanation_ko": "수급 같은 기초 여건으로 계산한 '있어야 할 가격'을 뜻하는 금융 용어입니다. 실제 시장 가격과 비교할 때 씁니다.",
+      "example_en": "Analysts think the stock is trading well above its fair value.",
+      "example_ko": "애널리스트들은 그 주식이 적정 가치보다 훨씬 비싸게 거래되고 있다고 본다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "pick up",
+      "category": "phrasal_verb",
+      "meaning_ko": "(수요·경기 등이) 살아나다, 회복되다",
+      "explanation_ko": "경기, 수요, 판매가 나아질 때 쓰는 구동사입니다. 문장 14의 명사형 'a nice pickup'도 '꽤 괜찮은 회복'이라는 뜻입니다.",
+      "example_en": "Sales usually pick up before the holidays.",
+      "example_ko": "연휴 전에는 보통 판매가 늘어난다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "back in the market",
+      "category": "news_jargon",
+      "meaning_ko": "다시 구매에 나서다",
+      "explanation_ko": "한동안 사지 않던 큰손 구매자가 다시 사들이기 시작했다는 뜻입니다. 여기서는 중국이 원유 수입을 다시 늘린다는 의미입니다.",
+      "example_en": "Big buyers are back in the market after months of waiting.",
+      "example_ko": "몇 달간 관망하던 큰손들이 다시 매수에 나섰다.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "rally",
+      "category": "news_jargon",
+      "meaning_ko": "(가격의) 급등, 강한 반등",
+      "explanation_ko": "주가나 유가처럼 시장 가격이 짧은 기간에 크게 오르는 것을 말합니다. 시장 뉴스에 아주 자주 나오는 단어입니다.",
+      "example_en": "Tech stocks led the rally on Wall Street.",
+      "example_ko": "기술주가 월가의 상승세를 이끌었다.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "Strait of Hormuz",
+      "category": "cultural",
+      "meaning_ko": "호르무즈 해협",
+      "explanation_ko": "페르시아만과 오만만을 잇는 좁은 바닷길로, 세계 원유 수송의 약 5분의 1이 지나갑니다. 중동에서 분쟁이 생기면 이곳이 막힐지가 유가를 좌우합니다.",
+      "example_en": "Any disruption in the Strait of Hormuz sends oil prices higher.",
+      "example_ko": "호르무즈 해협에 차질이 생기면 유가가 오른다.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "I get it.",
+      "category": "colloquial",
+      "meaning_ko": "알아요, 이해해요",
+      "explanation_ko": "'그 점은 저도 인정해요'라는 뜻으로, 상대가 할 반론을 미리 받아줄 때 쓰는 구어 표현입니다.",
+      "example_en": "It's expensive, I get it, but it's worth it.",
+      "example_ko": "비싼 건 알아, 그래도 그만한 값어치가 있어.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "turn off their transponders",
+      "category": "news_jargon",
+      "meaning_ko": "선박 위치 발신기를 끄다",
+      "explanation_ko": "선박은 AIS라는 발신기로 자기 위치를 알립니다. 이걸 끄면 추적이 안 되기 때문에 제재 회피나 공격 회피를 위해 '깜깜이 운항'을 한다는 뜻입니다.",
+      "example_en": "Some tankers turned off their transponders to avoid detection.",
+      "example_ko": "일부 유조선은 발각되지 않으려고 위치 발신기를 껐다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "pre-war levels",
+      "category": "news_jargon",
+      "meaning_ko": "전쟁 전 수준",
+      "explanation_ko": "전쟁이나 사태가 일어나기 전의 수치를 기준점으로 삼을 때 쓰는 뉴스 표현입니다. pre-pandemic levels도 같은 식으로 씁니다.",
+      "example_en": "Production has not yet returned to pre-war levels.",
+      "example_ko": "생산은 아직 전쟁 전 수준을 회복하지 못했다.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "bearish",
+      "category": "news_jargon",
+      "meaning_ko": "약세 전망의, 가격 하락을 예상하는",
+      "explanation_ko": "하락장을 곰(bear)에 빗댄 시장 용어입니다. 반대말 bullish는 상승을 예상한다는 뜻입니다. 앵커는 보고서가 유가를 크게 올리지 않아서 오히려 '하락 신호'로 읽었다는 말을 하고 있습니다.",
+      "example_en": "Investors turned bearish after the weak jobs report.",
+      "example_ko": "부진한 고용 지표가 나오자 투자자들은 약세로 돌아섰다.",
+      "sentence_no": 15
+    },
+    {
+      "phrase": "state of play",
+      "category": "idiom",
+      "meaning_ko": "현재 상황, 현재 판세",
+      "explanation_ko": "원래 스포츠 경기의 현재 상황을 가리키던 말입니다. 지금은 어떤 사안이 어디까지 와 있는지 물을 때 비즈니스와 뉴스에서 씁니다.",
+      "example_en": "Can you give us the current state of play in the negotiations?",
+      "example_ko": "협상이 현재 어떤 상황인지 말씀해 주시겠어요?",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "tug-of-war",
+      "category": "metaphor",
+      "meaning_ko": "줄다리기, 팽팽한 힘겨루기",
+      "explanation_ko": "공급 차질(가격을 올리는 힘)과 시장의 적응(가격을 누르는 힘)이 맞서는 상황을 줄다리기에 빗댄 표현입니다.",
+      "example_en": "There's a tug-of-war between inflation fears and growth worries.",
+      "example_ko": "물가 우려와 성장 우려 사이에 줄다리기가 벌어지고 있다.",
+      "sentence_no": 19
+    },
+    {
+      "phrase": "dark flows",
+      "category": "news_jargon",
+      "meaning_ko": "추적되지 않는 원유 물량",
+      "explanation_ko": "위치 발신기를 끄거나 비공식 경로로 오가서 공식 통계에 잡히지 않는 원유 수송을 말합니다. 제재 대상 원유를 나르는 '그림자 선단(dark fleet)'과 관련된 용어입니다.",
+      "example_en": "Dark flows make it hard to measure real exports.",
+      "example_ko": "추적되지 않는 물량 때문에 실제 수출량을 파악하기 어렵다.",
+      "sentence_no": 20
+    },
+    {
+      "phrase": "supply shock",
+      "category": "news_jargon",
+      "meaning_ko": "공급 충격",
+      "explanation_ko": "전쟁이나 재해처럼 갑작스러운 사건으로 공급이 크게 흔들려 가격이 급변하는 것을 가리키는 경제 용어입니다.",
+      "example_en": "The war caused a major supply shock in energy markets.",
+      "example_ko": "전쟁은 에너지 시장에 큰 공급 충격을 일으켰다.",
+      "sentence_no": 20
+    },
+    {
+      "phrase": "in light of",
+      "category": "idiom",
+      "meaning_ko": "~을 고려하면, ~에 비추어 보면",
+      "explanation_ko": "격식 있는 표현으로, 뉴스와 비즈니스에서 자주 씁니다. considering과 뜻이 비슷합니다.",
+      "example_en": "In light of the new evidence, the case was reopened.",
+      "example_ko": "새로운 증거를 고려해 사건이 재수사에 들어갔다.",
+      "sentence_no": 21
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "Thanks for having me",
+      "sounds_like": "땡스 퍼 해빙 미",
+      "tip_ko": "for가 '퍼'로 약하게 줄어듭니다. 인터뷰를 시작할 때 늘 나오는 인사라서 한 덩어리로 외워 두세요."
+    },
+    {
+      "phrase": "getting out of the",
+      "sounds_like": "게딩 아우러 더",
+      "tip_ko": "미국식 발음에서는 모음 사이의 t가 'ㄹ/ㄷ'처럼 부드러워집니다(flap t). out of는 '아우러'로 이어집니다."
+    },
+    {
+      "phrase": "Let's take those one by one",
+      "sounds_like": "렛츠 테잌 도우즈 원 바이 원",
+      "tip_ko": "one by one은 '워바이원'처럼 빠르게 이어 말하고, 강세는 마지막 one에 둡니다."
+    },
+    {
+      "phrase": "'Cause",
+      "sounds_like": "커즈",
+      "tip_ko": "because의 앞부분이 빠진 구어체 축약형입니다. 자막에서는 'Cuz'로 쓰기도 합니다."
+    },
+    {
+      "phrase": "you know what I'm saying",
+      "sounds_like": "유노와라임 세잉",
+      "tip_ko": "what I'm에서 t가 약해져 '와라임'처럼 이어집니다. '무슨 말인지 알죠?'라는 뜻의 구어 습관 표현입니다."
+    },
+    {
+      "phrase": "there'd been",
+      "sounds_like": "데얼드 빈",
+      "tip_ko": "there had been의 축약형입니다. 'd는 아주 약하게 들리고, been은 '빈'으로 짧게 발음합니다."
+    }
+  ],
+  "createdAt": "2026-11-30T06:34:10.303Z"
+}
