@@ -228,7 +228,11 @@ async function playRange(start, end, t) {
       if (paused) { player.pauseVideo(); await waitWhilePaused(t); player.playVideo(); last = notPlayingSince = performance.now(); }
       const now = performance.now();
       if (ytState === 1) {
-        if (askedTap) { askedTap = false; setNeedTap(false); player.seekTo(start, true); } // 직접 누른 뒤 구간 처음부터
+        if (askedTap) { // 직접 누른 뒤: 구간 밖에서 시작했으면 구간 처음으로, 아니면 멈춘 곳부터 계속
+          askedTap = false; setNeedTap(false);
+          const c = player.getCurrentTime();
+          if (c < start - 0.5 || c > end) player.seekTo(start, true);
+        }
         notPlayingSince = now; playedMs += now - last;
       } else if (ytState !== 3 && now - notPlayingSince > 1500 && !askedTap) {
         // 휴대폰 자동재생 차단 등으로 멈춤 → 사용자가 영상의 ▶를 직접 누르도록 안내
