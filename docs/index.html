@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘의 영어 쉐도잉</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1d1d1f; --muted: #6b6b72; --line: #e4e2dc;
+    --accent: #2f6fed; --accent-soft: #e6eefe; --good: #1f9d55; --warn: #d97706;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121214; --card: #1c1c20; --ink: #ececf0; --muted: #9a9aa5; --line: #2c2c33;
+            --accent: #6d9bff; --accent-soft: #1f2a44; --good: #3ccf7f; --warn: #f5a524; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 14px 14px 80px; }
+  header .date { color: var(--muted); font-size: 13px; }
+  header h1 { font-size: 20px; margin: 2px 0 2px; line-height: 1.35; }
+  header .orig { color: var(--muted); font-size: 13px; }
+  .chip { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px;
+          background: var(--accent-soft); color: var(--accent); margin-right: 4px; font-weight: 600; }
+  .video { position: relative; aspect-ratio: 16/9; background: #000; border-radius: 12px; overflow: hidden; margin-top: 12px; }
+  .video > div, .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  .stages { display: flex; gap: 6px; overflow-x: auto; margin: 12px 0 8px; padding-bottom: 2px; scrollbar-width: none; }
+  .stage { flex: 0 0 auto; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+           border-radius: 10px; padding: 6px 10px; font-size: 13px; cursor: pointer; }
+  .stage.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .stage.done::after { content: " ✓"; color: var(--good); }
+
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .status { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); }
+  .status b { color: var(--ink); }
+  .guide { font-size: 14px; margin: 6px 0 10px; color: var(--muted); min-height: 1.5em; }
+  .sub { min-height: 96px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+  .sub .en { font-size: 21px; font-weight: 650; line-height: 1.45; }
+  .sub .ko { font-size: 15px; color: var(--muted); margin-top: 6px; }
+  .sub .speaker { font-size: 12px; color: var(--accent); font-weight: 700; }
+  .sub .hidden { color: var(--muted); letter-spacing: .5px; }
+  .say { font-size: 18px; font-weight: 700; color: var(--warn); }
+  .bar { height: 4px; background: var(--line); border-radius: 4px; overflow: hidden; margin-top: 10px; }
+  .bar > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .1s linear; }
+  .bar.gap > i { background: var(--warn); }
+
+  .controls { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; align-items: center; }
+  button.btn { border: 0; border-radius: 10px; padding: 10px 14px; font-size: 15px; cursor: pointer;
+               background: var(--line); color: var(--ink); }
+  button.btn.primary { background: var(--accent); color: #fff; font-weight: 700; flex: 1; min-width: 120px; }
+  .toggles { display: flex; gap: 14px; margin-top: 10px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+  .toggles label { display: flex; align-items: center; gap: 4px; }
+  select { font: inherit; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
+
+  .tabs { display: flex; gap: 4px; margin: 20px 0 10px; border-bottom: 1px solid var(--line); }
+  .tab { border: 0; background: none; color: var(--muted); padding: 8px 10px; font-size: 15px; cursor: pointer; border-bottom: 2px solid transparent; }
+  .tab.active { color: var(--ink); border-color: var(--accent); font-weight: 700; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+  .card h3 { margin: 0 0 4px; font-size: 17px; }
+  .card .mean { font-weight: 600; }
+  .card .exp { color: var(--muted); font-size: 14px; margin: 4px 0; }
+  .card .ex { font-size: 14px; border-left: 3px solid var(--line); padding-left: 8px; margin-top: 6px; }
+  .card .src { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .link { color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-size: 13px; }
+  .cat-profanity, .cat-slang { background: #fde8e8; color: #c0392b; }
+  @media (prefers-color-scheme: dark) { .cat-profanity, .cat-slang { background: #3a1d1d; color: #ff8a80; } }
+  .line { display: flex; gap: 10px; padding: 8px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .line:hover { background: var(--accent-soft); }
+  .line .t { color: var(--muted); font-size: 12px; min-width: 38px; padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .line .ko { color: var(--muted); font-size: 14px; }
+  .line.now { background: var(--accent-soft); }
+  .archive a { display: block; padding: 6px 0; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .archive a span { color: var(--muted); font-size: 13px; margin-right: 6px; }
+  .done-box { text-align: center; padding: 18px 8px; }
+  .done-box .big { font-size: 40px; }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="date" id="date"></div>
+    <h1 id="title">불러오는 중…</h1>
+    <div class="orig" id="orig"></div>
+  </header>
+
+  <div class="video"><div id="yt"></div></div>
+
+  <div class="stages" id="stages"></div>
+
+  <section class="panel">
+    <div class="status"><span id="stageName"></span><span id="counter"></span></div>
+    <div class="guide" id="guide"></div>
+    <div class="sub" id="sub"></div>
+    <div class="bar" id="bar"><i id="barFill"></i></div>
+    <div class="controls">
+      <button class="btn" id="prevBtn" title="이전 문장">⏮</button>
+      <button class="btn primary" id="playBtn">▶ 학습 시작</button>
+      <button class="btn" id="nextBtn" title="다음 문장">⏭</button>
+    </div>
+    <div class="toggles">
+      <label>속도 <select id="rate"><option>0.75</option><option>0.9</option><option selected>1</option></select></label>
+      <label><input type="checkbox" id="showKo"> 한국어 번역 보기</label>
+      <label>따라말하기 시간 <select id="gapScale"><option value="1">보통</option><option value="1.5">넉넉히</option><option value="2">아주 넉넉히</option></select></label>
+    </div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="expr">표현 정리</button>
+    <button class="tab" data-tab="pron">발음 팁</button>
+    <button class="tab" data-tab="script">전체 스크립트</button>
+    <button class="tab" data-tab="archive">지난 수업</button>
+  </nav>
+  <section id="tab-expr"></section>
+  <section id="tab-pron" class="hide"></section>
+  <section id="tab-script" class="hide"></section>
+  <section id="tab-archive" class="hide archive"></section>
+</main>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const params = new URLSearchParams(location.search);
+const CAT_KO = { slang: "은어", profanity: "욕설", idiom: "관용구", metaphor: "비유", phrasal_verb: "구동사",
+  colloquial: "구어체", cultural: "문화배경", news_jargon: "뉴스표현", wordplay: "말장난" };
+
+let L = null;          // lesson
+let S = [];            // sentences
+let player = null, playerReady = false;
+let runToken = 0;      // 단계 실행 취소용
+let paused = false, running = false;
+let curStage = 0, curIdx = 0;
+let subMode = "none";  // none | en | fixed
+const CANCEL = Symbol("cancel");
+
+// ───────── 학습 단계 정의 ─────────
+const STAGES = [
+  { id: "blind", name: "① 자막 없이 3번", guide: "자막 없이 전체를 3번 들어요. 다 알아듣지 못해도 괜찮아요. 흐름과 분위기, 들리는 단어에 집중하세요.", run: stageBlind },
+  { id: "en", name: "② 영어자막 3번", guide: "영어 자막을 보면서 3번 들어요. 안 들리던 부분이 어떤 단어였는지 확인하세요.", run: stageEnglish },
+  { id: "sent", name: "③ 한 문장씩 3번", guide: "한 문장씩 3번 반복해요. 소리, 연음, 억양을 귀에 새기세요.", run: stageSentence },
+  { id: "shadow", name: "④ 쉐도잉", guide: "문장이 끝나면 똑같이 따라 말하세요. 세 번째에는 자막을 가립니다.", run: stageShadow },
+  { id: "recall", name: "⑤ 빈칸 암송", guide: "첫 글자 힌트와 번역만 보고 먼저 말한 뒤, 원어민 소리로 정답을 확인하세요.", run: stageRecall },
+  { id: "final", name: "⑥ 통째로 따라 말하기", guide: "자막 없이 영상과 동시에 처음부터 끝까지 따라 말해 보세요. 오늘의 목표예요!", run: stageFinal },
+];
+const REVIEW_STAGES = ["recall", "final"]; // 복습 모드(?mode=review)
+
+// ───────── 데이터 로드 ─────────
+async function init() {
+  const index = await fetch("lessons/index.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ lessons: [] }));
+  renderArchive(index.lessons);
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  const date = params.get("d") || [...index.lessons].reverse().find((l) => l.date <= today)?.date;
+  if (!date) { $("title").textContent = "아직 수업이 없어요"; return; }
+  try {
+    L = await fetch(`lessons/${date}.json`, { cache: "no-store" }).then((r) => { if (!r.ok) throw 0; return r.json(); });
+  } catch { $("title").textContent = `${date} 수업을 찾을 수 없어요`; return; }
+  S = L.sentences;
+  $("date").innerHTML = `${L.date} · <span class="chip">${L.type === "news" ? "뉴스" : "드라마/영화"}</span><span class="chip">${esc(L.level)}</span>${S.length}문장`;
+  $("title").textContent = L.title_ko;
+  $("orig").textContent = `${L.title} — ${L.channel}`;
+  document.title = `${L.title_ko} · 영어 쉐도잉`;
+  renderStages(); renderExpr(); renderPron(); renderScript();
+  const saved = progress();
+  curStage = params.get("mode") === "review" ? STAGES.findIndex((s) => s.id === REVIEW_STAGES[0]) : Math.min(saved.next ?? 0, STAGES.length - 1);
+  showStageInfo();
+  if (saved.completed) $("guide").textContent = "🎉 이 수업은 이미 완료했어요. 다시 해도 좋아요!";
+  createPlayer();
+}
+
+function createPlayer() {
+  if (!window.YT?.Player) { window.onYouTubeIframeAPIReady = createPlayer; return; }
+  player = new YT.Player("yt", {
+    videoId: L.videoId,
+    playerVars: { playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3, start: Math.floor(S[0]?.start ?? 0) },
+    events: {
+      onReady: () => { playerReady = true; applyRate(); try { player.unloadModule("captions"); } catch {} },
+    },
+  });
+}
+
+// ───────── 진행 상황 저장 ─────────
+function progress(update) {
+  const key = `progress:${L.date}`;
+  const p = JSON.parse(localStorage.getItem(key) || "{}");
+  if (update) { Object.assign(p, update); localStorage.setItem(key, JSON.stringify(p)); }
+  return p;
+}
+
+// ───────── 재생 엔진 ─────────
+function check(t) { if (t !== runToken) throw CANCEL; }
+async function waitWhilePaused(t) { while (paused) { await sleep(100); check(t); } }
+
+async function playRange(start, end, t) {
+  check(t);
+  player.seekTo(start, true);
+  player.playVideo();
+  const t0 = performance.now();
+  while (true) {
+    await sleep(60); check(t);
+    if (paused) { player.pauseVideo(); await waitWhilePaused(t); player.playVideo(); }
+    const ct = player.getCurrentTime();
+    setBar((ct - start) / (end - start), false);
+    if (ct >= end) break;
+    // 광고/버퍼링 등으로 너무 오래 걸리면 안전하게 탈출
+    if (performance.now() - t0 > (end - start) * 1000 / rate() + 60000) break;
+  }
+  player.pauseVideo();
+}
+
+async function gap(seconds, t, label = "🗣 지금 따라 말하세요") {
+  const ms = seconds * 1000;
+  const t0 = performance.now();
+  let pausedFor = 0;
+  setSay(label);
+  while (true) {
+    await sleep(50); check(t);
+    if (paused) { const p0 = performance.now(); await waitWhilePaused(t); pausedFor += performance.now() - p0; }
+    const el = performance.now() - t0 - pausedFor;
+    setBar(el / ms, true);
+    if (el >= ms) break;
+  }
+  setSay("");
+}
+
+const rate = () => +$("rate").value;
+const gapScale = () => +$("gapScale").value;
+const sentDur = (s) => (s.end - s.start) / rate();
+const fullRange = () => [S[0].start, S[S.length - 1].end];
+function applyRate() { if (playerReady) player.setPlaybackRate(rate()); }
+
+// ───────── 자막 표시 ─────────
+function cloze(en) {
+  return en.split(/(\s+)/).map((w) => w.replace(/([A-Za-z])([A-Za-z'’]*)/, (_, a, b) => a + b.replace(/[A-Za-z]/g, "_"))).join("");
+}
+function showSentence(i, { en = "full", ko = $("showKo").checked } = {}) {
+  const s = S[i]; if (!s) { $("sub").innerHTML = ""; return; }
+  const enHtml = en === "full" ? esc(s.en) : en === "cloze" ? `<span class="hidden">${esc(cloze(s.en))}</span>` : `<span class="hidden">· · ·</span>`;
+  $("sub").innerHTML = `${s.speaker ? `<div class="speaker">${esc(s.speaker)}</div>` : ""}<div class="en">${enHtml}</div>${ko ? `<div class="ko">${esc(s.ko)}</div>` : ""}<div class="say" id="say"></div>`;
+  highlightScript(i);
+}
+function setSay(text) { const el = $("say"); if (el) el.textContent = text; }
+function setBar(frac, isGap) { $("bar").classList.toggle("gap", isGap); $("barFill").style.width = `${Math.max(0, Math.min(1, frac)) * 100}%`; }
+function setCounter(text) { $("counter").innerHTML = text; }
+
+// 연속 재생 중 현재 문장 자막 자동 갱신
+let lastShown = -1;
+setInterval(() => {
+  if (!playerReady || subMode !== "en") return;
+  const ct = player.getCurrentTime();
+  const i = S.findIndex((s) => ct >= s.start && ct < s.end);
+  if (i !== -1 && i !== lastShown) { lastShown = i; showSentence(i); }
+}, 120);
+
+// ───────── 단계 구현 ─────────
+async function stageBlind(t) {
+  subMode = "none"; $("sub").innerHTML = `<div class="en hidden">🎧 자막 없이 들어 보세요</div>`;
+  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t); await sleep(800); }
+}
+async function stageEnglish(t) {
+  subMode = "en"; lastShown = -1;
+  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t); await sleep(800); }
+  subMode = "none";
+}
+async function stageSentence(t) {
+  subMode = "fixed";
+  for (; curIdx < S.length; curIdx++) {
+    for (let r = 1; r <= 3; r++) {
+      setCounter(`문장 <b>${curIdx + 1}</b>/${S.length} · ${r}/3`);
+      showSentence(curIdx);
+      await playRange(S[curIdx].start, S[curIdx].end, t);
+      await sleep(500);
+    }
+  }
+}
+async function stageShadow(t) {
+  subMode = "fixed";
+  for (; curIdx < S.length; curIdx++) {
+    const s = S[curIdx];
+    for (let r = 1; r <= 3; r++) {
+      setCounter(`문장 <b>${curIdx + 1}</b>/${S.length} · ${r}/3`);
+      showSentence(curIdx, { en: r < 3 ? "full" : "cloze" });
+      await playRange(s.start, s.end, t);
+      await gap((sentDur(s) * 1.2 + 0.8) * gapScale(), t);
+    }
+  }
+}
+async function stageRecall(t) {
+  subMode = "fixed";
+  for (; curIdx < S.length; curIdx++) {
+    const s = S[curIdx];
+    setCounter(`문장 <b>${curIdx + 1}</b>/${S.length}`);
+    showSentence(curIdx, { en: "cloze", ko: true });
+    await gap((sentDur(s) * 1.5 + 1.5) * gapScale(), t, "🧠 먼저 기억해서 말해 보세요");
+    showSentence(curIdx, { en: "full", ko: true });
+    setSay("✅ 정답 확인");
+    await playRange(s.start, s.end, t);
+    await sleep(700);
+  }
+}
+async function stageFinal(t) {
+  subMode = "none"; setCounter("1회");
+  $("sub").innerHTML = `<div class="en hidden">🎤 영상과 동시에 따라 말하세요</div>`;
+  await playRange(...fullRange(), t);
+}
+
+// ───────── 단계 진행 ─────────
+function stageOrder() {
+  return params.get("mode") === "review" ? STAGES.map((s, i) => i).filter((i) => REVIEW_STAGES.includes(STAGES[i].id)) : STAGES.map((_, i) => i);
+}
+async function runFrom(stageIdx, sentenceIdx = 0) {
+  const t = ++runToken;
+  paused = false; running = true; updatePlayBtn();
+  curStage = stageIdx; curIdx = sentenceIdx;
+  try {
+    const order = stageOrder();
+    for (let k = order.indexOf(stageIdx); k >= 0 && k < order.length; k++) {
+      curStage = order[k]; showStageInfo();
+      await STAGES[curStage].run(t);
+      curIdx = 0;
+      const p = progress();
+      progress({ done: [...new Set([...(p.done || []), STAGES[curStage].id])], next: Math.min(curStage + 1, STAGES.length - 1) });
+      renderStages();
+    }
+    finish();
+  } catch (e) {
+    if (e !== CANCEL) console.error(e);
+  } finally {
+    if (t === runToken) { running = false; updatePlayBtn(); }
+  }
+}
+function finish() {
+  subMode = "none";
+  progress({ completed: true, next: 0 });
+  $("sub").innerHTML = `<div class="done-box"><div class="big">🎉</div><b>오늘 수업 완료!</b><div class="ko">출퇴근길에 ⑥번만 한 번 더 해 보면 완벽하게 외워져요. 내일 아침 7시에 또 만나요.</div></div>`;
+  setCounter(""); setBar(1, false);
+}
+function showStageInfo() {
+  $("stageName").innerHTML = `<b>${STAGES[curStage].name}</b>`;
+  $("guide").textContent = STAGES[curStage].guide;
+  renderStages();
+}
+function updatePlayBtn() {
+  $("playBtn").textContent = !running ? (progress().next ? "▶ 이어서 학습" : "▶ 학습 시작") : paused ? "▶ 계속" : "⏸ 일시정지";
+}
+
+$("playBtn").onclick = () => {
+  if (!playerReady) return;
+  if (!running) return runFrom(curStage, curIdx);
+  paused = !paused; if (paused) player.pauseVideo();
+  updatePlayBtn();
+};
+const isSentenceStage = () => ["sent", "shadow", "recall"].includes(STAGES[curStage].id);
+$("nextBtn").onclick = () => { if (playerReady && isSentenceStage()) runFrom(curStage, Math.min(curIdx + 1, S.length - 1)); };
+$("prevBtn").onclick = () => { if (playerReady && isSentenceStage()) runFrom(curStage, Math.max(curIdx - 1, 0)); };
+$("rate").onchange = applyRate;
+$("showKo").onchange = () => { if (subMode === "fixed") showSentence(curIdx); };
+
+// 단일 문장 듣기 (표현/스크립트에서 탭)
+async function playOne(i) {
+  if (!playerReady) return;
+  const t = ++runToken; running = false; paused = false; updatePlayBtn();
+  subMode = "fixed"; curIdx = i; showSentence(i, { ko: true });
+  try { await playRange(S[i].start, S[i].end, t); } catch {}
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// ───────── 렌더링 ─────────
+function renderStages() {
+  const done = L ? progress().done || [] : [];
+  const order = stageOrder();
+  $("stages").innerHTML = order.map((i) =>
+    `<button class="stage ${i === curStage ? "active" : ""} ${done.includes(STAGES[i].id) ? "done" : ""}" data-i="${i}">${STAGES[i].name}</button>`).join("");
+  $("stages").querySelectorAll(".stage").forEach((b) => b.onclick = () => {
+    curStage = +b.dataset.i; curIdx = 0; showStageInfo();
+    if (playerReady) runFrom(curStage, 0);
+  });
+}
+function renderExpr() {
+  $("tab-expr").innerHTML = L.expressions.map((e) => `
+    <div class="card">
+      <h3>${esc(e.phrase)} <span class="chip cat-${e.category}">${CAT_KO[e.category] || e.category}</span></h3>
+      <div class="mean">${esc(e.meaning_ko)}</div>
+      <div class="exp">${esc(e.explanation_ko)}</div>
+      ${e.example_en ? `<div class="ex">${esc(e.example_en)}<br><span class="exp">${esc(e.example_ko)}</span></div>` : ""}
+      ${S[e.sentence_no] ? `<div class="src">“${esc(S[e.sentence_no].en)}” <button class="link" data-play="${e.sentence_no}">▶ 듣기</button></div>` : ""}
+    </div>`).join("") || `<p class="exp">정리할 어려운 표현이 없어요.</p>`;
+}
+function renderPron() {
+  $("tab-pron").innerHTML = (L.pronunciation_tips || []).map((p) => `
+    <div class="card"><h3>${esc(p.phrase)} → <span style="color:var(--accent)">${esc(p.sounds_like)}</span></h3><div class="exp">${esc(p.tip_ko)}</div></div>`).join("");
+}
+function renderScript() {
+  const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  $("tab-script").innerHTML = S.map((s, i) => `
+    <div class="line" data-play="${i}" id="line-${i}"><div class="t">${fmt(s.start)}</div>
+      <div>${s.speaker ? `<b style="color:var(--accent);font-size:12px">${esc(s.speaker)}</b><br>` : ""}${esc(s.en)}<div class="ko">${esc(s.ko)}</div></div></div>`).join("");
+}
+function highlightScript(i) {
+  document.querySelectorAll(".line.now").forEach((el) => el.classList.remove("now"));
+  $(`line-${i}`)?.classList.add("now");
+}
+function renderArchive(list) {
+  $("tab-archive").innerHTML = [...list].reverse().map((l) =>
+    `<a href="?d=${l.date}"><span>${l.date} ${l.type === "news" ? "📰" : "🎬"}</span>${esc(l.title_ko)}</a>`).join("") || "<p>아직 없어요.</p>";
+}
+document.addEventListener("click", (e) => {
+  const p = e.target.closest("[data-play]"); if (p) playOne(+p.dataset.play);
+  const tab = e.target.closest(".tab");
+  if (tab) {
+    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === tab));
+    ["expr", "pron", "script", "archive"].forEach((k) => $(`tab-${k}`).classList.toggle("hide", k !== tab.dataset.tab));
+  }
+});
+
+init();
+</script>
+</body>
+</html>

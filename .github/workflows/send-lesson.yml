@@ -1,0 +1,26 @@
+name: Send daily English lesson
+
+on:
+  schedule:
+    # 매일 22:00 UTC = 한국시간 07:00 (GitHub 사정으로 몇 분~십여 분 늦어질 수 있음)
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "보낼 날짜 (YYYY-MM-DD, 비우면 오늘)"
+        required: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Send to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+        run: node src/send.js ${{ github.event.inputs.date }}

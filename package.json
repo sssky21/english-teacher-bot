@@ -1,0 +1,19 @@
+{
+  "name": "english-teacher-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "매일 아침 7시 텔레그램으로 3~5분 영어 쉐도잉 수업을 보내는 봇",
+  "scripts": {
+    "generate": "node src/generate.js",
+    "send": "node src/send.js",
+    "chatid": "node src/chatid.js",
+    "test-transcript": "node src/transcript.js"
+  },
+  "dependencies": {
+    "youtube-transcript": "^1.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

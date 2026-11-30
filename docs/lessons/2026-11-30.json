@@ -1,0 +1,605 @@
+{
+  "date": "2026-11-30",
+  "type": "drama",
+  "topic": "The Office US",
+  "videoId": "Vmb1tqYqyII",
+  "title": "First Aid Fail - The Office US",
+  "channel": "The Office",
+  "seconds": 187,
+  "title_ko": "오피스 – 엉망진창 응급처치(CPR) 교육",
+  "summary_ko": "던더 미플린 직원들이 CPR 교육을 받는데, 마이클은 엉뚱한 질문을 하고, 박자 맞추는 노래로 'Stayin' Alive' 대신 'I Will Survive'를 부르다 다 같이 합창으로 빠져버립니다. 결국 '환자'는 죽고, 드와이트는 장기 기증자라며 마네킹을 갈라 장기를 찾고, 영화 '양들의 침묵'을 흉내 내 마네킹 얼굴까지 잘라냅니다. 나중에 데이비드 월리스가 이 일을 따져 묻자 마이클이 그럴듯하게 둘러댑니다.",
+  "level": "B2",
+  "wordCount": 530,
+  "sentences": [
+    {
+      "start": 3.77,
+      "end": 7.09,
+      "speaker": "Rose",
+      "en": "So, assessing the situation: are they breathing?",
+      "ko": "자, 상황을 파악해 봅시다. 숨을 쉬고 있나요?"
+    },
+    {
+      "start": 7.35,
+      "end": 11.07,
+      "speaker": "Michael",
+      "en": "No, Rose, they are not breathing.",
+      "ko": "아뇨, 로즈, 숨 안 쉬어요."
+    },
+    {
+      "start": 10.67,
+      "end": 12.97,
+      "speaker": "Michael",
+      "en": "And they have no arms or legs.",
+      "ko": "그리고 팔다리도 없어요."
+    },
+    {
+      "start": 13.24,
+      "end": 14.83,
+      "speaker": "Rose",
+      "en": "No, that's not part of it.",
+      "ko": "아뇨, 그건 해당 사항이 아니에요."
+    },
+    {
+      "start": 14.43,
+      "end": 16.31,
+      "speaker": "Michael",
+      "en": "Where are they?",
+      "ko": "팔다리는 어디 갔대요?"
+    },
+    {
+      "start": 15.91,
+      "end": 22.93,
+      "speaker": "Michael",
+      "en": "You know what, if we come across somebody with no arms or legs, do we bother resuscitating them?",
+      "ko": "있잖아요, 팔다리가 없는 사람을 마주치면 굳이 소생시켜야 하나요?"
+    },
+    {
+      "start": 22.53,
+      "end": 25.35,
+      "speaker": "Michael",
+      "en": "I mean, what kind of quality of life do we have there?",
+      "ko": "그러니까, 그런 상태면 삶의 질이 어떻겠냐고요."
+    },
+    {
+      "start": 24.95,
+      "end": 26.59,
+      "speaker": "",
+      "en": "I would wanna live with no legs.",
+      "ko": "난 다리 없어도 살고 싶을 것 같은데."
+    },
+    {
+      "start": 26.23,
+      "end": 28.31,
+      "speaker": "",
+      "en": "How about no arms?",
+      "ko": "팔이 없으면?"
+    },
+    {
+      "start": 27.91,
+      "end": 32.55,
+      "speaker": "",
+      "en": "No arms or legs is basically how you exist right now, Kevin. You don't do anything.",
+      "ko": "팔다리 없는 건 지금 네 상태랑 거의 같잖아, 케빈. 넌 아무것도 안 하니까."
+    },
+    {
+      "start": 32.29,
+      "end": 35.05,
+      "speaker": "Rose",
+      "en": "Alright, well, let's get back to it, 'cause you're losing him.",
+      "ko": "좋아요, 다시 해 봅시다. 환자가 숨이 넘어가고 있어요."
+    },
+    {
+      "start": 36.01,
+      "end": 40.93,
+      "speaker": "Rose",
+      "en": "Okay, too fast. Everyone, we need to pump at a pace of 100 beats per minute.",
+      "ko": "자, 너무 빨라요. 여러분, 분당 100회 속도로 눌러야 해요."
+    },
+    {
+      "start": 40.53,
+      "end": 42.88,
+      "speaker": "Kevin",
+      "en": "Uhh, okay. That's hard to keep track.",
+      "ko": "어, 네. 그거 세기 어렵네요."
+    },
+    {
+      "start": 42.48,
+      "end": 44.27,
+      "speaker": "Kevin",
+      "en": "How many is that per hour?",
+      "ko": "그럼 시간당으로는 몇 번이에요?"
+    },
+    {
+      "start": 43.87,
+      "end": 45.49,
+      "speaker": "",
+      "en": "How's that gonna help you?",
+      "ko": "그게 무슨 도움이 되는데?"
+    },
+    {
+      "start": 45.09,
+      "end": 47.09,
+      "speaker": "Kevin",
+      "en": "I will divide and then count to it.",
+      "ko": "나눈 다음에 그만큼 셀 거야."
+    },
+    {
+      "start": 46.69,
+      "end": 47.93,
+      "speaker": "",
+      "en": "Right.",
+      "ko": "그러시겠지."
+    },
+    {
+      "start": 47.53,
+      "end": 51.62,
+      "speaker": "Rose",
+      "en": "Okay, well, a good trick is to pump to the tune of \"Stayin' Alive\" by the Bee Gees.",
+      "ko": "자, 좋은 요령은 비지스의 'Stayin' Alive' 박자에 맞춰 누르는 거예요."
+    },
+    {
+      "start": 51.22,
+      "end": 52.61,
+      "speaker": "Rose",
+      "en": "Do you know that song?",
+      "ko": "그 노래 아세요?"
+    },
+    {
+      "start": 52.21,
+      "end": 55.37,
+      "speaker": "Michael",
+      "en": "Yes! Yes, I do. I love that song.",
+      "ko": "네! 알죠, 알아요. 그 노래 진짜 좋아해요."
+    },
+    {
+      "start": 54.97,
+      "end": 58.63,
+      "speaker": "Michael",
+      "en": "First I was afraid, I was petrified...",
+      "ko": "♪ 처음엔 두려웠어, 겁에 질려 얼어붙었지... ♪"
+    },
+    {
+      "start": 58.23,
+      "end": 60.13,
+      "speaker": "Rose",
+      "en": "No, it's...",
+      "ko": "아뇨, 그건..."
+    },
+    {
+      "start": 59.73,
+      "end": 63.85,
+      "speaker": "Rose",
+      "en": "Ah, ah, ah, ah, stayin' alive, stayin' alive. — Okay, gotcha.",
+      "ko": "♪ 아 아 아 아, 살아남아, 살아남아 ♪ — 아, 알겠다."
+    },
+    {
+      "start": 63.45,
+      "end": 66.75,
+      "speaker": "",
+      "en": "You were in the parking lot earlier! That's how I know you!",
+      "ko": "아까 주차장에 계셨죠! 그래서 낯이 익었구나!"
+    },
+    {
+      "start": 69.09,
+      "end": 78.01,
+      "speaker": "Everyone",
+      "en": "Ah, ah, ah, ah, stayin' alive, stayin' alive. Ah, ah, ah, ah, stayin' alive, stayin' alive.",
+      "ko": "♪ 아 아 아 아, 살아남아, 살아남아. 아 아 아 아, 살아남아, 살아남아 ♪"
+    },
+    {
+      "start": 77.61,
+      "end": 82.63,
+      "speaker": "Everyone",
+      "en": "Ah, you can tell by the way I use my walk, I'm a woman's man, no time to talk.",
+      "ko": "♪ 내 걸음걸이만 봐도 알 거야, 난 여자들의 남자, 말할 시간 없지 ♪"
+    },
+    {
+      "start": 82.23,
+      "end": 86.77,
+      "speaker": "Everyone",
+      "en": "Music loud and women warm, been kicked around since I was born.",
+      "ko": "♪ 시끄러운 음악과 따뜻한 여자들, 태어날 때부터 이리저리 치이며 살았지 ♪"
+    },
+    {
+      "start": 86.37,
+      "end": 92.73,
+      "speaker": "Everyone",
+      "en": "Well, it's alright, it's okay, you can look the other way. Rit dit doo, rit dit doo.",
+      "ko": "♪ 괜찮아, 상관없어, 못 본 척해도 돼. 릿 딧 두, 릿 딧 두 ♪"
+    },
+    {
+      "start": 92.37,
+      "end": 95.73,
+      "speaker": "Rose",
+      "en": "Okay, okay! Okay!",
+      "ko": "자, 자! 됐어요!"
+    },
+    {
+      "start": 95.43,
+      "end": 99.87,
+      "speaker": "Michael",
+      "en": "Stayin' alive, stayin' alive.",
+      "ko": "♪ 살아남아, 살아남아 ♪"
+    },
+    {
+      "start": 99.47,
+      "end": 105.73,
+      "speaker": "Rose",
+      "en": "Yeah, okay. You didn't maintain 100 beats per minute, and the ambulance didn't arrive because nobody called 911.",
+      "ko": "네, 좋아요. 분당 100회를 유지하지 못했고, 아무도 911에 전화를 안 해서 구급차도 안 왔어요."
+    },
+    {
+      "start": 105.33,
+      "end": 106.93,
+      "speaker": "Rose",
+      "en": "So, you lost 'em.",
+      "ko": "그래서 환자를 잃었어요."
+    },
+    {
+      "start": 106.53,
+      "end": 108.49,
+      "speaker": "Rose",
+      "en": "Okay, he's dead.",
+      "ko": "자, 그는 사망했어요."
+    },
+    {
+      "start": 108.09,
+      "end": 110.49,
+      "speaker": "Rose",
+      "en": "Anyone know what we do next? Anybody?",
+      "ko": "다음에 뭘 해야 하는지 아는 분? 누구 없어요?"
+    },
+    {
+      "start": 110.09,
+      "end": 111.09,
+      "speaker": "Michael",
+      "en": "Rose?",
+      "ko": "로즈는요?"
+    },
+    {
+      "start": 111.59,
+      "end": 112.87,
+      "speaker": "Rose",
+      "en": "...I have no idea.",
+      "ko": "...전혀 모르겠네요."
+    },
+    {
+      "start": 112.47,
+      "end": 113.57,
+      "speaker": "Rose",
+      "en": "Anyone else?",
+      "ko": "다른 분은요?"
+    },
+    {
+      "start": 113.17,
+      "end": 114.11,
+      "speaker": "",
+      "en": "We bury him.",
+      "ko": "묻어요."
+    },
+    {
+      "start": 113.71,
+      "end": 115.05,
+      "speaker": "Dwight",
+      "en": "Wrong.",
+      "ko": "땡."
+    },
+    {
+      "start": 114.65,
+      "end": 118.27,
+      "speaker": "Dwight",
+      "en": "Check for an organ donor card. If he has one, we only have minutes to harvest.",
+      "ko": "장기 기증 카드가 있는지 확인해야죠. 있으면 적출할 시간이 몇 분밖에 없어요."
+    },
+    {
+      "start": 117.87,
+      "end": 119.39,
+      "speaker": "",
+      "en": "He has no wallet, I checked.",
+      "ko": "지갑 없어, 내가 확인했어."
+    },
+    {
+      "start": 119.01,
+      "end": 120.43,
+      "speaker": "Dwight",
+      "en": "He is an organ donor.",
+      "ko": "이 사람은 장기 기증자예요."
+    },
+    {
+      "start": 120.03,
+      "end": 121.01,
+      "speaker": "",
+      "en": "He is?",
+      "ko": "그래?"
+    },
+    {
+      "start": 120.61,
+      "end": 123.67,
+      "speaker": "Dwight",
+      "en": "Yep. Give me some ice in a styrofoam bucket!",
+      "ko": "그럼. 스티로폼 통에 얼음 좀 가져와!"
+    },
+    {
+      "start": 123.27,
+      "end": 125.83,
+      "speaker": "Dwight",
+      "en": "Here we go.",
+      "ko": "자, 시작한다."
+    },
+    {
+      "start": 125.43,
+      "end": 127.05,
+      "speaker": "Angela",
+      "en": "Oh my God!",
+      "ko": "세상에!"
+    },
+    {
+      "start": 126.71,
+      "end": 129.71,
+      "speaker": "Kelly",
+      "en": "Dwight! Dwight, what are you...",
+      "ko": "드와이트! 드와이트, 지금 뭐 하는..."
+    },
+    {
+      "start": 129.31,
+      "end": 133.01,
+      "speaker": "Dwight",
+      "en": "We search for the organs. Where's the heart, the precious heart?",
+      "ko": "장기를 찾는다. 심장은 어디 있지, 그 귀한 심장은?"
+    },
+    {
+      "start": 132.61,
+      "end": 135.05,
+      "speaker": "Stanley",
+      "en": "I'm not feeling well. I need to sit down.",
+      "ko": "속이 안 좋아. 좀 앉아야겠어."
+    },
+    {
+      "start": 134.79,
+      "end": 141.79,
+      "speaker": "",
+      "en": "Hey, Stanley, are you okay?",
+      "ko": "스탠리, 괜찮아요?"
+    },
+    {
+      "start": 141.39,
+      "end": 143.67,
+      "speaker": "Stanley",
+      "en": "Oh my God. Dwight!",
+      "ko": "맙소사. 드와이트!"
+    },
+    {
+      "start": 143.27,
+      "end": 146.71,
+      "speaker": "Dwight",
+      "en": "\"Clarice.\"",
+      "ko": "\"클라리스.\""
+    },
+    {
+      "start": 146.31,
+      "end": 150.53,
+      "speaker": "David",
+      "en": "Can you tell me why you had to cut the face off the dummy?",
+      "ko": "왜 마네킹 얼굴을 잘라내야 했는지 설명해 줄 수 있나?"
+    },
+    {
+      "start": 150.13,
+      "end": 152.95,
+      "speaker": "Dwight",
+      "en": "I didn't think it was very realistic in the movie.",
+      "ko": "영화에서 그 장면이 별로 사실적이지 않다고 생각했거든요."
+    },
+    {
+      "start": 152.55,
+      "end": 154.75,
+      "speaker": "Dwight",
+      "en": "It turns out... it's pretty realistic.",
+      "ko": "알고 보니... 꽤 사실적이더라고요."
+    },
+    {
+      "start": 154.45,
+      "end": 158.33,
+      "speaker": "Michael",
+      "en": "We had to pay for it. Cost us 3,500 dollars.",
+      "ko": "변상해야 했어요. 3,500달러 들었죠."
+    },
+    {
+      "start": 157.93,
+      "end": 161.33,
+      "speaker": "David",
+      "en": "5,300 dollars for a dummy? Wow...",
+      "ko": "마네킹 하나에 5,300달러? 와..."
+    },
+    {
+      "start": 160.93,
+      "end": 163.16,
+      "speaker": "Michael",
+      "en": "Well, okay. Look.",
+      "ko": "음, 그게요. 보세요."
+    },
+    {
+      "start": 162.76,
+      "end": 166.69,
+      "speaker": "Michael",
+      "en": "David, this is why we have training.",
+      "ko": "데이비드, 이래서 교육이 있는 거예요."
+    },
+    {
+      "start": 166.29,
+      "end": 173.67,
+      "speaker": "Michael",
+      "en": "We start with the dummy, and we learn from our mistakes, and now Dwight knows not to cut the face off a real person.",
+      "ko": "마네킹으로 시작해서 실수에서 배우는 거죠. 이제 드와이트는 진짜 사람 얼굴은 자르면 안 된다는 걸 알게 됐잖아요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "come across",
+      "category": "phrasal_verb",
+      "meaning_ko": "(우연히) 마주치다, 발견하다",
+      "explanation_ko": "계획하지 않았는데 우연히 사람이나 물건을 만나거나 발견할 때 씁니다. 일상 회화와 글 모두에서 아주 자주 쓰여요.",
+      "example_en": "I came across an old photo of us while cleaning.",
+      "example_ko": "청소하다가 우리 옛날 사진을 우연히 발견했어.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "bother -ing",
+      "category": "colloquial",
+      "meaning_ko": "굳이 ~하다, 애써 ~하다",
+      "explanation_ko": "'do we bother resuscitating'은 '굳이 소생시킬 필요가 있나?'라는 뜻이에요. 해 봐야 소용없지 않냐는 뉘앙스가 담겨 있습니다. 'Don't bother.'(신경 쓰지 마/굳이 안 해도 돼)도 자주 씁니다.",
+      "example_en": "Don't bother calling him. He never picks up.",
+      "example_ko": "굳이 걔한테 전화하지 마. 절대 안 받아.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "quality of life",
+      "category": "news_jargon",
+      "meaning_ko": "삶의 질",
+      "explanation_ko": "의료·복지 뉴스에 자주 나오는 표현입니다. 마이클은 팔다리 없는 사람은 살릴 가치가 없지 않냐는 무례한 말을 진지하게 하는데, 이 부조리함이 웃음 포인트예요.",
+      "example_en": "The new treatment greatly improved her quality of life.",
+      "example_ko": "새 치료법 덕분에 그녀의 삶의 질이 크게 좋아졌다.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "get back to it",
+      "category": "phrasal_verb",
+      "meaning_ko": "(하던 일로) 다시 돌아가다",
+      "explanation_ko": "딴 얘기로 샌 뒤 원래 하던 일을 다시 하자고 할 때 씁니다. 'Let's get back to work.'와 비슷해요.",
+      "example_en": "Okay, break's over. Let's get back to it.",
+      "example_ko": "자, 쉬는 시간 끝. 다시 하자.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "you're losing him",
+      "category": "idiom",
+      "meaning_ko": "환자가 죽어가고 있다",
+      "explanation_ko": "의료 현장에서 'lose a patient'는 '환자를 잃다(사망하다)'라는 뜻이에요. 'We're losing him!'은 의학 드라마의 단골 대사입니다. 뒤에 나오는 'you lost 'em'은 '환자를 잃었다'는 뜻이에요.",
+      "example_en": "His pulse is dropping. We're losing him!",
+      "example_ko": "맥박이 떨어져요. 환자가 위험해요!",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "keep track (of)",
+      "category": "idiom",
+      "meaning_ko": "(수·상황을) 계속 파악하다, 놓치지 않고 세다",
+      "explanation_ko": "원래는 'keep track of something' 형태로 씁니다. 케빈은 'of'를 빼고 말했는데, 구어에서는 이렇게 흔히 생략돼요.",
+      "example_en": "It's hard to keep track of all these passwords.",
+      "example_ko": "이 비밀번호들을 다 기억하기가 힘들어.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "to the tune of",
+      "category": "idiom",
+      "meaning_ko": "~의 곡조(박자)에 맞춰",
+      "explanation_ko": "노래 멜로디나 박자에 맞춘다는 뜻이에요. 참고로 'to the tune of $500'처럼 쓰면 '무려 500달러나 되는'이라는 전혀 다른 뜻이 됩니다.",
+      "example_en": "The kids clapped to the tune of the song.",
+      "example_ko": "아이들이 노래 박자에 맞춰 박수를 쳤다.",
+      "sentence_no": 19
+    },
+    {
+      "phrase": "Stayin' Alive / First I was afraid",
+      "category": "cultural",
+      "meaning_ko": "CPR 박자 노래 vs. 엉뚱한 노래",
+      "explanation_ko": "비지스의 'Stayin' Alive'는 약 분당 100박자라 실제 미국 CPR 교육에서 추천하는 곡이에요. 그런데 마이클은 글로리아 게이너의 'I Will Survive'를 부릅니다. 둘 다 '살아남는다'는 내용의 디스코 곡이라 헷갈린 거죠. 이 개그를 이해하려면 이 배경을 알아야 합니다.",
+      "example_en": "Do chest compressions to the beat of 'Stayin' Alive.'",
+      "example_ko": "'Stayin' Alive' 박자에 맞춰 가슴 압박을 하세요.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "gotcha",
+      "category": "colloquial",
+      "meaning_ko": "알았어, 이해했어",
+      "explanation_ko": "'(I've) got you'를 줄인 구어체로, '무슨 말인지 알겠다'는 뜻이에요. 친구나 동료 사이에서 편하게 쓰고, 격식 있는 자리에서는 피하는 게 좋습니다.",
+      "example_en": "Meet at six by the front door? Gotcha.",
+      "example_ko": "6시에 정문 앞에서 보자고? 알겠어.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "look the other way",
+      "category": "idiom",
+      "meaning_ko": "못 본 척하다, 눈감아 주다",
+      "explanation_ko": "노래 가사에 나온 표현인데, 잘못된 일을 알면서도 모른 척할 때 일상에서도 자주 씁니다.",
+      "example_en": "The manager just looked the other way when people came in late.",
+      "example_ko": "매니저는 사람들이 지각해도 그냥 눈감아 줬다.",
+      "sentence_no": 35
+    },
+    {
+      "phrase": "been kicked around",
+      "category": "idiom",
+      "meaning_ko": "이리저리 치이며 푸대접받다",
+      "explanation_ko": "'kick around'는 누군가를 함부로 대하거나 괴롭힌다는 뜻이에요. 가사에서는 '태어날 때부터 고생하며 살았다'는 의미입니다.",
+      "example_en": "I'm tired of being kicked around by my boss.",
+      "example_ko": "상사한테 치이는 것도 이제 지겨워.",
+      "sentence_no": 34
+    },
+    {
+      "phrase": "harvest (organs)",
+      "category": "news_jargon",
+      "meaning_ko": "(장기를) 적출하다",
+      "explanation_ko": "원래 '수확하다'라는 뜻인데, 의료 분야에서는 장기 적출을 말합니다. 드와이트가 이 섬뜩한 표현을 아무렇지 않게 쓰는 게 웃음 포인트예요.",
+      "example_en": "Doctors must harvest the organs quickly after death.",
+      "example_ko": "의사들은 사망 후 신속하게 장기를 적출해야 한다.",
+      "sentence_no": 51
+    },
+    {
+      "phrase": "Clarice",
+      "category": "cultural",
+      "meaning_ko": "영화 '양들의 침묵' 패러디",
+      "explanation_ko": "영화 '양들의 침묵(The Silence of the Lambs)'에서 식인 살인마 한니발 렉터는 FBI 요원 클라리스의 이름을 섬뜩하게 부릅니다. 경찰관 얼굴 가죽을 벗겨 뒤집어쓰는 장면도 있어요. 드와이트는 마네킹 얼굴을 잘라 쓰고 이 장면을 흉내 낸 겁니다. 'in the movie'도 이 영화를 가리켜요.",
+      "example_en": "He whispered 'Hello, Clarice' and everyone laughed nervously.",
+      "example_ko": "그가 '안녕, 클라리스'라고 속삭이자 다들 어색하게 웃었다.",
+      "sentence_no": 67
+    },
+    {
+      "phrase": "It turns out",
+      "category": "colloquial",
+      "meaning_ko": "알고 보니 ~이다",
+      "explanation_ko": "예상과 다른 사실을 알게 됐을 때 쓰는 아주 흔한 표현이에요. 'Turns out...'처럼 앞을 생략하기도 합니다.",
+      "example_en": "It turns out she was right all along.",
+      "example_ko": "알고 보니 그녀가 처음부터 옳았어.",
+      "sentence_no": 71
+    },
+    {
+      "phrase": "3,500 / 5,300",
+      "category": "wordplay",
+      "meaning_ko": "숫자 말실수 개그",
+      "explanation_ko": "마이클은 3,500달러라고 했는데 데이비드는 5,300달러로 잘못 알아듣습니다. 숫자 앞뒤가 뒤바뀐 대사 자체가 작은 개그예요. 쉐도잉할 때 원래 들리는 숫자 그대로 따라 하세요.",
+      "example_en": "Wait, did you say fifteen or fifty?",
+      "example_ko": "잠깐, 15라고 했어 50이라고 했어?",
+      "sentence_no": 73
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "I would wanna live",
+      "sounds_like": "아이 우드 워너 리브",
+      "tip_ko": "'want to'는 '워너(wanna)'로 줄어듭니다. 'would'의 d도 약하게 흘려 발음하세요."
+    },
+    {
+      "phrase": "'cause you're losing him",
+      "sounds_like": "커즈 유어 루징 임",
+      "tip_ko": "'because'는 '커즈'로 줄고, 'him'의 h는 탈락해서 '루징임'처럼 이어집니다."
+    },
+    {
+      "phrase": "How's that gonna help you?",
+      "sounds_like": "하우즈 댓 거나 헬퓨",
+      "tip_ko": "'going to'는 '거나'로 줄어요. 'help you'는 연음되어 '헬퓨'처럼 들립니다."
+    },
+    {
+      "phrase": "you lost 'em",
+      "sounds_like": "유 로스텀",
+      "tip_ko": "'them'은 th가 빠져 ''em(엄)'으로 약해지고, 앞의 'lost'와 붙어 '로스텀'이 됩니다."
+    },
+    {
+      "phrase": "Give me some ice",
+      "sounds_like": "기미 써마이스",
+      "tip_ko": "'give me'는 '기미'로 줄고, 'some ice'는 m과 모음이 이어져 '써마이스'가 됩니다."
+    },
+    {
+      "phrase": "cut the face off",
+      "sounds_like": "컷더 페이써프",
+      "tip_ko": "'cut'의 t는 거의 소리 나지 않고 멈추기만 해요. 'face off'는 s와 모음이 이어져 '페이써프'처럼 들립니다."
+    }
+  ],
+  "createdAt": "2026-11-30T05:59:43.049Z"
+}
