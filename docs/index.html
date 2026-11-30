@@ -75,6 +75,15 @@
   .done-box { text-align: center; padding: 18px 8px; }
   .done-box .big { font-size: 40px; }
   .hide { display: none !important; }
+  .video.tap { outline: 3px solid var(--warn); outline-offset: 2px; animation: pulse 1.2s infinite; }
+  @keyframes pulse { 50% { outline-color: transparent; } }
+  .tapmsg { background: #fff4e0; color: #8a4b00; border-radius: 10px; padding: 10px 12px; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+  @media (prefers-color-scheme: dark) { .tapmsg { background: #3a2a10; color: #ffcf7a; } }
+  #recBtn.on { background: #e5484d; color: #fff; }
+  .rec-row { display: flex; flex-direction: column; gap: 6px; }
+  .rec-row audio { width: 100%; height: 36px; }
+  .rec-actions { display: flex; gap: 12px; font-size: 13px; }
+  .rec-actions a { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -90,6 +99,7 @@
   <div class="stages" id="stages"></div>
 
   <section class="panel">
+    <div class="tapmsg hide" id="tapMsg">👆 위 영상 화면의 ▶ 버튼을 직접 한 번 눌러 주세요.<br><span style="font-weight:400">휴대폰은 처음 한 번은 직접 눌러야 재생돼요. 그 뒤로는 자동으로 진행됩니다.</span></div>
     <div class="status"><span id="stageName"></span><span id="counter"></span></div>
     <div class="guide" id="guide"></div>
     <div class="sub" id="sub"></div>
@@ -98,11 +108,13 @@
       <button class="btn" id="prevBtn" title="이전 문장">⏮</button>
       <button class="btn primary" id="playBtn">▶ 학습 시작</button>
       <button class="btn" id="nextBtn" title="다음 문장">⏭</button>
+      <button class="btn" id="recBtn" title="지금 문장 녹음하기">🎙</button>
     </div>
     <div class="toggles">
       <label>속도 <select id="rate"><option>0.75</option><option>0.9</option><option selected>1</option></select></label>
       <label><input type="checkbox" id="showKo"> 한국어 번역 보기</label>
       <label>따라말하기 시간 <select id="gapScale"><option value="1">보통</option><option value="1.5">넉넉히</option><option value="2">아주 넉넉히</option></select></label>
+      <label><input type="checkbox" id="recOn"> 🎙 따라 말할 때 녹음</label>
     </div>
   </section>
 
@@ -110,9 +122,11 @@
     <button class="tab active" data-tab="expr">표현 정리</button>
     <button class="tab" data-tab="pron">발음 팁</button>
     <button class="tab" data-tab="script">전체 스크립트</button>
+    <button class="tab" data-tab="recs">내 녹음</button>
     <button class="tab" data-tab="archive">지난 수업</button>
   </nav>
   <section id="tab-expr"></section>
+  <section id="tab-recs" class="hide"></section>
   <section id="tab-pron" class="hide"></section>
   <section id="tab-script" class="hide"></section>
   <section id="tab-archive" class="hide archive"></section>
@@ -162,7 +176,8 @@ async function init() {
   $("title").textContent = L.title_ko;
   $("orig").textContent = `${L.title} — ${L.channel}`;
   document.title = `${L.title_ko} · 영어 쉐도잉`;
-  renderStages(); renderExpr(); renderPron(); renderScript();
+  renderStages(); renderExpr(); renderPron(); renderScript(); renderRecs();
+  if (REC.supported && localStorage.getItem("recOn")) $("recOn").checked = true;
   const saved = progress();
   curStage = params.get("mode") === "review" ? STAGES.findIndex((s) => s.id === REVIEW_STAGES[0]) : Math.min(saved.next ?? 0, STAGES.length - 1);
   showStageInfo();
@@ -177,6 +192,7 @@ function createPlayer() {
     playerVars: { playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3, start: Math.floor(S[0]?.start ?? 0) },
     events: {
       onReady: () => { playerReady = true; applyRate(); try { player.unloadModule("captions"); } catch {} },
+      onStateChange: (e) => { ytState = e.data; },
     },
   });
 }
@@ -193,21 +209,128 @@ function progress(update) {
 function check(t) { if (t !== runToken) throw CANCEL; }
 async function waitWhilePaused(t) { while (paused) { await sleep(100); check(t); } }
 
+// YT 상태: -1 시작전, 0 끝, 1 재생, 2 일시정지, 3 버퍼링, 5 대기
+let ytState = -1;
+function setNeedTap(on) {
+  $("tapMsg").classList.toggle("hide", !on);
+  document.querySelector(".video").classList.toggle("tap", on);
+  if (on) document.querySelector(".video").scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 async function playRange(start, end, t) {
   check(t);
   player.seekTo(start, true);
   player.playVideo();
-  const t0 = performance.now();
-  while (true) {
-    await sleep(60); check(t);
-    if (paused) { player.pauseVideo(); await waitWhilePaused(t); player.playVideo(); }
-    const ct = player.getCurrentTime();
-    setBar((ct - start) / (end - start), false);
-    if (ct >= end) break;
-    // 광고/버퍼링 등으로 너무 오래 걸리면 안전하게 탈출
-    if (performance.now() - t0 > (end - start) * 1000 / rate() + 60000) break;
+  let last = performance.now(), notPlayingSince = last, playedMs = 0, askedTap = false;
+  try {
+    while (true) {
+      await sleep(60); check(t);
+      if (paused) { player.pauseVideo(); await waitWhilePaused(t); player.playVideo(); last = notPlayingSince = performance.now(); }
+      const now = performance.now();
+      if (ytState === 1) {
+        if (askedTap) { askedTap = false; setNeedTap(false); player.seekTo(start, true); } // 직접 누른 뒤 구간 처음부터
+        notPlayingSince = now; playedMs += now - last;
+      } else if (ytState !== 3 && now - notPlayingSince > 1500 && !askedTap) {
+        // 휴대폰 자동재생 차단 등으로 멈춤 → 사용자가 영상의 ▶를 직접 누르도록 안내
+        askedTap = true; setNeedTap(true);
+      }
+      last = now;
+      const ct = player.getCurrentTime();
+      setBar((ct - start) / (end - start), false);
+      if (ct >= end) break;
+      // 실제 재생시간이 너무 길어지면(광고 등) 안전하게 탈출
+      if (playedMs > (end - start) * 1000 / rate() + 30000) break;
+    }
+  } finally {
+    if (askedTap) setNeedTap(false);
   }
   player.pauseVideo();
+}
+
+// ───────── 녹음 ─────────
+const REC = { supported: !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder), mime: "", manual: null };
+if (REC.supported) REC.mime = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find((m) => MediaRecorder.isTypeSupported(m)) || "";
+const recOn = () => REC.supported && $("recOn").checked;
+const pad = (i) => String(i).padStart(3, "0");
+const sKey = (i) => `${L.date}|s|${pad(i)}`;
+
+// 휴대폰에서 내 녹음 재생이 막히지 않도록, 첫 터치 때 오디오 요소를 미리 "열어" 둠
+const audioEl = new Audio(); audioEl.setAttribute("playsinline", "");
+let audioUnlocked = false;
+function unlockAudio() {
+  if (audioUnlocked) return; audioUnlocked = true;
+  const n = 800, b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
+  const w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true); v.setUint32(28, 16000, true);
+  v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, n * 2, true);
+  audioEl.src = URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
+  audioEl.play().catch(() => {});
+}
+function recFail(e) {
+  if (e) console.warn(e);
+  $("recOn").checked = false;
+  $("guide").textContent = "🎙 마이크를 쓸 수 없어요. 마이크 권한을 허용해 주세요. 텔레그램 안에서 안 되면 오른쪽 위 ⋯ 메뉴 → '브라우저에서 열기'로 Safari/Chrome에서 열어 주세요.";
+}
+async function startRec() {
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+  const mr = new MediaRecorder(stream, REC.mime ? { mimeType: REC.mime } : undefined);
+  const chunks = [];
+  mr.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  mr.start();
+  return {
+    stop: () => new Promise((res) => {
+      mr.onstop = () => { stream.getTracks().forEach((tr) => tr.stop()); res(new Blob(chunks, { type: mr.mimeType || REC.mime || "audio/webm" })); };
+      mr.stop();
+    }),
+  };
+}
+async function playBlob(blob, t) {
+  const url = URL.createObjectURL(blob);
+  audioEl.src = url;
+  try { await audioEl.play(); } catch { URL.revokeObjectURL(url); return; }
+  try {
+    while (!audioEl.ended) {
+      await sleep(100);
+      if (t !== undefined) check(t);
+      if (paused && !audioEl.paused) audioEl.pause();
+      if (!paused && audioEl.paused && !audioEl.ended) audioEl.play().catch(() => {});
+    }
+  } finally { audioEl.pause(); URL.revokeObjectURL(url); }
+}
+
+// 녹음 저장소 (이 기기 브라우저 안에만 저장, 서버로 전송하지 않음)
+const dbp = new Promise((res, rej) => {
+  const r = indexedDB.open("shadowing", 1);
+  r.onupgradeneeded = () => r.result.createObjectStore("recs");
+  r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+});
+async function idbDo(fn) {
+  const d = await dbp;
+  return new Promise((res, rej) => { const tx = d.transaction("recs", "readwrite"); fn(tx.objectStore("recs")); tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
+}
+const saveRec = (key, val) => idbDo((s) => s.put(val, key)).catch(console.warn);
+const delRec = (key) => idbDo((s) => s.delete(key));
+async function listRecs(date) {
+  const d = await dbp;
+  return new Promise((res) => {
+    const out = [];
+    const req = d.transaction("recs").objectStore("recs").openCursor(IDBKeyRange.bound(`${date}|`, `${date}|￿`));
+    req.onsuccess = (e) => { const c = e.target.result; if (c) { out.push({ key: c.key, ...c.value }); c.continue(); } else res(out); };
+    req.onerror = () => res(out);
+  });
+}
+
+/** 따라 말하는 시간(gap) 동안 녹음. 녹음이 꺼져 있으면 보통 gap */
+async function gapWithRec(seconds, t, label, idx) {
+  if (!recOn()) { await gap(seconds, t, label); return null; }
+  let r;
+  try { r = await startRec(); } catch (e) { recFail(e); await gap(seconds, t, label); return null; }
+  let blob;
+  try { await gap(seconds, t, "🎙 " + label.replace(/^\S+\s/, "") + " (녹음 중)"); }
+  finally { blob = await r.stop(); }
+  await saveRec(sKey(idx), { date: L.date, kind: "s", idx, blob, at: Date.now() });
+  return blob;
 }
 
 async function gap(seconds, t, label = "🗣 지금 따라 말하세요") {
@@ -283,7 +406,14 @@ async function stageShadow(t) {
       setCounter(`문장 <b>${curIdx + 1}</b>/${S.length} · ${r}/3`);
       showSentence(curIdx, { en: r < 3 ? "full" : "cloze" });
       await playRange(s.start, s.end, t);
-      await gap((sentDur(s) * 1.2 + 0.8) * gapScale(), t);
+      const seconds = (sentDur(s) * 1.2 + 0.8) * gapScale();
+      if (r === 3 && recOn()) {
+        // 마지막 회차는 녹음 → 원문 자막 보며 내 목소리 바로 듣기
+        const blob = await gapWithRec(seconds, t, "🗣 지금 따라 말하세요", curIdx);
+        if (blob) { showSentence(curIdx); setSay("🔊 내 목소리"); await playBlob(blob, t); await sleep(300); }
+      } else {
+        await gap(seconds, t);
+      }
     }
   }
 }
@@ -293,17 +423,27 @@ async function stageRecall(t) {
     const s = S[curIdx];
     setCounter(`문장 <b>${curIdx + 1}</b>/${S.length}`);
     showSentence(curIdx, { en: "cloze", ko: true });
-    await gap((sentDur(s) * 1.5 + 1.5) * gapScale(), t, "🧠 먼저 기억해서 말해 보세요");
+    const blob = await gapWithRec((sentDur(s) * 1.5 + 1.5) * gapScale(), t, "🧠 먼저 기억해서 말해 보세요", curIdx);
     showSentence(curIdx, { en: "full", ko: true });
-    setSay("✅ 정답 확인");
+    setSay("✅ 원어민 소리");
     await playRange(s.start, s.end, t);
+    if (blob) { setSay("🔊 내 목소리"); await playBlob(blob, t); }
     await sleep(700);
   }
 }
 async function stageFinal(t) {
   subMode = "none"; setCounter("1회");
-  $("sub").innerHTML = `<div class="en hidden">🎤 영상과 동시에 따라 말하세요</div>`;
-  await playRange(...fullRange(), t);
+  let r = null;
+  if (recOn()) { try { r = await startRec(); } catch (e) { recFail(e); } }
+  $("sub").innerHTML = `<div class="en hidden">${r ? "🎙 녹음 중 · 영상과 동시에 따라 말하세요<br><small>이어폰을 끼면 내 목소리만 깨끗하게 녹음돼요</small>" : "🎤 영상과 동시에 따라 말하세요"}</div>`;
+  try {
+    await playRange(...fullRange(), t);
+  } finally {
+    if (r) {
+      const blob = await r.stop();
+      if (t === runToken) { await saveRec(`${L.date}|f|${Date.now()}`, { date: L.date, kind: "f", blob, at: Date.now() }); renderRecs(); }
+    }
+  }
 }
 
 // ───────── 단계 진행 ─────────
@@ -334,7 +474,7 @@ async function runFrom(stageIdx, sentenceIdx = 0) {
 function finish() {
   subMode = "none";
   progress({ completed: true, next: 0 });
-  $("sub").innerHTML = `<div class="done-box"><div class="big">🎉</div><b>오늘 수업 완료!</b><div class="ko">출퇴근길에 ⑥번만 한 번 더 해 보면 완벽하게 외워져요. 내일 아침 7시에 또 만나요.</div></div>`;
+  $("sub").innerHTML = `<div class="done-box"><div class="big">🎉</div><b>오늘 수업 완료!</b><div class="ko">출퇴근길에 ⑥번만 한 번 더 해 보면 완벽하게 외워져요. 내일 아침 7시에 또 만나요.</div>${recOn() ? `<div class="ko" style="margin-top:8px"><button class="link" data-tabgo="recs">🎧 방금 녹음한 내 목소리 들어보기</button></div>` : ""}</div>`;
   setCounter(""); setBar(1, false);
 }
 function showStageInfo() {
@@ -348,6 +488,7 @@ function updatePlayBtn() {
 
 $("playBtn").onclick = () => {
   if (!playerReady) return;
+  if (recOn()) unlockAudio();
   if (!running) return runFrom(curStage, curIdx);
   paused = !paused; if (paused) player.pauseVideo();
   updatePlayBtn();
@@ -356,6 +497,42 @@ const isSentenceStage = () => ["sent", "shadow", "recall"].includes(STAGES[curSt
 $("nextBtn").onclick = () => { if (playerReady && isSentenceStage()) runFrom(curStage, Math.min(curIdx + 1, S.length - 1)); };
 $("prevBtn").onclick = () => { if (playerReady && isSentenceStage()) runFrom(curStage, Math.max(curIdx - 1, 0)); };
 $("rate").onchange = applyRate;
+
+// 녹음 켜기: 이때 마이크 권한을 미리 받아 둠
+$("recOn").onchange = async () => {
+  if (!$("recOn").checked) return;
+  if (!REC.supported) return recFail();
+  unlockAudio();
+  try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach((tr) => tr.stop()); }
+  catch (e) { return recFail(e); }
+  localStorage.setItem("recOn", "1");
+  $("guide").textContent = "🎙 녹음이 켜졌어요. ④쉐도잉 3번째, ⑤암송, ⑥통째로 단계에서 내 목소리를 녹음해서 바로 들려줘요.";
+};
+$("recOn").addEventListener("change", () => { if (!$("recOn").checked) localStorage.removeItem("recOn"); });
+
+// 🎙 버튼: 지금 문장 하나만 수동 녹음 → 원어민 소리 → 내 목소리 순서로 비교
+$("recBtn").onclick = async () => {
+  if (!playerReady || !S.length) return;
+  if (!REC.supported) return recFail();
+  unlockAudio();
+  if (REC.manual) {
+    const { r, idx } = REC.manual; REC.manual = null;
+    $("recBtn").classList.remove("on"); $("recBtn").textContent = "🎙";
+    const blob = await r.stop();
+    await saveRec(sKey(idx), { date: L.date, kind: "s", idx, blob, at: Date.now() });
+    renderRecs();
+    const t = ++runToken;
+    try { setSay("✅ 원어민 소리"); await playRange(S[idx].start, S[idx].end, t); setSay("🔊 내 목소리"); await playBlob(blob, t); setSay(""); } catch {}
+    return;
+  }
+  ++runToken; running = false; paused = false; updatePlayBtn();
+  try { player.pauseVideo(); } catch {}
+  const idx = Math.max(0, subMode === "en" ? lastShown : curIdx);
+  subMode = "fixed"; curIdx = idx; showSentence(idx, { ko: true });
+  try { REC.manual = { r: await startRec(), idx }; } catch (e) { return recFail(e); }
+  $("recBtn").classList.add("on"); $("recBtn").textContent = "⏹";
+  setSay("🎙 녹음 중… 말한 뒤 ⏹ 를 누르세요");
+};
 $("showKo").onchange = () => { if (subMode === "fixed") showSentence(curIdx); };
 
 // 단일 문장 듣기 (표현/스크립트에서 탭)
@@ -402,16 +579,46 @@ function highlightScript(i) {
   document.querySelectorAll(".line.now").forEach((el) => el.classList.remove("now"));
   $(`line-${i}`)?.classList.add("now");
 }
+let recUrls = [];
+async function renderRecs() {
+  const box = $("tab-recs");
+  if (!REC.supported) { box.innerHTML = `<p class="exp">이 브라우저는 녹음을 지원하지 않아요. Safari나 Chrome에서 열어 주세요.</p>`; return; }
+  const recs = await listRecs(L.date).catch(() => []);
+  recUrls.forEach(URL.revokeObjectURL); recUrls = [];
+  const url = (b) => { const u = URL.createObjectURL(b); recUrls.push(u); return u; };
+  const ext = (b) => (b.type.includes("mp4") ? "m4a" : "webm");
+  const when = (at) => new Date(at).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+  const full = recs.filter((r) => r.kind === "f").sort((a, b) => b.at - a.at);
+  const sents = recs.filter((r) => r.kind === "s").sort((a, b) => a.idx - b.idx);
+  box.innerHTML = `
+    <div class="card"><div class="exp">
+      <b>사용법</b> · 위의 <b>🎙 따라 말할 때 녹음</b>을 켜면 ④쉐도잉 3번째, ⑤암송, ⑥통째로 단계에서 자동으로 녹음하고 바로 들려줘요.
+      <b>🎙 버튼</b>을 누르면 지금 문장만 따로 녹음할 수 있어요. 녹음은 이 휴대폰 안에만 저장돼요.
+    </div></div>
+    ${full.length ? `<h3 style="margin:14px 0 8px;font-size:16px">⑥ 통째로 따라 말하기 녹음</h3>` : ""}
+    ${full.map((r) => `<div class="card rec-row"><b style="font-size:14px">${when(r.at)}</b><audio controls preload="metadata" src="${url(r.blob)}"></audio>
+      <div class="rec-actions"><a download="shadowing-${L.date}.${ext(r.blob)}" href="${url(r.blob)}">⬇ 저장</a><button class="link" data-del="${esc(r.key)}">삭제</button></div></div>`).join("")}
+    ${sents.length ? `<h3 style="margin:14px 0 8px;font-size:16px">문장별 녹음 (원어민과 비교)</h3>` : ""}
+    ${sents.map((r) => `<div class="card rec-row"><div>${esc(S[r.idx]?.en ?? "")}</div>
+      <div class="rec-actions"><button class="link" data-play="${r.idx}">▶ 원어민 듣기</button><button class="link" data-del="${esc(r.key)}">삭제</button></div>
+      <audio controls preload="metadata" src="${url(r.blob)}"></audio></div>`).join("")}
+    ${!full.length && !sents.length ? `<p class="exp">아직 녹음이 없어요.</p>` : ""}`;
+}
+
 function renderArchive(list) {
   $("tab-archive").innerHTML = [...list].reverse().map((l) =>
     `<a href="?d=${l.date}"><span>${l.date} ${l.type === "news" ? "📰" : "🎬"}</span>${esc(l.title_ko)}</a>`).join("") || "<p>아직 없어요.</p>";
 }
 document.addEventListener("click", (e) => {
   const p = e.target.closest("[data-play]"); if (p) playOne(+p.dataset.play);
-  const tab = e.target.closest(".tab");
+  const del = e.target.closest("[data-del]"); if (del) delRec(del.dataset.del).then(renderRecs);
+  const go = e.target.closest("[data-tabgo]");
+  const tab = go ? document.querySelector(`.tab[data-tab="${go.dataset.tabgo}"]`) : e.target.closest(".tab");
   if (tab) {
     document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === tab));
-    ["expr", "pron", "script", "archive"].forEach((k) => $(`tab-${k}`).classList.toggle("hide", k !== tab.dataset.tab));
+    ["expr", "pron", "script", "recs", "archive"].forEach((k) => $(`tab-${k}`).classList.toggle("hide", k !== tab.dataset.tab));
+    if (tab.dataset.tab === "recs") renderRecs();
+    if (go) tab.scrollIntoView({ behavior: "smooth" });
   }
 });
 
