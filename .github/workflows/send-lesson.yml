@@ -2,8 +2,8 @@ name: Send daily English lesson
 
 on:
   schedule:
-    # 매일 22:00 UTC = 한국시간 07:00 (GitHub 사정으로 몇 분~십여 분 늦어질 수 있음)
-    - cron: "0 22 * * *"
+    # 매일 21:40 UTC = 한국시간 06:40 (GitHub 예약 실행은 정각에 특히 지연·누락이 잦아 일찍, 정각을 피해 설정 → 보통 7시 전후 도착)
+    - cron: "40 21 * * *"
   workflow_dispatch:
     inputs:
       date:
