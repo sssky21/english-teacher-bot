@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-07",
+  "type": "news",
+  "topic": "food restaurants",
+  "videoId": "UlwVdyMvyjI",
+  "title": "Hidden Cams Catch Food Being Transported in Unsafe Conditions",
+  "channel": "TODAY",
+  "seconds": 330,
+  "title_ko": "몰래카메라에 잡힌 식재료 운송 실태: 냉장도 안 된 차에 실린 생닭",
+  "summary_ko": "NBC TODAY 취재팀이 애틀랜타의 대형 식자재 유통업체(Restaurant Depot, Sysco)에서 생닭·고기·새우 같은 상하기 쉬운 식재료가 냉장 장치 없는 일반 차량에 실려 식당과 대학 식당으로 옮겨지는 모습을 몰래카메라로 취재했습니다. 더운 날 몇 시간씩 방치된 사례도 있었는데, 업체들은 운송 책임이 고객에게 있다고 밝혔습니다. 이른바 '라스트 마일' 배송은 정기적으로 단속하는 기관이 없다는 문제도 짚었습니다. 마지막으로 소비자가 할 수 있는 일로 카운티 위생 점검 사이트에서 등급을 확인하고 매니저에게 배송 방식을 물어보라고 조언합니다.",
+  "level": "B2",
+  "wordCount": 1027,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 6.61,
+      "speaker": "Reporter",
+      "en": "On some of Atlanta's hottest summer days, our hidden cameras spotted foods like raw chicken and meat being loaded",
+      "ko": "애틀랜타에서 가장 더운 여름날 중 며칠 동안, 저희 몰래카메라는 생닭과 고기 같은 식재료가 실리는 모습을 포착했습니다"
+    },
+    {
+      "start": 6.21,
+      "end": 13.57,
+      "speaker": "Reporter",
+      "en": "into unrefrigerated vehicles at major food distributors, then delivered to restaurants and other dining spots.",
+      "ko": "대형 식자재 유통업체에서 냉장 장치가 없는 차량에 실린 뒤, 식당과 다른 외식 업소로 배달되는 모습이었죠."
+    },
+    {
+      "start": 13.17,
+      "end": 16.49,
+      "speaker": "Reporter",
+      "en": "Is this considered safe? Is this part of your protocol?",
+      "ko": "이게 안전하다고 보시나요? 이게 회사 규정에 따른 건가요?"
+    },
+    {
+      "start": 16.09,
+      "end": 21.73,
+      "speaker": "Reporter",
+      "en": "FDA rules require most perishable foods to be kept at 41 degrees or below",
+      "ko": "FDA(미국 식품의약국) 규정에 따르면 상하기 쉬운 식품 대부분은 화씨 41도(약 5°C) 이하로 보관해야 합니다"
+    },
+    {
+      "start": 21.33,
+      "end": 29.45,
+      "speaker": "Reporter",
+      "en": "to prevent the growth of harmful bacteria like salmonella and E. coli that can poison your food even after being cooked.",
+      "ko": "조리한 뒤에도 음식을 오염시킬 수 있는 살모넬라균이나 대장균 같은 유해 세균의 번식을 막기 위해서죠."
+    },
+    {
+      "start": 29.05,
+      "end": 31.61,
+      "speaker": "Reporter",
+      "en": "What do you think watching that?",
+      "ko": "이 영상을 보니 어떤 생각이 드세요?"
+    },
+    {
+      "start": 31.21,
+      "end": 34.17,
+      "speaker": "Customer",
+      "en": "I... I think I... I shouldn't be eating here.",
+      "ko": "저… 저 여기서 먹으면 안 되겠네요."
+    },
+    {
+      "start": 33.77,
+      "end": 41.49,
+      "speaker": "Reporter",
+      "en": "After getting a tip, we set up watch in Atlanta at this Restaurant Depot, a national chain where restaurants come to pick up food.",
+      "ko": "제보를 받고 저희는 애틀랜타의 이 Restaurant Depot 매장에서 잠복 취재를 했습니다. 식당들이 식재료를 사 가는 전국 체인점이죠."
+    },
+    {
+      "start": 41.09,
+      "end": 52.81,
+      "speaker": "Reporter",
+      "en": "Their motto: \"Good business starts with food safety.\" But we saw employees helping to load raw chicken, meat, and lettuce into customer vehicles without refrigeration or even ice packs.",
+      "ko": "이곳의 모토는 '좋은 사업은 식품 안전에서 시작된다'입니다. 그런데 저희가 보니 직원들이 생닭, 고기, 양상추를 냉장 장치는커녕 아이스팩도 없는 고객 차량에 싣는 걸 돕고 있었습니다."
+    },
+    {
+      "start": 52.41,
+      "end": 61.33,
+      "speaker": "Reporter",
+      "en": "Here's how perishable food should be transported according to food safety experts, in a refrigerated truck like this with a cooler unit on top.",
+      "ko": "식품 안전 전문가들에 따르면 상하기 쉬운 식품은 이렇게 운송해야 합니다. 위에 냉각 장치가 달린 이런 냉장 트럭으로요."
+    },
+    {
+      "start": 60.93,
+      "end": 63.49,
+      "speaker": "Reporter",
+      "en": "It feels like a refrigerator inside.",
+      "ko": "안은 냉장고 같아요."
+    },
+    {
+      "start": 63.09,
+      "end": 68.69,
+      "speaker": "Reporter",
+      "en": "This truck is able to keep food at the proper temperatures even on the hottest days.",
+      "ko": "이 트럭은 아무리 더운 날에도 음식을 적정 온도로 유지할 수 있습니다."
+    },
+    {
+      "start": 68.29,
+      "end": 77.61,
+      "speaker": "Reporter",
+      "en": "But at Restaurant Depot, watch as this customer loads two dozen boxes of raw chicken wings into his pickup bed on an 80-degree day.",
+      "ko": "그런데 Restaurant Depot에서는 화씨 80도(약 27°C)인 날, 이 고객이 생닭 날개 스물네 상자를 픽업트럭 짐칸에 싣는 걸 보세요."
+    },
+    {
+      "start": 77.21,
+      "end": 81.29,
+      "speaker": "Reporter",
+      "en": "We followed as he made a stop, leaving the chicken in the hot sun.",
+      "ko": "저희가 따라가 보니 그는 닭고기를 뜨거운 햇볕 아래 둔 채 다른 곳에 들렀습니다."
+    },
+    {
+      "start": 80.89,
+      "end": 87.09,
+      "speaker": "Reporter",
+      "en": "Nearly an hour later, he brought the food inside this chicken wings restaurant.",
+      "ko": "거의 한 시간 뒤, 그는 이 치킨윙 가게 안으로 식재료를 들고 들어갔습니다."
+    },
+    {
+      "start": 86.69,
+      "end": 93.61,
+      "speaker": "Reporter",
+      "en": "The owner later told us this delivery was a one-time exception and not how they usually transport food. We showed our video to customers.",
+      "ko": "가게 주인은 나중에 이번 배송은 단 한 번의 예외였고 평소 운송 방식은 아니라고 했습니다. 저희는 이 영상을 손님들에게 보여줬습니다."
+    },
+    {
+      "start": 93.21,
+      "end": 97.29,
+      "speaker": "Customer",
+      "en": "That is nasty, nasty, nasty stuff.",
+      "ko": "진짜, 진짜, 진짜 역겹네요."
+    },
+    {
+      "start": 96.89,
+      "end": 103.69,
+      "speaker": "Reporter",
+      "en": "We also shared our findings with Lou Sica, a food safety expert who worked at the USDA for 25 years.",
+      "ko": "저희는 취재 결과를 USDA(미국 농무부)에서 25년간 일한 식품 안전 전문가 루 시카에게도 보여줬습니다."
+    },
+    {
+      "start": 103.29,
+      "end": 106.05,
+      "speaker": "Reporter",
+      "en": "How quickly can pathogens grow in this kind of condition?",
+      "ko": "이런 환경에서 병원균은 얼마나 빨리 번식하나요?"
+    },
+    {
+      "start": 105.65,
+      "end": 114.01,
+      "speaker": "Lou Sica",
+      "en": "At 80 degrees, they double in size every 20 minutes. They're increasing the risk that someone is going to get food poisoning.",
+      "ko": "화씨 80도에서는 20분마다 두 배로 불어납니다. 누군가 식중독에 걸릴 위험을 키우고 있는 거죠."
+    },
+    {
+      "start": 113.61,
+      "end": 119.33,
+      "speaker": "Reporter",
+      "en": "Our investigation also took us to Sysco, the largest food distributor in North America.",
+      "ko": "저희 취재는 북미 최대 식자재 유통업체인 Sysco로도 이어졌습니다."
+    },
+    {
+      "start": 118.93,
+      "end": 127.33,
+      "speaker": "Reporter",
+      "en": "At their will-call warehouse outside Atlanta, where restaurants come to pick up food orders, we watched this customer's unrefrigerated van being loaded with raw chicken.",
+      "ko": "식당들이 주문한 식재료를 직접 가지러 오는 애틀랜타 외곽의 픽업 전용 창고에서, 이 고객의 냉장 장치 없는 밴에 생닭이 실리는 걸 지켜봤습니다."
+    },
+    {
+      "start": 126.93,
+      "end": 136.93,
+      "speaker": "Reporter",
+      "en": "We followed it to Clayton State University, where the food was carted into a student dining facility after sitting unrefrigerated for nearly 2 hours on a hot day.",
+      "ko": "밴을 따라가 보니 클레이턴 주립대학교였는데, 더운 날 거의 2시간 동안 냉장도 안 된 채 있던 식재료가 카트에 실려 학생 식당으로 들어갔습니다."
+    },
+    {
+      "start": 136.53,
+      "end": 142.65,
+      "speaker": "Reporter",
+      "en": "In statements, the university told us it addresses food safety concerns promptly.",
+      "ko": "대학 측은 성명을 통해 식품 안전 문제에 신속히 대응하고 있다고 밝혔습니다."
+    },
+    {
+      "start": 142.25,
+      "end": 147.63,
+      "speaker": "Reporter",
+      "en": "Its dining vendor thanked us for bringing these concerns to their attention, saying health and safety are its highest priority.",
+      "ko": "급식 위탁업체는 문제를 알려줘서 고맙다며 건강과 안전이 최우선이라고 했습니다."
+    },
+    {
+      "start": 147.23,
+      "end": 153.85,
+      "speaker": "Reporter",
+      "en": "It's received no reports of illness or complaints, and it's conducting a detailed investigation.",
+      "ko": "발병 신고나 민원은 접수된 게 없으며, 자세히 조사하고 있다고 합니다."
+    },
+    {
+      "start": 153.45,
+      "end": 158.05,
+      "speaker": "Reporter",
+      "en": "Back at Sysco: Is this normal that you load food into people's cars that are not refrigerated?",
+      "ko": "다시 Sysco에서: 냉장도 안 되는 사람들 차에 식재료를 싣는 게 정상인가요?"
+    },
+    {
+      "start": 157.65,
+      "end": 161.93,
+      "speaker": "Reporter",
+      "en": "Both Sysco and Restaurant Depot declined to go on camera.",
+      "ko": "Sysco와 Restaurant Depot 모두 카메라 인터뷰를 거절했습니다."
+    },
+    {
+      "start": 161.53,
+      "end": 171.01,
+      "speaker": "Reporter",
+      "en": "In a statement, Restaurant Depot said while it doesn't deliver food to clients, it sells insulated bags and coolers and offers free frozen gel packs upon request.",
+      "ko": "Restaurant Depot은 성명에서 고객에게 식재료를 배달하지는 않지만, 보냉 가방과 아이스박스를 판매하고 요청하면 냉동 젤 아이스팩을 무료로 제공한다고 밝혔습니다."
+    },
+    {
+      "start": 170.61,
+      "end": 176.53,
+      "speaker": "Reporter",
+      "en": "Sysco told us it handles most deliveries to its customers in temperature-controlled trucks.",
+      "ko": "Sysco는 고객 배송 대부분을 온도 조절 트럭으로 한다고 했습니다."
+    },
+    {
+      "start": 176.13,
+      "end": 183.65,
+      "speaker": "Reporter",
+      "en": "The company said restaurants only pick up food themselves when they need it outside their normal delivery schedule.",
+      "ko": "식당들은 정규 배송 일정 외에 식재료가 필요할 때만 직접 가져간다는 게 회사 측 설명입니다."
+    },
+    {
+      "start": 183.25,
+      "end": 189.49,
+      "speaker": "Reporter",
+      "en": "And as with food purchased from grocery stores, those customers are responsible for proper handling, storage, and transportation.",
+      "ko": "그리고 마트에서 산 식품과 마찬가지로, 올바른 취급과 보관, 운송은 그 고객들의 책임이라고 했습니다."
+    },
+    {
+      "start": 189.09,
+      "end": 195.57,
+      "speaker": "Lou Sica",
+      "en": "They're covering their ass to make sure they don't have to take responsibility for that last mile, and that's... that's not right.",
+      "ko": "마지막 배송 구간에 대해선 책임 안 지려고 자기들 빠져나갈 구멍을 만들어 두는 거예요. 그건… 그건 옳지 않습니다."
+    },
+    {
+      "start": 195.17,
+      "end": 200.37,
+      "speaker": "Reporter",
+      "en": "How is this different than you and I picking up our groceries and driving half an hour to get home?",
+      "ko": "우리가 장을 보고 30분 운전해서 집에 가는 거랑 뭐가 다른가요?"
+    },
+    {
+      "start": 199.97,
+      "end": 209.05,
+      "speaker": "Lou Sica",
+      "en": "When you pick up the food from the grocery store, it's you, it's your family, right? These folks are delivering food to many different families, to many different consumers.",
+      "ko": "마트에서 장 보는 건 본인과 본인 가족 문제잖아요, 그렇죠? 이 사람들은 수많은 가정, 수많은 소비자에게 음식을 전달하는 거예요."
+    },
+    {
+      "start": 208.65,
+      "end": 212.97,
+      "speaker": "Lou Sica",
+      "en": "It's hundreds of people that are going to be affected.",
+      "ko": "수백 명이 피해를 볼 수 있는 거죠."
+    },
+    {
+      "start": 212.57,
+      "end": 219.65,
+      "speaker": "Reporter",
+      "en": "But the most extreme case we found was this customer at Restaurant Depot loading his van with raw chicken and shrimp.",
+      "ko": "그런데 저희가 찾은 가장 극단적인 사례는 Restaurant Depot에서 밴에 생닭과 새우를 싣던 이 고객이었습니다."
+    },
+    {
+      "start": 219.25,
+      "end": 228.85,
+      "speaker": "Reporter",
+      "en": "Then he hit the road, made a stop, and 45 minutes later, his van broke down. When a tow truck finally arrived, it hauled the van not to a mechanic,",
+      "ko": "그는 출발해서 한 곳에 들렀고, 45분 뒤 밴이 고장 났습니다. 마침내 견인차가 왔는데, 밴을 정비소가 아니라"
+    },
+    {
+      "start": 228.45,
+      "end": 241.01,
+      "speaker": "Reporter",
+      "en": "but here to this Indian restaurant, where employees unloaded the food into their kitchen after it had been unrefrigerated for more than two and a half hours on a 90-degree day. We spoke to the owner by phone.",
+      "ko": "바로 이 인도 음식점으로 끌고 왔습니다. 화씨 90도(약 32°C)인 날 두 시간 반 넘게 냉장되지 않은 식재료를 직원들이 주방으로 내렸습니다. 저희는 주인과 전화로 이야기했습니다."
+    },
+    {
+      "start": 240.61,
+      "end": 247.41,
+      "speaker": "Reporter",
+      "en": "After this food was in your broken-down van for more than 2 and 1/2 hours, why didn't you just take it straight to a dumpster?",
+      "ko": "이 식재료가 고장 난 밴에 두 시간 반 넘게 있었는데, 왜 그냥 바로 쓰레기통에 버리지 않으셨어요?"
+    },
+    {
+      "start": 247.01,
+      "end": 249.45,
+      "speaker": "Owner",
+      "en": "Ma'am, I'm... you just called me—",
+      "ko": "저기요, 제가… 방금 전화하셔서…"
+    },
+    {
+      "start": 249.05,
+      "end": 258.53,
+      "speaker": "Reporter",
+      "en": "He told us they usually use a refrigerated truck, but this was a last-minute delivery. Later, he sent us this video showing staff throwing away that food.",
+      "ko": "그는 평소엔 냉장 트럭을 쓰지만 이번엔 급하게 들어온 배송이었다고 했습니다. 나중에 직원들이 그 식재료를 버리는 영상을 저희에게 보내왔습니다."
+    },
+    {
+      "start": 258.13,
+      "end": 261.93,
+      "speaker": "Reporter",
+      "en": "So, who's supposed to be policing this?",
+      "ko": "그럼 이건 누가 단속해야 하는 걸까요?"
+    },
+    {
+      "start": 261.53,
+      "end": 273.89,
+      "speaker": "Reporter",
+      "en": "Federal and state health officials told us no agency regularly inspects these last-mile deliveries, meaning violators often get away with it and don't have to pay the higher cost of using refrigerated vehicles.",
+      "ko": "연방과 주 보건 당국에 따르면 이런 최종 구간 배송을 정기적으로 점검하는 기관은 없습니다. 위반자들이 걸리지 않고 넘어가는 경우가 많고, 냉장 차량을 쓰는 더 비싼 비용도 안 내도 된다는 뜻이죠."
+    },
+    {
+      "start": 273.49,
+      "end": 275.73,
+      "speaker": "Reporter",
+      "en": "Do you think that's putting consumers at risk?",
+      "ko": "그게 소비자를 위험에 빠뜨린다고 보시나요?"
+    },
+    {
+      "start": 275.33,
+      "end": 282.65,
+      "speaker": "Lou Sica",
+      "en": "Absolutely. It's important for lawmakers to recognize how widespread this is.",
+      "ko": "물론이죠. 이게 얼마나 만연해 있는지 입법자들이 알아야 합니다."
+    },
+    {
+      "start": 282.25,
+      "end": 294.29,
+      "speaker": "Reporter",
+      "en": "And get this, the FDA, USDA, and the Georgia Health Department all told us that distributors and restaurants can be held liable if they're caught transporting food at unsafe temperatures.",
+      "ko": "그리고 이것 좀 들어보세요. FDA, USDA, 조지아주 보건부 모두 유통업체와 식당이 안전하지 않은 온도로 식품을 운송하다 적발되면 법적 책임을 질 수 있다고 했습니다."
+    },
+    {
+      "start": 293.89,
+      "end": 297.97,
+      "speaker": "Reporter",
+      "en": "The issue is, where are the inspectors? Who's actually monitoring this last link there?",
+      "ko": "문제는 점검하는 사람이 어디 있느냐는 거죠. 이 마지막 연결 고리를 실제로 누가 감시하고 있나요?"
+    },
+    {
+      "start": 297.57,
+      "end": 300.93,
+      "speaker": "Reporter",
+      "en": "We'll certainly keep you posted if any action is taken here.",
+      "ko": "어떤 조치가 취해지면 꼭 계속 소식 전해드리겠습니다."
+    },
+    {
+      "start": 300.53,
+      "end": 305.01,
+      "speaker": "Reporter",
+      "en": "But, you know, a lot of people wonder, well, then what can I do as a consumer?",
+      "ko": "그런데 많은 분이 궁금해하시죠. 그럼 소비자인 나는 뭘 할 수 있나?"
+    },
+    {
+      "start": 304.61,
+      "end": 308.33,
+      "speaker": "Reporter",
+      "en": "You can always go on your county's health inspection website. Check the ratings for that restaurant.",
+      "ko": "언제든 거주하는 카운티의 위생 점검 웹사이트에 들어가 보세요. 그 식당의 등급을 확인하세요."
+    },
+    {
+      "start": 307.93,
+      "end": 315.61,
+      "speaker": "Reporter",
+      "en": "That's a good place to start. And ask, ask the manager, \"How do y'all get your food delivered? Does it come in a refrigerated truck?\"",
+      "ko": "시작하기에 좋은 방법이에요. 그리고 매니저에게 물어보세요. \"여기는 식재료를 어떻게 배송받으세요? 냉장 트럭으로 오나요?\""
+    },
+    {
+      "start": 315.81,
+      "end": 322.85,
+      "speaker": "Announcer",
+      "en": "Hey, thanks for watching. And don't forget you can catch the Today show every morning on NBC,",
+      "ko": "시청해 주셔서 감사합니다. 매일 아침 NBC에서 Today 쇼를 보실 수 있다는 것 잊지 마시고,"
+    },
+    {
+      "start": 322.45,
+      "end": 331.09,
+      "speaker": "Announcer",
+      "en": "or take Today when you're on the go: just follow the Today podcast on Apple Podcasts, Spotify, or wherever you listen.",
+      "ko": "이동 중에도 Today를 들으실 수 있습니다. 애플 팟캐스트, 스포티파이 등 즐겨 쓰는 곳에서 Today 팟캐스트를 팔로우하세요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "covering their ass",
+      "category": "profanity",
+      "meaning_ko": "(책임을 피하려고) 자기 몸 사리다, 빠져나갈 구멍을 만들다",
+      "explanation_ko": "cover one's ass(CYA)는 문제가 생겼을 때 책임을 지지 않으려고 미리 방어해 두는 걸 말합니다. ass가 들어간 비속어라 친구끼리나 격한 비판에서는 흔히 쓰지만, 회사·공식 자리에서는 피하세요. 점잖게 말하려면 'cover themselves' 또는 'protect themselves'라고 하면 됩니다. 이 영상에서도 전문가가 화가 나서 한 말이라 생방송 뉴스치고는 꽤 센 표현입니다.",
+      "example_en": "He sent that email just to cover his ass in case the project failed.",
+      "example_ko": "그는 프로젝트가 망할 때를 대비해 빠져나갈 구멍 만들려고 그 이메일을 보낸 거야.",
+      "sentence_no": 32
+    },
+    {
+      "phrase": "last mile",
+      "category": "news_jargon",
+      "meaning_ko": "최종 배송 구간 (물류의 마지막 단계)",
+      "explanation_ko": "물류·유통 업계 용어로, 창고나 유통업체에서 최종 목적지(식당, 소비자)까지 가는 마지막 구간을 말합니다. 'last-mile delivery'처럼 형용사로도 씁니다. 같은 영상에 나오는 'last link(마지막 연결 고리)'도 같은 뜻입니다.",
+      "example_en": "Last-mile delivery is the most expensive part of shipping.",
+      "example_ko": "최종 구간 배송은 운송에서 가장 비용이 많이 드는 부분이다.",
+      "sentence_no": 43
+    },
+    {
+      "phrase": "get away with it",
+      "category": "phrasal_verb",
+      "meaning_ko": "(잘못을 하고도) 처벌받지 않고 넘어가다",
+      "explanation_ko": "나쁜 짓을 했는데 걸리지 않거나 벌을 받지 않는 상황을 말합니다. 'You won't get away with this!(이러고도 무사할 줄 알아?)'는 드라마 단골 대사입니다.",
+      "example_en": "He cheated on the test and got away with it.",
+      "example_ko": "그는 시험에서 커닝하고도 안 걸렸어.",
+      "sentence_no": 43
+    },
+    {
+      "phrase": "hit the road",
+      "category": "idiom",
+      "meaning_ko": "길을 나서다, 출발하다",
+      "explanation_ko": "글자 그대로 '길을 때리다'가 아니라 '떠나다, 출발하다'라는 뜻의 아주 흔한 구어 표현입니다. 'I should hit the road(이제 가봐야겠어)'처럼 자리를 뜰 때도 씁니다.",
+      "example_en": "It's getting late, so I'd better hit the road.",
+      "example_ko": "늦었으니 이제 가봐야겠다.",
+      "sentence_no": 37
+    },
+    {
+      "phrase": "broke down",
+      "category": "phrasal_verb",
+      "meaning_ko": "(차·기계가) 고장 나다",
+      "explanation_ko": "break down은 차나 기계가 멈춰 서는 걸 말합니다. 'broken-down van(고장 난 밴)'처럼 형용사로도 씁니다. 사람에게 쓰면 '감정이 무너지다, 울음을 터뜨리다'라는 뜻이 됩니다.",
+      "example_en": "My car broke down on the highway.",
+      "example_ko": "고속도로에서 차가 고장 났어.",
+      "sentence_no": 37
+    },
+    {
+      "phrase": "keep you posted",
+      "category": "idiom",
+      "meaning_ko": "계속 새 소식을 알려주다",
+      "explanation_ko": "상황이 바뀌면 계속 알려주겠다는 뜻입니다. 뉴스 마무리 멘트뿐 아니라 일상과 업무 메일에서도 'I'll keep you posted'를 정말 자주 씁니다.",
+      "example_en": "I'll keep you posted on the interview results.",
+      "example_ko": "면접 결과 나오면 바로 알려줄게.",
+      "sentence_no": 48
+    },
+    {
+      "phrase": "get this",
+      "category": "colloquial",
+      "meaning_ko": "이것 좀 들어봐, 놀라운 건 말이야",
+      "explanation_ko": "놀랍거나 어이없는 정보를 꺼내기 전에 상대의 주의를 끄는 구어체 표현입니다. 'And get this...' 형태로 많이 씁니다.",
+      "example_en": "And get this, he didn't even pay for dinner.",
+      "example_ko": "근데 이거 들어봐, 걔 저녁값도 안 냈어.",
+      "sentence_no": 46
+    },
+    {
+      "phrase": "held liable",
+      "category": "news_jargon",
+      "meaning_ko": "법적 책임을 지게 되다",
+      "explanation_ko": "be held liable (for)는 법적·금전적 책임을 진다는 법률·뉴스 표현입니다. 'responsible'보다 법적인 의미가 강합니다.",
+      "example_en": "The company could be held liable for the damage.",
+      "example_ko": "회사가 그 피해에 대해 법적 책임을 질 수 있다.",
+      "sentence_no": 46
+    },
+    {
+      "phrase": "declined to go on camera",
+      "category": "news_jargon",
+      "meaning_ko": "카메라 인터뷰를 거절했다",
+      "explanation_ko": "미국 탐사보도에서 자주 나오는 정해진 표현입니다. 해당 기업이 영상 인터뷰는 안 하고 서면 성명(statement)으로만 답했다는 뜻입니다. 비슷한 표현으로 'declined to comment(논평을 거부했다)'가 있습니다.",
+      "example_en": "The CEO declined to go on camera but sent us a statement.",
+      "example_ko": "CEO는 카메라 인터뷰는 거절했지만 성명을 보내왔다.",
+      "sentence_no": 27
+    },
+    {
+      "phrase": "will-call warehouse",
+      "category": "cultural",
+      "meaning_ko": "주문품을 직접 찾아가는 픽업 창고",
+      "explanation_ko": "will-call은 배송하지 않고 고객이 직접 와서 찾아가는(will call for) 방식입니다. 미국에서는 공연장 'will-call window(예매 티켓 수령 창구)'로도 자주 보입니다.",
+      "example_en": "Your tickets will be waiting at the will-call window.",
+      "example_ko": "티켓은 현장 수령 창구에 준비되어 있을 겁니다.",
+      "sentence_no": 21
+    },
+    {
+      "phrase": "set up watch",
+      "category": "news_jargon",
+      "meaning_ko": "잠복해서 지켜보다, 감시 태세를 갖추다",
+      "explanation_ko": "탐사보도 기자들이 한 장소에서 몰래 지켜보며 촬영하는 걸 말합니다. 'After getting a tip(제보를 받고)'과 함께 탐사보도 도입부에 자주 나옵니다. tip은 여기서 팁이 아니라 '제보'입니다.",
+      "example_en": "After getting a tip, reporters set up watch outside the factory.",
+      "example_ko": "제보를 받은 기자들이 공장 밖에서 잠복했다.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "policing",
+      "category": "metaphor",
+      "meaning_ko": "단속하다, 감시·관리하다",
+      "explanation_ko": "police를 동사로 쓰면 경찰만이 아니라 어떤 기관이 규칙 준수 여부를 감독·단속한다는 뜻이 됩니다. 'Who's policing this?'는 '이걸 누가 관리하나?'라는 비판적 질문입니다.",
+      "example_en": "Who is policing these online sellers?",
+      "example_ko": "이 온라인 판매자들은 누가 단속하고 있나요?",
+      "sentence_no": 42
+    },
+    {
+      "phrase": "nasty",
+      "category": "colloquial",
+      "meaning_ko": "역겨운, 더러운, 끔찍한",
+      "explanation_ko": "음식이나 위생 상태가 혐오스러울 때 쓰는 구어체 형용사입니다. 'gross'와 비슷하고, 세 번 반복해서 강한 혐오감을 나타냈습니다. 욕은 아니라서 일상에서 써도 됩니다.",
+      "example_en": "The bathroom was so nasty I didn't want to go in.",
+      "example_ko": "화장실이 너무 더러워서 들어가기 싫었어.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "y'all",
+      "category": "colloquial",
+      "meaning_ko": "너희들, 여러분 (you all)",
+      "explanation_ko": "you all의 축약형으로, 애틀랜타가 있는 조지아 같은 미국 남부에서 특히 많이 씁니다. 여러 사람이나 업체 전체를 가리키는 친근한 2인칭 복수입니다.",
+      "example_en": "Are y'all coming to the party tonight?",
+      "example_ko": "너희 오늘 밤 파티 올 거야?",
+      "sentence_no": 51
+    },
+    {
+      "phrase": "on the go",
+      "category": "idiom",
+      "meaning_ko": "이동 중에, 바쁘게 돌아다니는 중에",
+      "explanation_ko": "한 곳에 머물지 않고 이동하거나 바쁘게 활동하는 상황을 말합니다. 'snacks on the go', 'coffee on the go'처럼 광고에서 아주 흔합니다.",
+      "example_en": "This app lets you check your email on the go.",
+      "example_ko": "이 앱으로 이동 중에도 이메일을 확인할 수 있어요.",
+      "sentence_no": 53
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "covering their ass",
+      "sounds_like": "커버링 데어래스",
+      "tip_ko": "their의 r과 ass의 모음이 이어져 '데어래스'처럼 한 덩어리로 들립니다. their는 약하게, ass에 강세를 둡니다."
+    },
+    {
+      "phrase": "going to get",
+      "sounds_like": "거너 겟",
+      "tip_ko": "뉴스에서도 going to는 빠르게 말하면 'gonna'에 가깝게 약해집니다. 'someone is gonna get food poisoning'처럼 리듬을 살려 보세요."
+    },
+    {
+      "phrase": "get away with it",
+      "sounds_like": "게러웨이 위딧",
+      "tip_ko": "get away에서 t가 모음 사이에 와서 부드러운 'ㄹ'처럼(flap t) 발음되고, with it은 '위딧'으로 이어집니다."
+    },
+    {
+      "phrase": "keep you posted",
+      "sounds_like": "키퓨 포스틷",
+      "tip_ko": "keep의 p가 you와 붙어 '키퓨'가 됩니다. posted의 t는 약하게 처리됩니다."
+    },
+    {
+      "phrase": "pick up food",
+      "sounds_like": "피껍 푸드",
+      "tip_ko": "pick의 k가 up과 연결되어 '피껍'처럼 들립니다. up의 p는 거의 터뜨리지 않고 다음 단어로 넘어갑니다."
+    },
+    {
+      "phrase": "What do you think",
+      "sounds_like": "워루유 띵크",
+      "tip_ko": "what의 t가 do와 만나 약해지고, 'what do you'가 '워루유' 또는 '워댜'처럼 빠르게 뭉개집니다."
+    }
+  ],
+  "createdAt": "2026-12-01T01:07:28.603Z"
+}
