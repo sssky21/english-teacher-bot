@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-08",
+  "type": "drama",
+  "topic": "Brooklyn Nine-Nine",
+  "videoId": "kE7L8bkHJCY",
+  "title": "Brooklyn Nine-Nine | Amy Tricks Jake Into Thinking He Woke Up From a Coma To Win the Heist",
+  "channel": "Peacock",
+  "seconds": 299,
+  "title_ko": "브루클린 나인-나인 | 에이미, 제이크를 '7년 혼수상태' 몰래카메라로 속여 하이스트 승리",
+  "summary_ko": "매년 열리는 '하이스트(보물 뺏기 대결)' 중 제이크는 에이미를 따돌리고 찰스와 불꽃놀이로 마무리하려 합니다. 그런데 불꽃 장치가 갑자기 카운트다운을 시작하고, 앱 가입 절차에 막히다 정신을 잃습니다. 깨어나 보니 병원이고, 에이미는 7년이 지났으며 자신이 에이미의 전 남자친구 테디와 함께 지낸다고 말합니다. 하지만 이 모든 건 에이미가 꾸민 가짜 병원이었고, 제이크는 진짜 튜브를 숨긴 곳을 스스로 털어놓고 맙니다. 마지막에는 테디가 에이미에게 엉뚱한 질문을 던지다 바로 거절당합니다. 빠른 말장난과 대사 주고받기가 많아 구어체 리듬을 익히기 좋습니다.",
+  "level": "B2",
+  "wordCount": 948,
+  "sentences": [
+    {
+      "start": 0.41,
+      "end": 4.97,
+      "speaker": "Jake",
+      "en": "Hey, great news: the perfect goodbye is back on, and we have a new teammate.",
+      "ko": "야, 좋은 소식! '완벽한 작별' 작전 다시 진행이고, 새 팀원도 생겼어."
+    },
+    {
+      "start": 4.57,
+      "end": 10.69,
+      "speaker": "Amy / Jake",
+      "en": "Really? What even is our team? Because I know you gave me a dummy too. / And did you find what was inside of it? / Yeah, an egg.",
+      "ko": "그래? 우리 팀이란 게 있긴 해? 나한테도 가짜 준 거 다 알거든. / 그럼 그 안에 뭐 들어 있었는지 봤어? / 응, 달걀."
+    },
+    {
+      "start": 10.29,
+      "end": 12.01,
+      "speaker": "Jake",
+      "en": "And do you know why I gave you an egg?",
+      "ko": "내가 왜 달걀을 줬는지 알아?"
+    },
+    {
+      "start": 11.61,
+      "end": 14.85,
+      "speaker": "Amy",
+      "en": "'Cause eggs suck and you're so mad about that one time I beat you at Mario Kart.",
+      "ko": "달걀은 별로니까. 그리고 내가 마리오 카트에서 딱 한 번 이긴 거 아직도 열받아 있잖아."
+    },
+    {
+      "start": 14.45,
+      "end": 23.53,
+      "speaker": "Jake / Amy",
+      "en": "It was beginner's luck. / We just open it... A necklace with a little binder on it.",
+      "ko": "그건 초심자의 행운이었어. / 이제 열어 보면... 작은 바인더가 달린 목걸이네."
+    },
+    {
+      "start": 23.13,
+      "end": 27.21,
+      "speaker": "Jake",
+      "en": "It has three tiny tabs: one for me, one for you, and one for Mac.",
+      "ko": "작은 인덱스 탭이 세 개 있어. 하나는 나, 하나는 너, 하나는 맥."
+    },
+    {
+      "start": 26.81,
+      "end": 32.13,
+      "speaker": "Amy / Jake",
+      "en": "Ah, it really bothers me that they're not alphabetical, but I assume that it's functional and I can correct them. / It is,",
+      "ko": "아, 알파벳 순서가 아닌 게 너무 거슬리는데, 실제로 쓸 수 있는 거고 내가 순서를 고칠 수 있는 거지? / 맞아,"
+    },
+    {
+      "start": 31.73,
+      "end": 37.09,
+      "speaker": "Jake / Amy",
+      "en": "and you can. / Then I love it, and I'll treasure it forever. Now tell me where the real tube is, you bastard! / I'm sorry,",
+      "ko": "고쳐도 돼. / 그럼 너무 좋아, 평생 소중히 간직할게. 이제 진짜 튜브 어디 있는지 말해, 이 자식아! / 미안해,"
+    },
+    {
+      "start": 36.69,
+      "end": 41.25,
+      "speaker": "Jake / Amy",
+      "en": "Ames, but I can't do that. You've done your part; now it's time to sit back and enjoy the rest of the show. / You're",
+      "ko": "에이미, 근데 그건 못 해. 넌 네 역할 다 했어. 이제 편히 앉아서 남은 쇼나 즐겨. / 너 지금"
+    },
+    {
+      "start": 40.85,
+      "end": 45.89,
+      "speaker": "Amy / Jake",
+      "en": "cutting me out? This is about you wanting fireworks, isn't it? / Oh, Amy, it's about so",
+      "ko": "나 빼 버리는 거야? 너 불꽃놀이 하고 싶어서 그러는 거지? / 오, 에이미, 그것보다 훨씬"
+    },
+    {
+      "start": 45.49,
+      "end": 50.25,
+      "speaker": "Jake / Charles",
+      "en": "much more than that. It's one million percent just about the fireworks. / Those look very",
+      "ko": "더 큰 의미가 있어. ...은 무슨, 백만 퍼센트 불꽃놀이 때문이야. / 저거 엄청"
+    },
+    {
+      "start": 49.85,
+      "end": 53.73,
+      "speaker": "Charles / Jake",
+      "en": "dangerous. / No, it'll be fine. We're not going to be anywhere near when it goes off. You control the whole thing from",
+      "ko": "위험해 보이는데. / 아냐, 괜찮아. 터질 때 우린 근처에도 없을 거야. 전부 다"
+    },
+    {
+      "start": 53.33,
+      "end": 59.33,
+      "speaker": "Jake / Charles",
+      "en": "your phone. / How do you know when it's armed? / The red light starts blinking, like that one. Uh-oh. Uh, uh, you know what? This is",
+      "ko": "휴대폰으로 조종하거든. / 발사 준비된 건 어떻게 알아? / 빨간 불이 깜빡이기 시작해, 저것처럼. 어, 어... 있잖아, 이건"
+    },
+    {
+      "start": 58.93,
+      "end": 66.89,
+      "speaker": "Jake",
+      "en": "okay. This is okay. I can just turn it off using the app. Set up your profile first? Why? How many times am I going to use a fireworks app? It started counting down!",
+      "ko": "괜찮아. 괜찮아. 앱으로 끄면 돼. '먼저 프로필을 설정하세요'? 왜? 내가 불꽃놀이 앱을 몇 번이나 쓴다고? 카운트다운 시작됐어!"
+    },
+    {
+      "start": 66.49,
+      "end": 72.65,
+      "speaker": "Jake / Charles",
+      "en": "Name, email... Select the squares with stop signs in them. / Okay, Jake, we got it, go! / Is a stoplight a stop sign? Charles, is a",
+      "ko": "이름, 이메일... '정지 표지판이 있는 칸을 모두 선택하세요.' / 좋아, 제이크, 할 수 있어, 해! / 신호등도 정지 표지판이야? 찰스, 신호등도"
+    },
+    {
+      "start": 72.25,
+      "end": 77.69,
+      "speaker": "Jake / Charles",
+      "en": "stoplight a stop sign? / Oh no, they both require full stops! / Jake, come on! / All right, I'm in. No! Username already taken?",
+      "ko": "정지 표지판이야? / 이런, 둘 다 완전히 멈춰야 하잖아! / 제이크, 빨리! / 됐다, 들어왔어. 안 돼! '이미 사용 중인 아이디'?"
+    },
+    {
+      "start": 77.29,
+      "end": 85.57,
+      "speaker": "Jake",
+      "en": "Who would want to use \"Jake\"? Oh no.",
+      "ko": "누가 '제이크'를 아이디로 쓴다고? 아, 안 돼."
+    },
+    {
+      "start": 90.29,
+      "end": 97.45,
+      "speaker": "Amy",
+      "en": "Oh my God, you're awake. I can't believe it, you're actually awake.",
+      "ko": "세상에, 깨어났구나. 믿을 수가 없어, 정말 깨어났어."
+    },
+    {
+      "start": 97.05,
+      "end": 111.89,
+      "speaker": "Jake / Amy",
+      "en": "Hey, wait, what's going on? I-I gotta get back to the heist. / No, the heist... Jake, you've been in a coma for seven years.",
+      "ko": "잠깐, 무슨 일이야? 나, 나 하이스트로 돌아가야 돼. / 안 돼, 하이스트는... 제이크, 너 7년 동안 혼수상태였어."
+    },
+    {
+      "start": 112.13,
+      "end": 120.69,
+      "speaker": "Jake / Amy",
+      "en": "What? Wait, what do you mean I've been in a coma? / A firework hit you in the head. It caused a destabilizing brain injury. / Oh my God.",
+      "ko": "뭐? 잠깐, 혼수상태였다니 무슨 소리야? / 불꽃이 네 머리에 맞았어. 그래서 심각한 뇌 손상을 입었고. / 맙소사."
+    },
+    {
+      "start": 120.29,
+      "end": 127.77,
+      "speaker": "Jake / Amy",
+      "en": "Is Charles okay? / Yes, he survived the explosion, but he blamed himself for what happened to you, so he left New York. He's",
+      "ko": "찰스는 괜찮아? / 응, 폭발에서 살아남긴 했는데 너한테 일어난 일이 자기 탓이라고 자책하다가 뉴욕을 떠났어. 지금은"
+    },
+    {
+      "start": 127.37,
+      "end": 134.17,
+      "speaker": "Amy / Jake",
+      "en": "actually the sheriff of a small town in Arizona. The town is so small, he also has to be the school principal. / Okay, that's",
+      "ko": "애리조나 작은 마을의 보안관이야. 마을이 너무 작아서 학교 교장까지 맡고 있어. / 그건 좀"
+    },
+    {
+      "start": 133.77,
+      "end": 139.41,
+      "speaker": "Jake / Amy",
+      "en": "weird. / It's actually very funny and surprisingly heartwarming. / Wait, no, no, no,",
+      "ko": "이상하다. / 사실 엄청 웃기고, 의외로 훈훈해. / 잠깐, 아냐, 아냐, 아냐,"
+    },
+    {
+      "start": 139.01,
+      "end": 143.77,
+      "speaker": "Jake",
+      "en": "no, no, this—this isn't really happening. I'm dreaming, and because this is a dream,",
+      "ko": "아냐, 이건, 이건 진짜가 아니야. 난 꿈꾸는 중이야. 그리고 꿈이니까"
+    },
+    {
+      "start": 143.37,
+      "end": 153.09,
+      "speaker": "Jake / Teddy",
+      "en": "I'm in control. You know who's going to walk through that door right now? Bruce Willis! / Jake, you woke up! / No! Teddy? Amy, why",
+      "ko": "내 맘대로 할 수 있지. 지금 저 문으로 누가 들어올지 알아? 브루스 윌리스! / 제이크, 깨어났구나! / 안 돼! 테디? 에이미, 왜"
+    },
+    {
+      "start": 152.69,
+      "end": 159.01,
+      "speaker": "Jake / Teddy / Amy",
+      "en": "is your ex-boyfriend here? / Oh, you haven't told him yet, babe? / Babe? He called you babe! What's going on? / I'm sorry, I know",
+      "ko": "네 전 남친이 여기 있어? / 아, 아직 말 안 했어, 자기야? / 자기야? 너한테 자기야래! 이게 뭐야? / 미안해, 나도 알아"
+    },
+    {
+      "start": 158.61,
+      "end": 164.29,
+      "speaker": "Amy",
+      "en": "this is a lot, but the last seven years have been really hard, raising Mac on my own, never knowing if you would wake up.",
+      "ko": "받아들이기 힘들다는 거. 근데 지난 7년이 정말 힘들었어. 혼자 맥을 키우면서, 네가 깨어날지도 모르는 채로."
+    },
+    {
+      "start": 163.89,
+      "end": 169.01,
+      "speaker": "Amy / Teddy",
+      "en": "And Teddy was a great friend to me, and a couple years ago, we went on a trip. / It's",
+      "ko": "그동안 테디가 정말 좋은 친구가 돼 줬고, 2년 전쯤 같이 여행을 갔어. / 에이미"
+    },
+    {
+      "start": 168.61,
+      "end": 172.49,
+      "speaker": "Teddy / Jake",
+      "en": "not her fault. We were both seduced by the city of Tampa. / I can't believe this.",
+      "ko": "잘못이 아니야. 우리 둘 다 탬파라는 도시에 홀려 버렸거든. / 말도 안 돼."
+    },
+    {
+      "start": 172.09,
+      "end": 177.53,
+      "speaker": "Jake / Amy / Teddy",
+      "en": "You replaced me with Teddy? / I could never replace you, Jake. I just wanted Mac to have a father figure in his life. / I come",
+      "ko": "날 테디로 갈아치웠다고? / 널 대신할 사람은 없어, 제이크. 그냥 맥한테 아빠 같은 존재가 있었으면 했을 뿐이야. / 내가"
+    },
+    {
+      "start": 177.13,
+      "end": 181.49,
+      "speaker": "Teddy",
+      "en": "over and we watch sports. We are obsessed with college swimming.",
+      "ko": "놀러 와서 같이 스포츠 봐. 우린 대학 수영 경기에 푹 빠져 있어."
+    },
+    {
+      "start": 181.09,
+      "end": 182.89,
+      "speaker": "Jake",
+      "en": "Hey, Doc, can you put me back in the coma?",
+      "ko": "저기 선생님, 저 다시 혼수상태로 만들어 주실 수 있나요?"
+    },
+    {
+      "start": 182.49,
+      "end": 188.69,
+      "speaker": "Doctor / Jake",
+      "en": "You're agitated; that's normal. Tell me how you're feeling. / Pain. I mean, just the pain of learning that my wife is married",
+      "ko": "흥분하셨네요, 정상이에요. 기분이 어떤지 말해 보세요. / 고통이요. 그러니까, 제 아내가 다른 남자랑"
+    },
+    {
+      "start": 188.29,
+      "end": 194.25,
+      "speaker": "Jake / Teddy / Doctor",
+      "en": "to another man. / Oh, we're not married. I'm just here for Amy physically. / That's worse. / Okay, let's do some cognitive tests.",
+      "ko": "결혼했다는 걸 알게 된 고통이요. / 아, 우리 결혼 안 했어. 난 그냥 에이미랑 몸으로만 만나는 사이야. / 그게 더 최악이야. / 자, 인지 검사를 좀 해 보죠."
+    },
+    {
+      "start": 193.85,
+      "end": 197.45,
+      "speaker": "Doctor",
+      "en": "How good is your memory from before the accident? Do you remember the fireworks?",
+      "ko": "사고 전 기억은 얼마나 나세요? 불꽃놀이 기억나세요?"
+    },
+    {
+      "start": 197.05,
+      "end": 202.57,
+      "speaker": "Jake / Doctor",
+      "en": "Yeah, I remember everything. I remember the whole heist, going to find Charles, the magnet suits. / Do you remember where",
+      "ko": "네, 다 기억나요. 하이스트 전부, 찰스 찾으러 간 거, 자석 슈트까지요. / 그럼"
+    },
+    {
+      "start": 202.17,
+      "end": 210.17,
+      "speaker": "Doctor / Jake / Amy",
+      "en": "you hid the tube? / Yeah, inside the fake baby. / Thanks, babe. / Oh no. It's not the future, is it?",
+      "ko": "튜브를 어디 숨겼는지도 기억나세요? / 네, 가짜 아기 인형 안에요. / 고마워, 자기. / 아, 안 돼. 미래가 아니구나, 그렇지?"
+    },
+    {
+      "start": 209.77,
+      "end": 221.25,
+      "speaker": "Amy / Jake",
+      "en": "Nope. It's only been about 40 minutes, and this isn't a real hospital. / You Mission Impossible'd me! Oh,",
+      "ko": "응. 40분 정도밖에 안 지났고, 여긴 진짜 병원도 아니야. / 나한테 미션 임파서블을 써먹었구나! 아,"
+    },
+    {
+      "start": 220.85,
+      "end": 227.97,
+      "speaker": "Jake / Amy",
+      "en": "I'm so happy you're not having sex with Teddy. When did you have time to build all this? / Oh, I had it prefabbed months ago",
+      "ko": "네가 테디랑 자는 사이가 아니라서 너무 다행이야. 이걸 다 언제 만들었어? / 아, 몇 달 전에 미리 조립식으로 만들어 뒀고"
+    },
+    {
+      "start": 227.57,
+      "end": 233.85,
+      "speaker": "Amy / Jake",
+      "en": "and I set it up while you were looking for Charles. / You planted the resignation letter in my locker so Charles would find it. / Yep. Then I knew you'd want to",
+      "ko": "네가 찰스 찾는 동안 설치했지. / 찰스가 보라고 내 사물함에 사직서를 몰래 넣어 둔 것도 너구나. / 응. 그리고 넌 분명히"
+    },
+    {
+      "start": 233.45,
+      "end": 241.05,
+      "speaker": "Amy / Jake",
+      "en": "show off the fireworks. The fireworks that I sold you, your \"Christoph's Tromp GmbH.\" / Christoph's! God, stop falling for that. But",
+      "ko": "불꽃놀이를 자랑하고 싶어 할 줄 알았어. 그 불꽃도 내가 판 거야. 네가 산 '크리스토프 회사' 제품 말이야. / 크리스토프! 아 진짜, 그만 좀 속아라. 근데"
+    },
+    {
+      "start": 240.65,
+      "end": 245.97,
+      "speaker": "Jake / Amy",
+      "en": "wait, if everything was fake, what knocked me out? / Oh.",
+      "ko": "잠깐, 다 가짜였으면 나는 뭐에 맞고 기절한 거야? / 아."
+    },
+    {
+      "start": 245.57,
+      "end": 252.49,
+      "speaker": "",
+      "en": "No, what are you doing? / I know, Charles, but there's something I have to tell you. / Okay. / I love— / (Charles, in a supply closet) I",
+      "ko": "안 돼, 뭐 하는 거야? / 알아, 찰스, 근데 꼭 해야 할 말이 있어. / 그래. / 사랑— / (비품 창고 안의 찰스) 너한테"
+    },
+    {
+      "start": 252.09,
+      "end": 259.61,
+      "speaker": "Charles / Amy",
+      "en": "have but two things to say to you. One: thank you, I've always wanted to be chloroformed. And two: how dare you! / Sorry,",
+      "ko": "할 말은 딱 두 가지뿐이야. 첫째, 고마워. 클로로포름으로 기절당하는 거 늘 해 보고 싶었거든. 둘째, 감히 나한테 이래! / 미안해,"
+    },
+    {
+      "start": 259.21,
+      "end": 268.77,
+      "speaker": "Amy / Jake",
+      "en": "babe, but I play to win. / That was super cool. I hate how attracted I am to you right now. / That works so well. On to phase",
+      "ko": "자기야, 근데 난 이기려고 하는 사람이야. / 완전 멋있었어. 지금 네가 이렇게 매력적으로 보이는 게 너무 싫다. / 효과 아주 좋네. 그럼 2단계로"
+    },
+    {
+      "start": 268.37,
+      "end": 274.21,
+      "speaker": "Amy / Teddy",
+      "en": "two. Thanks for doing that, Teddy. I'm really glad that we could be friends again. / Of course. I'll always be here for",
+      "ko": "넘어가자. 도와줘서 고마워, 테디. 우리가 다시 친구가 될 수 있어서 정말 다행이야. / 당연하지. 난 언제나 네 곁에"
+    },
+    {
+      "start": 273.81,
+      "end": 300.26,
+      "speaker": "Teddy / Amy",
+      "en": "you, which is why I have a question to ask. / Oh, man. / Hey, Amy Santiago, will you— / No.",
+      "ko": "있을 거야. 그래서 물어볼 게 있는데. / 아, 이런. / 에이미 산티아고, 나랑— / 아니."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "be back on",
+      "category": "phrasal_verb",
+      "meaning_ko": "(취소됐던 계획이) 다시 진행되다",
+      "explanation_ko": "계획·행사가 취소(off)됐다가 다시 살아날 때 씁니다. 반대는 'be off'(취소됐다).",
+      "example_en": "The wedding is back on!",
+      "example_ko": "결혼식 다시 하기로 했대!",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "What even is ~?",
+      "category": "colloquial",
+      "meaning_ko": "~라는 게 대체 뭔데? / ~가 있긴 해?",
+      "explanation_ko": "'even'을 넣어서 상대 말의 전제 자체를 의심하거나 비꼬는 구어체입니다. 젊은 층이 자주 씁니다.",
+      "example_en": "What even is a 'brand ambassador'?",
+      "example_ko": "'브랜드 앰배서더'라는 게 대체 뭔데?",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "dummy",
+      "category": "colloquial",
+      "meaning_ko": "가짜, 미끼 물건",
+      "explanation_ko": "여기서는 바보라는 뜻이 아니라 진짜인 척하는 '가짜 물건(decoy)'이라는 뜻입니다. 하이스트에서 진짜 튜브 대신 준 가짜를 말합니다.",
+      "example_en": "The bomb was a dummy.",
+      "example_ko": "그 폭탄은 가짜였어.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "eggs suck",
+      "category": "slang",
+      "meaning_ko": "달걀은 별로다/구리다",
+      "explanation_ko": "'suck'은 '형편없다, 별로다'라는 뜻의 아주 흔한 속어입니다. 친구끼리는 괜찮지만 격식 있는 자리에서는 피하세요.",
+      "example_en": "This weather sucks.",
+      "example_ko": "날씨 진짜 구리다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "beginner's luck",
+      "category": "idiom",
+      "meaning_ko": "초심자의 행운",
+      "explanation_ko": "처음 해 본 사람이 운으로 이겼다는 뜻으로, 진 사람이 '실력이 아니라 운이었어'라고 깎아내릴 때 자주 씁니다.",
+      "example_en": "I won my first poker game—pure beginner's luck.",
+      "example_ko": "첫 포커 게임에서 이겼어. 그냥 초심자의 행운이지.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "you bastard",
+      "category": "profanity",
+      "meaning_ko": "이 자식아, 이 나쁜 놈아",
+      "explanation_ko": "원래는 꽤 센 욕이지만, 여기서는 부부끼리 장난으로 '이 얄미운 녀석'이라는 느낌입니다. 친한 사이의 농담에서만 쓰고, 모르는 사람에게 쓰면 심한 모욕이 됩니다.",
+      "example_en": "You ate my last cookie, you bastard!",
+      "example_ko": "내 마지막 쿠키 먹었지, 이 자식아!",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "cut someone out",
+      "category": "phrasal_verb",
+      "meaning_ko": "~를 (계획·몫에서) 빼 버리다",
+      "explanation_ko": "함께하던 일에서 누군가를 제외하거나 몫을 주지 않을 때 씁니다.",
+      "example_en": "They cut me out of the deal.",
+      "example_ko": "걔들이 그 거래에서 날 빼 버렸어.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "one million percent",
+      "category": "colloquial",
+      "meaning_ko": "완전히, 100% 확실히",
+      "explanation_ko": "'100 percent'를 과장한 표현입니다. 제이크가 '훨씬 큰 의미가 있다'고 하다가 바로 '사실 불꽃놀이 때문'이라고 뒤집는 개그입니다.",
+      "example_en": "I'm one million percent sure.",
+      "example_ko": "백만 퍼센트 확실해.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "go off",
+      "category": "phrasal_verb",
+      "meaning_ko": "(폭탄·불꽃이) 터지다, (알람이) 울리다",
+      "explanation_ko": "폭발물, 알람, 총 등이 작동할 때 쓰는 구동사입니다.",
+      "example_en": "My alarm didn't go off this morning.",
+      "example_ko": "오늘 아침에 알람이 안 울렸어.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "Select the squares with stop signs",
+      "category": "cultural",
+      "meaning_ko": "'정지 표지판이 있는 칸을 선택하세요' (캡차)",
+      "explanation_ko": "봇이 아님을 증명하는 이미지 캡차(CAPTCHA) 문구를 패러디한 장면입니다. 급한 상황에 '신호등도 정지 표지판이냐'며 헷갈리는 게 웃음 포인트입니다.",
+      "example_en": "I failed the CAPTCHA three times.",
+      "example_ko": "캡차를 세 번이나 틀렸어.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "Bruce Willis",
+      "category": "cultural",
+      "meaning_ko": "영화 '다이하드'의 주연 배우",
+      "explanation_ko": "제이크는 '다이하드' 광팬이라서 아들 이름도 주인공 존 매클레인(McClane)에서 따 '맥'이라고 지었습니다. 꿈이라면 우상이 나타날 거라고 생각한 것입니다.",
+      "example_en": "Yippee-ki-yay! I love Bruce Willis movies.",
+      "example_ko": "이피카이에이! 브루스 윌리스 영화 너무 좋아.",
+      "sentence_no": 24
+    },
+    {
+      "phrase": "seduced by the city of Tampa",
+      "category": "wordplay",
+      "meaning_ko": "탬파라는 도시에 홀려 버렸다",
+      "explanation_ko": "보통 '분위기에 휩쓸렸다'고 할 때 파리 같은 낭만적인 도시를 떠올리는데, 평범한 플로리다 도시 탬파를 대서 웃기는 대사입니다.",
+      "example_en": "We were seduced by the magic of Paris.",
+      "example_ko": "우리는 파리의 마법에 홀려 버렸어.",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "father figure",
+      "category": "idiom",
+      "meaning_ko": "아버지 같은 존재",
+      "explanation_ko": "친아버지는 아니지만 아버지 역할을 해 주는 사람을 말합니다.",
+      "example_en": "My coach was a father figure to me.",
+      "example_ko": "코치님은 나한테 아버지 같은 분이셨어.",
+      "sentence_no": 29
+    },
+    {
+      "phrase": "here for Amy physically",
+      "category": "colloquial",
+      "meaning_ko": "에이미와는 육체적인 관계일 뿐",
+      "explanation_ko": "'몸으로만 만나는 사이'라는 뜻이라 제이크가 '그게 더 최악'이라고 반응합니다. 성적인 뉘앙스가 있으니 실제로는 조심해서 쓰세요.",
+      "example_en": "It's not serious—it's just physical.",
+      "example_ko": "진지한 관계 아니야, 그냥 몸만 만나는 거야.",
+      "sentence_no": 33
+    },
+    {
+      "phrase": "You Mission Impossible'd me",
+      "category": "wordplay",
+      "meaning_ko": "나한테 '미션 임파서블' 수법을 썼구나",
+      "explanation_ko": "영화 제목을 동사처럼 쓴 표현입니다. '미션 임파서블'에서 가짜 세트를 만들어 상대를 속이는 장면을 빗댔습니다. 영어에서는 고유명사를 이렇게 동사로 자주 바꿔 씁니다.",
+      "example_en": "Did you just Sherlock Holmes me?",
+      "example_ko": "방금 나한테 셜록 홈즈 놀이 한 거야?",
+      "sentence_no": 37
+    },
+    {
+      "phrase": "fall for",
+      "category": "phrasal_verb",
+      "meaning_ko": "(속임수에) 넘어가다",
+      "explanation_ko": "'fall for someone'은 '반하다'라는 뜻이고, 'fall for a trick'은 '속다'라는 뜻입니다.",
+      "example_en": "I can't believe you fell for that.",
+      "example_ko": "그거에 속았다니 믿기지 않네.",
+      "sentence_no": 40
+    },
+    {
+      "phrase": "knock out",
+      "category": "phrasal_verb",
+      "meaning_ko": "기절시키다",
+      "explanation_ko": "때리거나 약을 써서 의식을 잃게 하는 것입니다. 'knock-out'이라고 하면 '엄청 매력적인 사람'이라는 뜻도 있습니다.",
+      "example_en": "The medicine knocked me out.",
+      "example_ko": "그 약 먹고 완전 뻗었어.",
+      "sentence_no": 41
+    },
+    {
+      "phrase": "I play to win",
+      "category": "idiom",
+      "meaning_ko": "나는 이기려고 해(대충 하지 않아)",
+      "explanation_ko": "승부욕이 강해서 무슨 수를 써서라도 이긴다는 태도를 나타냅니다.",
+      "example_en": "Sorry, it's just a game, but I play to win.",
+      "example_ko": "미안, 그냥 게임이긴 한데 난 이기려고 하거든.",
+      "sentence_no": 44
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "did you find",
+      "sounds_like": "디쥬 파인드",
+      "tip_ko": "d와 y가 만나면 [dʒ]로 바뀌어 'did you'가 '디쥬'로 소리 납니다."
+    },
+    {
+      "phrase": "I got to get back",
+      "sounds_like": "아이 가러 겟 백",
+      "tip_ko": "'got to'는 'gotta(가러)'로 줄고, 모음 사이 t는 부드러운 ㄹ처럼 납니다. get의 t는 거의 들리지 않습니다."
+    },
+    {
+      "phrase": "what do you mean",
+      "sounds_like": "왓더유 민 / 와러유 민",
+      "tip_ko": "'what do you'가 한 덩어리로 빠르게 뭉개져 '와러유'처럼 들립니다."
+    },
+    {
+      "phrase": "We're not going to be anywhere near",
+      "sounds_like": "위어 낫 거너 비 에니웨어 니어",
+      "tip_ko": "'going to'는 'gonna(거너)'로 약화됩니다. 강세는 not과 anywhere에 둡니다."
+    },
+    {
+      "phrase": "Cause eggs suck",
+      "sounds_like": "커즈 에그석",
+      "tip_ko": "'because'를 줄인 'cause(커즈)'가 구어에서 아주 흔합니다. eggs의 s가 suck과 이어집니다."
+    },
+    {
+      "phrase": "I can't believe it",
+      "sounds_like": "아이 캔(트) 블리빗",
+      "tip_ko": "can't의 t는 거의 소리 나지 않고, believe it는 이어서 '블리빗'처럼 붙여 말합니다."
+    }
+  ],
+  "createdAt": "2026-12-02T01:03:28.511Z"
+}
