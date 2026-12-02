@@ -36,9 +36,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          today=$(TZ=Asia/Seoul date +%F)
+          kst() { date -u -d "@$(( $(date -u -d "$1" +%s) + 32400 ))" +%F; }
+          today=$(kst now)
           for t in $(gh run list -R "$GITHUB_REPOSITORY" -w send-lesson.yml -e schedule -s success -L 20 --json createdAt -q '.[].createdAt'); do
-            if [ "$(TZ=Asia/Seoul date -d "$t" +%F)" = "$today" ]; then
+            if [ "$(kst "$t")" = "$today" ]; then
               echo "오늘($today) 이미 발송됨 ($t) → 건너뜀"
               echo "skip=true" >> "$GITHUB_OUTPUT"
               exit 0
