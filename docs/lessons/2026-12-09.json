@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-09",
+  "type": "news",
+  "topic": "jobs labor market",
+  "videoId": "Y4kqaaS8FI8",
+  "title": "San Francisco Fed president on jobs report: This is good news for American workers",
+  "channel": "CNBC Television",
+  "seconds": 208,
+  "title_ko": "샌프란시스코 연준 총재 \\\"고용 호조는 미국 근로자에게 좋은 소식, 그러나 인플레이션이 최우선 과제\\\"",
+  "summary_ko": "CNBC의 스티브 리스먼 기자가 고용 보고서 발표일에 메리 데일리 샌프란시스코 연준 총재와 인터뷰합니다. 데일리 총재는 예상치를 10만 명 이상 웃돈 16만 5천 개의 일자리 증가가 근로자에게 좋은 소식이라고 평가합니다. 다만 임금 상승률이 인플레이션을 따라가지 못해 실질임금은 떨어지고 있다고 지적합니다. 경제활동참가율이 올라가면서 노동 공급도 늘고 있다고 낙관하면서도, 6년 가까이 이어진 높은 인플레이션을 잡는 것이 연준의 최우선 과제라고 강조합니다.",
+  "level": "B2",
+  "wordCount": 709,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 5.73,
+      "speaker": "Kelly Evans (Anchor)",
+      "en": "So let's start right there, with the Fed. San Francisco Fed President Mary Daly joins us to kick things off",
+      "ko": "그럼 바로 연준 이야기부터 시작하죠. 샌프란시스코 연준의 메리 데일리 총재가 함께하며 이번 시간의 문을 엽니다."
+    },
+    {
+      "start": 5.33,
+      "end": 13.77,
+      "speaker": "Kelly Evans (Anchor)",
+      "en": "this hour, respond to jobs, what's happening with the AI trade, and so much more with our very own CNBC senior economics reporter Steve Liesman. Steve.",
+      "ko": "고용 지표, AI 관련 투자 흐름 등 여러 이야기를 CNBC 수석 경제 기자 스티브 리스먼과 나눕니다. 스티브?"
+    },
+    {
+      "start": 13.37,
+      "end": 21.25,
+      "speaker": "Steve Liesman",
+      "en": "Kelly, thanks very much. Um, we have Mary Daly here on jobs Friday, which happens— she happens to be a labor economist, and",
+      "ko": "켈리, 고마워요. 고용 지표가 나오는 금요일에 메리 데일리 총재를 모셨는데요, 마침 노동경제학자이시고,"
+    },
+    {
+      "start": 20.85,
+      "end": 28.21,
+      "speaker": "Steve Liesman",
+      "en": "from San Francisco, the home of Big Tech. So you would think we might have planned this this way. Thanks for joining us, Mary.",
+      "ko": "빅테크의 본거지인 샌프란시스코에서 오셨죠. 저희가 일부러 이렇게 기획한 것 같지 않나요? 나와 주셔서 감사합니다, 메리."
+    },
+    {
+      "start": 27.81,
+      "end": 29.89,
+      "speaker": "Mary Daly",
+      "en": "Oh, I'm delighted to be here, Steve.",
+      "ko": "아, 이 자리에 오게 되어 정말 기뻐요, 스티브."
+    },
+    {
+      "start": 29.49,
+      "end": 33.13,
+      "speaker": "Steve Liesman",
+      "en": "Good timing. It beats— it beats everything else. I—",
+      "ko": "타이밍이 좋네요. 다른 어떤 것보다도 낫죠."
+    },
+    {
+      "start": 32.73,
+      "end": 44.09,
+      "speaker": "Steve Liesman",
+      "en": "Give us your thoughts on the way Kelly Evans presented those jobs reports: 165,000, over 100,000 more than the estimate.",
+      "ko": "켈리 에반스가 전한 고용 보고서에 대해 의견을 들려주세요. 16만 5천 명으로, 예상치보다 10만 명 넘게 많았는데요."
+    },
+    {
+      "start": 43.69,
+      "end": 47.77,
+      "speaker": "Steve Liesman",
+      "en": "What in your estimation is going on in the jobs market?",
+      "ko": "총재께서 보시기에 고용 시장에서 무슨 일이 일어나고 있나요?"
+    },
+    {
+      "start": 47.37,
+      "end": 56.45,
+      "speaker": "Mary Daly",
+      "en": "Well, I think this is good news for American workers. The jobs are out there, people are getting hired. We've been stuck in a low-hiring, low-firing",
+      "ko": "글쎄요, 미국 근로자들에게 좋은 소식이라고 생각해요. 일자리는 있고, 사람들이 채용되고 있어요. 그동안 우리는 채용도 적고 해고도 적은"
+    },
+    {
+      "start": 56.05,
+      "end": 61.77,
+      "speaker": "Mary Daly",
+      "en": "environment, and this is just a little more hiring, which I think again is good news for Americans. I also read from",
+      "ko": "환경에 갇혀 있었는데, 이번에 채용이 조금 늘어난 거죠. 다시 말하지만 미국인들에게 좋은 소식이에요. 그리고 저는"
+    },
+    {
+      "start": 61.37,
+      "end": 70.85,
+      "speaker": "Mary Daly",
+      "en": "the jobs report that, well, the jobs are good news, wage growth is not booming. So the job market remains stable and solid, but not booming. And",
+      "ko": "이번 고용 보고서에서 일자리는 좋은 소식이지만 임금 상승은 그리 가파르지 않다는 점도 읽었어요. 그러니까 고용 시장은 안정적이고 탄탄하지만 호황은 아닌 거죠. 그리고"
+    },
+    {
+      "start": 70.45,
+      "end": 77.49,
+      "speaker": "Mary Daly",
+      "en": "you see real wages falling because those wages are not really keeping up with inflation. And I think that's the crux",
+      "ko": "임금이 인플레이션을 제대로 따라가지 못해서 실질임금이 떨어지고 있어요. 저는 그게 이 문제의 핵심이라고 봐요."
+    },
+    {
+      "start": 77.09,
+      "end": 83.73,
+      "speaker": "Mary Daly",
+      "en": "of this. Good news on the jobs front, not so clear that Americans are going to gain ground in the labor market.",
+      "ko": "일자리 측면에서는 좋은 소식이지만, 미국인들이 노동시장에서 실제로 형편이 나아질지는 그다지 분명하지 않아요."
+    },
+    {
+      "start": 83.33,
+      "end": 90.65,
+      "speaker": "Steve Liesman",
+      "en": "Mary, one of the ideas of why people have been estimating low jobs numbers is the issue of job supply or labor supply.",
+      "ko": "메리, 사람들이 고용 증가 수치를 낮게 예상해 온 이유 중 하나가 일자리 공급, 즉 노동 공급 문제였는데요."
+    },
+    {
+      "start": 90.25,
+      "end": 95.85,
+      "speaker": "Steve Liesman",
+      "en": "The thinking was we didn't have the workers to fill these jobs, do those kind of numbers. Do you have a sense of",
+      "ko": "이런 일자리를 채우고 그 정도 수치를 낼 만한 인력이 없다는 생각이었죠. 혹시 감이 오시나요?"
+    },
+    {
+      "start": 95.45,
+      "end": 102.57,
+      "speaker": "Steve Liesman",
+      "en": "where the labor is coming from, or whether or not we can continue on a sustained path like this?",
+      "ko": "그 인력이 어디서 오고 있는지, 혹은 이런 흐름을 계속 이어 갈 수 있을지 말이에요."
+    },
+    {
+      "start": 102.17,
+      "end": 108.65,
+      "speaker": "Mary Daly",
+      "en": "You know, if you look at our labor force participation rates, which are the real crux of how we get labor supply, it's",
+      "ko": "경제활동참가율을 보면, 이게 노동 공급을 얻는 진짜 핵심인데요,"
+    },
+    {
+      "start": 108.25,
+      "end": 114.45,
+      "speaker": "Mary Daly",
+      "en": "not only birth cohorts, it's how many people are participating across their lifespan. And we're just seeing those",
+      "ko": "출생 세대 규모만이 아니라 사람들이 평생에 걸쳐 얼마나 일하러 나오느냐의 문제예요. 그리고 지금 그"
+    },
+    {
+      "start": 114.05,
+      "end": 121.86,
+      "speaker": "Mary Daly",
+      "en": "numbers come up a little bit, and that's good news, right? The Americans want to work when the job market looks to be improving, more people come in. I think",
+      "ko": "수치가 조금씩 오르고 있고, 그건 좋은 소식이죠. 미국인들은 일하고 싶어 해요. 고용 시장이 좋아지는 것 같으면 더 많은 사람이 들어오죠. 제 생각엔"
+    },
+    {
+      "start": 121.46,
+      "end": 130.34,
+      "speaker": "Mary Daly",
+      "en": "those two things are consistent. Jobs are available, more workers come in, and I do feel hopeful when I think about the American workforce. If you go back to",
+      "ko": "그 두 가지는 맞아떨어져요. 일자리가 있으면 근로자가 더 들어오죠. 저는 미국의 노동력을 생각하면 정말 희망을 느껴요. 과거를 돌이켜 보면,"
+    },
+    {
+      "start": 129.94,
+      "end": 137.14,
+      "speaker": "Mary Daly",
+      "en": "the later part of the 2019— 2017, people were talking about, \"Oh, there's no more jobs. People won't come",
+      "ko": "2019년, 아니 2017년 후반쯤 사람들은 이렇게 말했어요. \"이제 더 이상 일자리가 없어. 사람들이 안 들어올 거야."
+    },
+    {
+      "start": 136.74,
+      "end": 142.94,
+      "speaker": "Mary Daly",
+      "en": "in. We've eked out all the gains from labor force participation that we can.\" And yet, people kept coming back.",
+      "ko": "경제활동참가율에서 짜낼 수 있는 건 다 짜냈어.\" 그런데도 사람들은 계속 돌아왔죠."
+    },
+    {
+      "start": 142.54,
+      "end": 149.5,
+      "speaker": "Mary Daly",
+      "en": "So, good labor market conditions bring workers back in, and I'm pretty optimistic that that will continue to happen.",
+      "ko": "그러니까 노동시장 여건이 좋으면 근로자들이 돌아오고, 저는 그런 흐름이 계속될 거라고 꽤 낙관해요."
+    },
+    {
+      "start": 149.1,
+      "end": 155.5,
+      "speaker": "Steve Liesman",
+      "en": "I'm afraid, President Daly, that was the easy part of the interview because that was the jobs part of the mandate. Tell",
+      "ko": "데일리 총재님, 죄송하지만 지금까지는 인터뷰의 쉬운 부분이었어요. 연준 책무 중 고용 쪽이었으니까요."
+    },
+    {
+      "start": 155.1,
+      "end": 160.34,
+      "speaker": "Steve Liesman",
+      "en": "me your views on the inflation side of the mandate. Do things seem to be getting better to you? Do you have any",
+      "ko": "책무의 물가 쪽에 대한 견해를 말씀해 주세요. 상황이 나아지고 있다고 보시나요? 혹시"
+    },
+    {
+      "start": 159.94,
+      "end": 164.3,
+      "speaker": "Steve Liesman",
+      "en": "confidence that we are moving towards the 2% target?",
+      "ko": "2% 목표를 향해 가고 있다는 확신이 있으신가요?"
+    },
+    {
+      "start": 163.9,
+      "end": 167.18,
+      "speaker": "Mary Daly",
+      "en": "Well, I'd like my confidence to be higher, frankly, Steve. And you're",
+      "ko": "솔직히 말하면, 확신이 더 컸으면 좋겠어요, 스티브. 그리고 말씀하신"
+    },
+    {
+      "start": 166.78,
+      "end": 172.26,
+      "speaker": "Mary Daly",
+      "en": "right, this isn't just the hard part of the interview, this is the hard part of the equation for Americans. They see that",
+      "ko": "대로, 이건 인터뷰의 어려운 부분일 뿐 아니라 미국인들에게도 어려운 부분이에요. 미국인들은"
+    },
+    {
+      "start": 171.86,
+      "end": 180.58,
+      "speaker": "Mary Daly",
+      "en": "they can get jobs, that they continue to spend, they're not out of the game, but they are on a treadmill of high inflation. This has",
+      "ko": "일자리를 구할 수 있고, 계속 소비하고 있어요. 경제에서 밀려난 건 아니지만, 높은 인플레이션이라는 러닝머신 위에서 제자리걸음을 하고 있는 거죠."
+    },
+    {
+      "start": 180.18,
+      "end": 186.26,
+      "speaker": "Mary Daly",
+      "en": "been high for too long, almost 6 years, and we're really starting to feel the burden of that spread everywhere. It's",
+      "ko": "인플레이션이 너무 오랫동안, 거의 6년째 높은 상태이고, 이제 그 부담이 곳곳에 퍼진 걸 정말 체감하기 시작했어요."
+    },
+    {
+      "start": 185.86,
+      "end": 191.62,
+      "speaker": "Mary Daly",
+      "en": "been burdensome for a long, long time, but people are just at the point where they're, you know, they say,",
+      "ko": "아주 오랫동안 부담이 되어 왔지만, 이제 사람들은 이렇게 말하는 지경에 이르렀어요."
+    },
+    {
+      "start": 191.22,
+      "end": 196.58,
+      "speaker": "Mary Daly",
+      "en": "\"Inflation— I'm doing well in everything except I can't keep up with inflation.\"",
+      "ko": "\"인플레이션이요? 다른 건 다 괜찮은데 물가 오르는 걸 따라갈 수가 없어요.\""
+    },
+    {
+      "start": 196.18,
+      "end": 202.5,
+      "speaker": "Mary Daly",
+      "en": "So, that has to be our number one priority, and the fact that we have a solid labor market gives us the",
+      "ko": "그래서 그게 우리의 최우선 과제가 되어야 해요. 그리고 노동시장이 탄탄하다는 사실이 우리에게"
+    },
+    {
+      "start": 202.1,
+      "end": 209.54,
+      "speaker": "Mary Daly",
+      "en": "latitude, really, to just get that job done. So, we have to be on that path.",
+      "ko": "그 일을 해낼 여유를 주는 거죠. 그러니 우리는 그 길을 가야 합니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "kick things off",
+      "category": "phrasal_verb",
+      "meaning_ko": "(행사·방송 등을) 시작하다",
+      "explanation_ko": "축구의 킥오프에서 나온 표현으로, 방송·회의·행사의 첫 순서를 열 때 자주 씁니다.",
+      "example_en": "Let's kick things off with a quick introduction.",
+      "example_ko": "간단한 소개로 시작해 볼까요.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "the AI trade",
+      "category": "news_jargon",
+      "meaning_ko": "AI 관련주 투자 흐름",
+      "explanation_ko": "금융 뉴스에서 'trade'는 특정 테마에 돈이 몰리는 투자 흐름을 말합니다. 'AI trade'는 엔비디아 같은 AI 수혜주를 사는 흐름을 가리킵니다.",
+      "example_en": "Investors are questioning whether the AI trade has gone too far.",
+      "example_ko": "투자자들은 AI 관련주 투자가 과열된 건 아닌지 의문을 품고 있다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "jobs Friday",
+      "category": "cultural",
+      "meaning_ko": "고용 보고서가 발표되는 금요일",
+      "explanation_ko": "미국 노동부는 보통 매달 첫 금요일에 비농업 고용 보고서를 발표합니다. 시장이 크게 움직이는 날이라 금융 방송에서 'jobs Friday'라고 부릅니다.",
+      "example_en": "Markets are quiet ahead of jobs Friday.",
+      "example_ko": "고용 지표 발표일을 앞두고 시장이 조용하다.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "Big Tech",
+      "category": "news_jargon",
+      "meaning_ko": "거대 IT 기업들",
+      "explanation_ko": "구글, 애플, 메타, 아마존, 마이크로소프트 같은 초대형 기술 기업을 한꺼번에 부르는 말입니다. 샌프란시스코 일대(실리콘밸리)가 그 본거지입니다.",
+      "example_en": "Big Tech is spending billions on AI data centers.",
+      "example_ko": "빅테크는 AI 데이터센터에 수십억 달러를 쓰고 있다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "It beats everything else",
+      "category": "colloquial",
+      "meaning_ko": "다른 어떤 것보다 낫다",
+      "explanation_ko": "'beat'는 '~보다 낫다'는 구어 표현입니다. 'It beats working.'(일하는 것보단 낫지)처럼 가볍게 자주 씁니다.",
+      "example_en": "Working from home? It beats commuting two hours a day.",
+      "example_ko": "재택근무요? 하루 두 시간 출퇴근하는 것보단 훨씬 낫죠.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "low-hiring, low-firing environment",
+      "category": "news_jargon",
+      "meaning_ko": "채용도 적고 해고도 적은 고용 환경",
+      "explanation_ko": "최근 미국 고용 시장을 설명할 때 자주 쓰는 말입니다. 기업들이 해고도 안 하지만 새로 뽑지도 않아 일자리 이동이 거의 없는 정체 상태를 뜻합니다.",
+      "example_en": "Job seekers are struggling in a low-hiring, low-firing economy.",
+      "example_ko": "채용도 해고도 적은 경제에서 구직자들이 고전하고 있다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "keeping up with",
+      "category": "phrasal_verb",
+      "meaning_ko": "~에 뒤처지지 않고 따라가다",
+      "explanation_ko": "'wages keeping up with inflation'은 임금 상승이 물가 상승을 따라간다는 뜻입니다. 임금이 물가를 못 따라가면 실질임금(real wages)이 떨어집니다.",
+      "example_en": "My salary isn't keeping up with rent increases.",
+      "example_ko": "내 월급이 월세 오르는 걸 못 따라가고 있어.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "the crux",
+      "category": "idiom",
+      "meaning_ko": "(문제의) 핵심",
+      "explanation_ko": "'the crux of the matter/issue'처럼 쓰며, 문제의 가장 중요한 지점을 뜻하는 격식 있는 말입니다.",
+      "example_en": "The crux of the problem is a lack of funding.",
+      "example_ko": "문제의 핵심은 자금 부족이다.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "gain ground",
+      "category": "idiom",
+      "meaning_ko": "(형편·위치가) 나아지다, 따라잡다",
+      "explanation_ko": "원래 전쟁에서 영토를 얻는다는 뜻입니다. 여기서는 근로자들이 경제적으로 실제 이득을 본다는 의미입니다. 반대말은 'lose ground'입니다.",
+      "example_en": "The candidate is gaining ground in the polls.",
+      "example_ko": "그 후보가 여론조사에서 격차를 좁히고 있다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "labor force participation rate",
+      "category": "news_jargon",
+      "meaning_ko": "경제활동참가율",
+      "explanation_ko": "일할 수 있는 나이의 인구 중 일하고 있거나 일자리를 찾는 사람의 비율입니다. 노동 공급을 보여 주는 핵심 지표입니다.",
+      "example_en": "The labor force participation rate ticked up to 62.8%.",
+      "example_ko": "경제활동참가율이 62.8%로 소폭 상승했다.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "eke out",
+      "category": "phrasal_verb",
+      "meaning_ko": "(어렵게) 겨우 짜내다, 간신히 얻다",
+      "explanation_ko": "적은 것을 애써 쥐어짜 얻는다는 뉘앙스입니다. 'eke out a living'(근근이 먹고살다), 'eke out a win'(신승하다)처럼 씁니다.",
+      "example_en": "The team eked out a 1-0 win.",
+      "example_ko": "그 팀은 1대 0으로 간신히 이겼다.",
+      "sentence_no": 21
+    },
+    {
+      "phrase": "the mandate",
+      "category": "news_jargon",
+      "meaning_ko": "(연준의) 책무",
+      "explanation_ko": "미국 연준은 '최대 고용'과 '물가 안정'이라는 두 가지 책무(dual mandate)를 법으로 부여받았습니다. 그래서 'jobs side / inflation side of the mandate'라고 말합니다.",
+      "example_en": "The Fed's dual mandate is maximum employment and stable prices.",
+      "example_ko": "연준의 이중 책무는 최대 고용과 물가 안정이다.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "the 2% target",
+      "category": "news_jargon",
+      "meaning_ko": "2% 물가 목표",
+      "explanation_ko": "연준이 장기적으로 목표로 삼는 연 2%의 인플레이션율입니다. 금리 정책을 이야기할 때 늘 기준이 됩니다.",
+      "example_en": "Inflation is still well above the Fed's 2% target.",
+      "example_ko": "인플레이션은 여전히 연준의 2% 목표를 크게 웃돈다.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "out of the game",
+      "category": "idiom",
+      "meaning_ko": "경쟁·활동에서 밀려난",
+      "explanation_ko": "경기에서 퇴장당했다는 비유입니다. 여기서는 소비자들이 아직 경제 활동에서 완전히 밀려나지는 않았다는 뜻입니다.",
+      "example_en": "Don't count him out of the game yet.",
+      "example_ko": "그가 끝났다고 단정하긴 아직 일러.",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "on a treadmill",
+      "category": "metaphor",
+      "meaning_ko": "열심히 해도 제자리걸음인 상태",
+      "explanation_ko": "러닝머신 위에서는 아무리 뛰어도 앞으로 나아가지 못하는 것처럼, 돈을 벌어도 물가 때문에 형편이 나아지지 않는 상황을 비유합니다.",
+      "example_en": "I feel like I'm on a treadmill—working harder but never getting ahead.",
+      "example_ko": "더 열심히 일하는데도 전혀 나아지지 않는 제자리걸음 같아.",
+      "sentence_no": 28
+    },
+    {
+      "phrase": "latitude",
+      "category": "news_jargon",
+      "meaning_ko": "재량의 여지, 운신의 폭",
+      "explanation_ko": "원래 '위도'라는 뜻이지만 '행동의 자유, 여유'라는 의미로 자주 씁니다. 고용이 탄탄하니 금리를 높게 유지해 물가를 잡을 여유가 있다는 말입니다.",
+      "example_en": "The new manager was given wide latitude to make changes.",
+      "example_ko": "새 매니저에게는 변화를 줄 폭넓은 재량이 주어졌다.",
+      "sentence_no": 33
+    },
+    {
+      "phrase": "get that job done",
+      "category": "idiom",
+      "meaning_ko": "그 일을 끝내다, 임무를 완수하다",
+      "explanation_ko": "'get the job done'은 맡은 일을 확실히 해낸다는 뜻으로 일상에서 아주 많이 씁니다. 여기서는 인플레이션을 2%로 되돌리는 일을 가리킵니다.",
+      "example_en": "It's not pretty, but it gets the job done.",
+      "example_ko": "보기엔 별로지만 제 역할은 해.",
+      "sentence_no": 33
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "kick things off",
+      "sounds_like": "킥띵조프",
+      "tip_ko": "things의 s와 off가 이어져 '띵조프'처럼 한 덩어리로 발음됩니다. kick의 k는 거의 들리지 않습니다."
+    },
+    {
+      "phrase": "getting hired",
+      "sounds_like": "게링 하이어드",
+      "tip_ko": "모음 사이의 t는 미국식으로 부드러운 'ㄹ' 소리(flap t)가 되어 '게링'처럼 들립니다."
+    },
+    {
+      "phrase": "keeping up with",
+      "sounds_like": "키핑어피드",
+      "tip_ko": "keeping의 ng와 up, up과 with가 이어지고 with는 약하게 '위드→어드'로 줄어듭니다."
+    },
+    {
+      "phrase": "what's happening",
+      "sounds_like": "왓챕닝",
+      "tip_ko": "what's의 s가 happening에 붙어 빠르게 '왓챕닝'처럼 들리고, happening의 가운데 모음은 거의 사라집니다."
+    },
+    {
+      "phrase": "going to gain ground",
+      "sounds_like": "거너 게인 그라운드",
+      "tip_ko": "going to가 약해져 'gonna(거너)'처럼 들립니다. 뉴스 인터뷰에서도 자연스럽게 나타나는 축약입니다."
+    },
+    {
+      "phrase": "out of the game",
+      "sounds_like": "아우러더 게임",
+      "tip_ko": "out of가 이어지며 t가 flap 되어 '아우러'처럼 들리고, of는 '어'로 약해집니다."
+    }
+  ],
+  "createdAt": "2026-12-03T01:19:08.094Z"
+}
