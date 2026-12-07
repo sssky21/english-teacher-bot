@@ -98,6 +98,33 @@
       "title": "The Ending of Forrest Gump (1994) | Last 5 Minutes",
       "title_ko": "포레스트 검프 엔딩 – 제니의 무덤 앞에서",
       "level": "B1"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "news",
+      "topic": "retail shopping holiday",
+      "videoId": "S_H2cKHzJX4",
+      "title": "Holiday Deals May Not Offer the Best Discounts, Research Shows",
+      "title_ko": "블랙프라이데이 할인, 정말 최저가일까? 아마존 '가짜 할인' 논란",
+      "level": "B2"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "drama",
+      "topic": "Jerry Maguire",
+      "videoId": "itcSAT_SX9s",
+      "title": "Jerry Maguire | Ray And Jerry's Late Night Chat | Love Love",
+      "title_ko": "제리 맥과이어 | 한밤중 레이와 제리의 대화",
+      "level": "B2"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "news",
+      "topic": "economy inflation",
+      "videoId": "dR-5-vrREm4",
+      "title": "Consumer prices rose 0.6% in September, putting annual inflation rate at 3.7%",
+      "title_ko": "9월 소비자물가 0.6% 상승, 연간 인플레이션 3.7%로 올라",
+      "level": "C1"
     }
   ]
 }

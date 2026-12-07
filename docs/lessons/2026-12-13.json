@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-13",
+  "type": "news",
+  "topic": "economy inflation",
+  "videoId": "dR-5-vrREm4",
+  "title": "Consumer prices rose 0.6% in September, putting annual inflation rate at 3.7%",
+  "channel": "CNBC Television",
+  "seconds": 205,
+  "title_ko": "9월 소비자물가 0.6% 상승, 연간 인플레이션 3.7%로 올라",
+  "summary_ko": "CNBC 생방송에서 9월 CPI(소비자물가지수)가 발표되는 순간을 전합니다. 진행자들은 드라마 'Home Improvement' 얘기로 가볍게 농담을 주고받다가 곧바로 데이터를 읽습니다. 헤드라인 물가는 전년 대비 3.7%, 근원 물가는 2.6%로 예상보다 0.1%포인트 높게 나왔습니다. 휘발유가 9.1% 오르며 에너지 가격 상승을 이끌었고, 식료품 가격은 변동이 없었습니다. 발표 직후 10년물·2년물 국채 금리가 뛰었고, 12월 연준 금리 인상 확률도 21%에서 39%로 올랐습니다. 이어서 기자는 '3개월 연율 환산치'만 보고 통화정책을 정하면 안 되는 이유를 설명합니다.",
+  "level": "C1",
+  "wordCount": 669,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 1.69,
+      "speaker": "",
+      "en": "You over there?",
+      "ko": "거기 있어요?"
+    },
+    {
+      "start": 1.29,
+      "end": 2.93,
+      "speaker": "",
+      "en": "You know what this reminds me of?",
+      "ko": "이거 보니까 뭐가 생각나는지 알아요?"
+    },
+    {
+      "start": 2.53,
+      "end": 3.29,
+      "speaker": "Joe",
+      "en": "What?",
+      "ko": "뭔데요?"
+    },
+    {
+      "start": 2.89,
+      "end": 6.57,
+      "speaker": "",
+      "en": "Home Improvement. I feel like I'm at the fence. Remember how they—",
+      "ko": "'Home Improvement'요. 꼭 울타리 앞에 서 있는 기분이에요. 그 드라마에서 말이죠—"
+    },
+    {
+      "start": 6.17,
+      "end": 7.29,
+      "speaker": "Joe",
+      "en": "Yeah, the guy—",
+      "ko": "맞아요, 그 남자가—"
+    },
+    {
+      "start": 6.89,
+      "end": 10.85,
+      "speaker": "",
+      "en": "Joe, people can't see it. You don't understand the magic of television.",
+      "ko": "조, 시청자들은 그게 안 보여요. 당신은 TV의 마법을 몰라요."
+    },
+    {
+      "start": 10.45,
+      "end": 12.37,
+      "speaker": "",
+      "en": "'Cause the director is so slow.",
+      "ko": "감독이 너무 느려서 그래요."
+    },
+    {
+      "start": 11.97,
+      "end": 21.01,
+      "speaker": "Reporter",
+      "en": "Here we go, Joe. We're starting to get the data. It's coming across as we speak. 3.7 on the year-over-year headline.",
+      "ko": "시작합니다, 조. 데이터가 들어오기 시작했어요. 지금 막 들어오고 있습니다. 헤드라인 물가는 전년 대비 3.7%입니다."
+    },
+    {
+      "start": 20.61,
+      "end": 35.25,
+      "speaker": "Reporter",
+      "en": "Looks like consensus is 0.6 on the headline. 0.3, that's a tick higher than expected. Remember I told you we were going to be on tenterhooks over a tenth? Well, here we are: 0.3% year-over—",
+      "ko": "헤드라인은 시장 예상치인 0.6%로 보이네요. 0.3%, 예상보다 살짝 높습니다. 제가 0.1%포인트 차이에 조마조마할 거라고 했죠? 네, 바로 그 상황입니다. 0.3%, 전년—"
+    },
+    {
+      "start": 34.85,
+      "end": 42.49,
+      "speaker": "Reporter",
+      "en": "ex-food and energy, month-to-month. And that changes the year-over-year core to 2.6. That's on the way up.",
+      "ko": "식품·에너지를 제외하고 전월 대비 수치입니다. 그래서 전년 대비 근원 물가는 2.6%가 됩니다. 오름세네요."
+    },
+    {
+      "start": 42.09,
+      "end": 52.13,
+      "speaker": "Reporter",
+      "en": "Let's see what else we got here. Energy up 5.2, with gasoline leading the way, up 9.1%. New vehicles up 0.2. Housing up",
+      "ko": "또 뭐가 있는지 볼까요. 에너지는 5.2% 올랐고, 휘발유가 9.1% 오르며 상승을 주도했습니다. 신차는 0.2% 상승. 주거비는"
+    },
+    {
+      "start": 51.73,
+      "end": 57.81,
+      "speaker": "Reporter",
+      "en": "0.4. That had been something that was helping us, and it's not necessarily helping us right now. Owners' equivalent",
+      "ko": "0.4% 올랐습니다. 그동안 물가를 잡는 데 도움이 되던 항목인데, 지금은 꼭 그렇지도 않네요. 자가주거비는"
+    },
+    {
+      "start": 57.41,
+      "end": 64.17,
+      "speaker": "Reporter",
+      "en": "rent up 0.3. Food, though, was a goose egg. And those are the numbers I have now. I will check the market reaction",
+      "ko": "0.3% 상승. 반면 식품은 0%였습니다. 지금 제가 가진 숫자는 여기까지입니다. 시장 반응을 확인해 보죠."
+    },
+    {
+      "start": 63.77,
+      "end": 74.05,
+      "speaker": "Reporter",
+      "en": "here. We had went into this at 5.18 on the 10, and now we've jumped up, Joe, to 5.25. The two-year we went in at 4.77.",
+      "ko": "발표 전 10년물 금리는 5.18%였는데, 지금은 5.25%로 뛰었어요, 조. 2년물은 4.77%에서 출발했는데요."
+    },
+    {
+      "start": 73.65,
+      "end": 78.69,
+      "speaker": "Reporter",
+      "en": "Big jump, up 11 basis points. And I'm going to check the Fed probabilities.",
+      "ko": "크게 뛰었네요, 11bp 상승입니다. 이제 연준 금리 확률을 확인해 보겠습니다."
+    },
+    {
+      "start": 78.29,
+      "end": 89.65,
+      "speaker": "Reporter",
+      "en": "Big jump. We went in at 21% probability of a hike. Now we're at 39% and rising as we speak, with more certainty of a December rate hike. And, uh,",
+      "ko": "큰 폭으로 뛰었습니다. 발표 전 금리 인상 확률은 21%였는데, 지금은 39%이고 계속 오르고 있어요. 12월 인상 가능성이 더 확실해지고 있습니다. 그리고, 어,"
+    },
+    {
+      "start": 89.25,
+      "end": 95.57,
+      "speaker": "Economics reporter",
+      "en": "I've asked my agent to calculate the three-month annualized rate, but it hasn't done it yet. I can take the",
+      "ko": "제 AI 에이전트에게 3개월 연율 환산치를 계산하라고 시켰는데, 아직 못 했네요. 제가 직접"
+    },
+    {
+      "start": 95.17,
+      "end": 101.09,
+      "speaker": "Economics reporter",
+      "en": "numbers, input it into a spreadsheet, but I was hoping by now my agent might have done it, but it has not.",
+      "ko": "숫자를 스프레드시트에 넣을 수도 있지만, 지금쯤이면 에이전트가 해 놨길 바랐거든요. 근데 안 했어요."
+    },
+    {
+      "start": 100.69,
+      "end": 101.73,
+      "speaker": "Joe",
+      "en": "Your instinct—",
+      "ko": "당신 직감은—"
+    },
+    {
+      "start": 101.33,
+      "end": 103.81,
+      "speaker": "Economics reporter",
+      "en": "My instinct agent has not done it yet.",
+      "ko": "제 '직감 에이전트'도 아직 못 했어요."
+    },
+    {
+      "start": 103.41,
+      "end": 112.57,
+      "speaker": "Economics reporter",
+      "en": "But when I, when I get back, of news can do it. See if news can do it quickly. I mean, I, I can get it done, and they can do it eventually, but it hasn't done it yet. Uh,",
+      "ko": "하지만 돌아가면 뉴스팀이 해 줄 수 있을 거예요. 뉴스팀이 빨리 해 줄 수 있는지 볼게요. 제가 직접 할 수도 있고 결국엔 그쪽에서도 해 주겠지만, 아직은 안 됐네요. 어,"
+    },
+    {
+      "start": 112.17,
+      "end": 117.81,
+      "speaker": "Economics reporter",
+      "en": "I, I bet there's somebody out there already who would text me and tell me what it is right now. But I'm sure it",
+      "ko": "분명 지금 바로 문자로 그 숫자를 알려 줄 사람이 어딘가에 있을 거예요. 하지만 분명히"
+    },
+    {
+      "start": 117.41,
+      "end": 124.93,
+      "speaker": "Economics reporter",
+      "en": "jumped, and the, because I had not... Oh, actually, I modeled in a 0.3. I did that just in case, and I'll tell you what it",
+      "ko": "올랐을 거예요, 왜냐하면 제가… 아, 사실 0.3%를 넣어서 계산해 뒀어요. 혹시 몰라서요. 0.3%였다면"
+    },
+    {
+      "start": 124.53,
+      "end": 133.85,
+      "speaker": "Economics reporter",
+      "en": "would have been if it was a 0.3, and the number is... I'll put it back to 0.2. Hold on, I'm doing it right now as we speak. 0.3.",
+      "ko": "어떻게 됐을지 알려 드릴게요. 숫자는… 다시 0.2%로 바꿔 볼게요. 잠깐만요, 지금 바로 하고 있어요. 0.3%."
+    },
+    {
+      "start": 133.45,
+      "end": 137.09,
+      "speaker": "Joe",
+      "en": "You still need a bigger screen, obviously.",
+      "ko": "아무래도 화면이 더 커야겠네요."
+    },
+    {
+      "start": 136.69,
+      "end": 138.41,
+      "speaker": "Joe",
+      "en": "You need a bigger boat.",
+      "ko": "더 큰 배가 필요하겠어요."
+    },
+    {
+      "start": 138.01,
+      "end": 147.49,
+      "speaker": "Economics reporter",
+      "en": "See, that's going to... if, if, if this data is right, it's going to move the three-month annualized to 3.3 from 1.97,",
+      "ko": "보세요, 이 데이터가 맞다면 3개월 연율 환산치는 1.97%에서 3.3%로 올라갑니다."
+    },
+    {
+      "start": 147.09,
+      "end": 155.49,
+      "speaker": "Economics reporter",
+      "en": "which shows you why you don't want to run policy on the three-month annualized rate, okay? Just to give you a little tale of the tape here.",
+      "ko": "이걸 보면 왜 3개월 연율 환산치를 기준으로 정책을 운용하면 안 되는지 알 수 있죠? 간단히 비교해 드린 겁니다."
+    },
+    {
+      "start": 155.09,
+      "end": 158.85,
+      "speaker": "Economics reporter",
+      "en": "The Fed targets the headline. People forget that.",
+      "ko": "연준이 목표로 삼는 건 헤드라인 물가예요. 사람들이 그걸 잊어버려요."
+    },
+    {
+      "start": 158.45,
+      "end": 166.77,
+      "speaker": "Economics reporter",
+      "en": "Why does it look at the core? Because it thinks the core is the best way of, what, the advanced number of where the headline is going. And what's happened",
+      "ko": "그럼 왜 근원 물가를 볼까요? 헤드라인 물가가 어디로 갈지 미리 알려 주는 가장 좋은 지표라고 보기 때문이죠. 그런데"
+    },
+    {
+      "start": 166.37,
+      "end": 175.17,
+      "speaker": "Economics reporter",
+      "en": "is from a political standpoint, some people say, \"Look, the three-month annualized is low. The Fed can cut rates.\" Well, what should the Fed have—",
+      "ko": "정치적인 관점에서 어떤 사람들은 이렇게 말해요. \"봐라, 3개월 연율 환산치가 낮으니 연준이 금리를 내릴 수 있다.\" 그럼 연준은 뭘 했어야—"
+    },
+    {
+      "start": 174.77,
+      "end": 176.05,
+      "speaker": "Joe",
+      "en": "Not hike rates.",
+      "ko": "금리를 안 올리는 거죠."
+    },
+    {
+      "start": 175.65,
+      "end": 178.69,
+      "speaker": "Economics reporter",
+      "en": "The Fed, the Fed doesn't have to hike; it can cut, even.",
+      "ko": "연준이 금리를 올릴 필요가 없고, 심지어 내릴 수도 있다는 거죠."
+    },
+    {
+      "start": 178.29,
+      "end": 180.13,
+      "speaker": "Joe",
+      "en": "Cut? No one's thinking—",
+      "ko": "인하요? 아무도 그렇게 생각 안—"
+    },
+    {
+      "start": 179.73,
+      "end": 183.41,
+      "speaker": "",
+      "en": "Some people has, you know, you can... Well, no one's thinking that. What about the president?",
+      "ko": "어떤 사람들은, 그러니까… 글쎄요, 아무도 그렇게 생각 안 해요. 대통령은요?"
+    },
+    {
+      "start": 183.01,
+      "end": 184.05,
+      "speaker": "Joe",
+      "en": "Oh, right.",
+      "ko": "아, 그렇네요."
+    },
+    {
+      "start": 183.65,
+      "end": 187.89,
+      "speaker": "Economics reporter",
+      "en": "I haven't heard it from him lately. No, on, on this score. But like, you know,",
+      "ko": "최근에 대통령한테서 그런 말은 못 들었어요. 이 문제에 대해서는요. 그런데 있잖아요,"
+    },
+    {
+      "start": 187.49,
+      "end": 197.13,
+      "speaker": "Economics reporter",
+      "en": "back in, uh, May of 2026, the three-month annualized headline number was 8.2%, right? That's when we got a big jump.",
+      "ko": "2026년 5월에 헤드라인 물가의 3개월 연율 환산치가 8.2%였잖아요? 그때 크게 뛰었죠."
+    },
+    {
+      "start": 196.73,
+      "end": 206.61,
+      "speaker": "Economics reporter",
+      "en": "That's why you can't do it that way. Look, it's not like you ignore it. It potentially does some work for you, but it's not the way to run policy.",
+      "ko": "그래서 그런 식으로 하면 안 된다는 거예요. 무시하라는 건 아니에요. 어느 정도 쓸모는 있겠지만, 그걸로 정책을 운용해서는 안 됩니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "Home Improvement ... at the fence",
+      "category": "cultural",
+      "meaning_ko": "90년대 미국 시트콤 'Home Improvement'의 울타리 장면",
+      "explanation_ko": "이 시트콤에서 이웃 윌슨은 늘 울타리 너머에 서 있고 얼굴이 끝까지 화면에 제대로 나오지 않습니다. 화자는 방송 화면에서 서로 얼굴이 안 보이는 지금 상황을 그 장면에 빗대어 농담한 것입니다.",
+      "example_en": "Talking to you through this wall feels like a Home Improvement fence scene.",
+      "example_ko": "벽 너머로 너랑 얘기하니까 'Home Improvement' 울타리 장면 같네.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "'cause",
+      "category": "colloquial",
+      "meaning_ko": "because의 구어체 축약",
+      "explanation_ko": "일상 대화에서 because를 짧게 줄여 '커즈'처럼 말합니다. 자막에는 'Cuz'로 적혀 있기도 합니다.",
+      "example_en": "I'm late 'cause the train was delayed.",
+      "example_ko": "기차가 지연돼서 늦었어.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "a tick higher",
+      "category": "news_jargon",
+      "meaning_ko": "아주 조금(한 단위) 더 높은",
+      "explanation_ko": "tick은 시세가 움직이는 최소 단위를 뜻합니다. 경제 뉴스에서는 '0.1%포인트 정도 살짝'이라는 의미로 자주 씁니다.",
+      "example_en": "Unemployment came in a tick lower than forecast.",
+      "example_ko": "실업률이 예상보다 살짝 낮게 나왔다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "on tenterhooks",
+      "category": "idiom",
+      "meaning_ko": "마음을 졸이며, 조마조마하게",
+      "explanation_ko": "천을 말릴 때 팽팽하게 걸어 두던 갈고리(tenterhook)에서 나온 관용구입니다. 긴장해서 결과를 기다리는 상태를 말합니다.",
+      "example_en": "We were on tenterhooks waiting for the exam results.",
+      "example_ko": "우리는 시험 결과를 조마조마하게 기다렸다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "headline / core",
+      "category": "news_jargon",
+      "meaning_ko": "헤드라인 물가(전체) / 근원 물가(식품·에너지 제외)",
+      "explanation_ko": "CPI 보도의 핵심 용어입니다. headline은 모든 항목을 포함한 수치이고, core(ex-food and energy)는 가격 변동이 큰 식품과 에너지를 뺀 수치입니다.",
+      "example_en": "Headline inflation fell, but core stayed sticky.",
+      "example_ko": "헤드라인 물가는 내렸지만 근원 물가는 잘 내려가지 않았다.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "leading the way",
+      "category": "idiom",
+      "meaning_ko": "앞장서다, (상승·하락을) 주도하다",
+      "explanation_ko": "시장 뉴스에서 어떤 항목이나 종목이 상승 또는 하락을 이끌 때 씁니다.",
+      "example_en": "Tech stocks led the way higher today.",
+      "example_ko": "오늘은 기술주가 상승을 주도했다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "owners' equivalent rent",
+      "category": "news_jargon",
+      "meaning_ko": "자가주거비(자기 집에 산다면 낼 법한 임대료 환산치)",
+      "explanation_ko": "CPI에서 비중이 가장 큰 주거비 항목입니다. 집주인이 자기 집을 빌린다고 가정하고 계산한 임대료를 말합니다.",
+      "example_en": "Owners' equivalent rent has been slow to cool.",
+      "example_ko": "자가주거비는 좀처럼 식지 않고 있다.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "a goose egg",
+      "category": "slang",
+      "meaning_ko": "0, 빵점",
+      "explanation_ko": "숫자 0이 거위알처럼 생겼다는 데서 나온 미국 속어입니다. 스포츠 점수나 수치가 0일 때 씁니다. 가벼운 구어체라 일상 대화에서 편하게 써도 됩니다.",
+      "example_en": "Our team put up a goose egg in the first half.",
+      "example_ko": "우리 팀은 전반에 한 점도 못 냈다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "We had went",
+      "category": "colloquial",
+      "meaning_ko": "We had gone(우리는 ~로 들어갔었다)의 비문법적 표현",
+      "explanation_ko": "생방송에서 급하게 말하다 나온 비표준 영어입니다. 실제로 쓰는 사람도 있지만 문법적으로는 틀린 말이니 따라 하지 마세요. 'on the 10'은 10년물 국채 금리를 뜻합니다.",
+      "example_en": "We had gone into the meeting expecting good news.",
+      "example_ko": "우리는 좋은 소식을 기대하며 회의에 들어갔었다.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "basis points",
+      "category": "news_jargon",
+      "meaning_ko": "베이시스 포인트(bp), 0.01%포인트",
+      "explanation_ko": "금리 변동을 말할 때 쓰는 단위입니다. 100bp가 1%포인트이므로 11bp는 0.11%포인트입니다.",
+      "example_en": "The Fed raised rates by 25 basis points.",
+      "example_ko": "연준이 금리를 0.25%포인트 올렸다.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "three-month annualized rate",
+      "category": "news_jargon",
+      "meaning_ko": "최근 3개월 변화율을 1년 기준으로 환산한 수치",
+      "explanation_ko": "최근 추세를 보여 주지만 짧은 기간의 숫자에 크게 흔들립니다. 그래서 화자는 이 수치만으로 정책을 정하면 안 된다고 주장합니다.",
+      "example_en": "The three-month annualized pace of core inflation jumped.",
+      "example_ko": "근원 물가의 3개월 연율 환산 상승률이 급등했다.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "You need a bigger boat",
+      "category": "cultural",
+      "meaning_ko": "(영화 '죠스' 명대사) 감당하려면 더 큰 게 필요하겠다",
+      "explanation_ko": "1975년 영화 '죠스'에서 상어를 처음 본 경찰서장이 \"You're gonna need a bigger boat\"라고 말하는 장면을 패러디했습니다. '더 큰 화면이 필요하다'는 말을 받아친 농담입니다.",
+      "example_en": "Look at this pile of paperwork. We're gonna need a bigger boat.",
+      "example_ko": "이 서류 더미 좀 봐. 더 큰 배가 필요하겠어.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "tale of the tape",
+      "category": "idiom",
+      "meaning_ko": "(수치) 비교표, 비교 정리",
+      "explanation_ko": "원래 권투 경기 전에 두 선수의 키·체중·리치를 비교하던 표를 말합니다. 여기서는 숫자를 간단히 비교해 보여 준다는 뜻입니다. 자막에는 'tail'로 잘못 적혀 있습니다.",
+      "example_en": "Here's the tale of the tape for the two phones.",
+      "example_ko": "두 휴대폰의 사양을 비교해 드리겠습니다.",
+      "sentence_no": 27
+    },
+    {
+      "phrase": "run policy on ~",
+      "category": "news_jargon",
+      "meaning_ko": "~을 기준으로 정책을 운용하다",
+      "explanation_ko": "중앙은행이 어떤 지표를 근거로 금리를 결정한다는 뜻입니다.",
+      "example_en": "You can't run policy on one month of data.",
+      "example_ko": "한 달치 데이터로 정책을 운용할 수는 없다.",
+      "sentence_no": 27
+    },
+    {
+      "phrase": "on this score",
+      "category": "idiom",
+      "meaning_ko": "이 점에 관해서는, 이 문제에 대해서는",
+      "explanation_ko": "여기서 score는 점수가 아니라 '문제·사안'이라는 뜻입니다. 격식 있는 대화에서 자주 씁니다.",
+      "example_en": "On this score, I completely agree with you.",
+      "example_ko": "이 점에 대해서는 전적으로 동의합니다.",
+      "sentence_no": 36
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "What else we got here",
+      "sounds_like": "왓엘스 위갓히얼",
+      "tip_ko": "what과 else가 이어지고 got의 t가 거의 들리지 않습니다. 'we got'은 원래 'have we got'에서 have가 빠진 구어체입니다."
+    },
+    {
+      "phrase": "going to be",
+      "sounds_like": "거너비",
+      "tip_ko": "going to가 gonna로 약해져서 be와 한 덩어리로 빠르게 발음됩니다."
+    },
+    {
+      "phrase": "I'm going to check",
+      "sounds_like": "아임어너 첵",
+      "tip_ko": "I'm going to가 'I'mma'에 가깝게 줄어듭니다. 뉴스 앵커도 빠르게 말할 때는 이렇게 발음합니다."
+    },
+    {
+      "phrase": "It's not like you ignore it",
+      "sounds_like": "잇스낫라익유 이그노어릿",
+      "tip_ko": "not의 t는 멈추듯 끊기고, ignore it은 r과 it이 이어져 '이그노어릿'으로 들립니다."
+    },
+    {
+      "phrase": "what it is right now",
+      "sounds_like": "워리리즈 롸잇나우",
+      "tip_ko": "what it is에서 t가 모음 사이에서 부드러운 'ㄹ'로 변해(flap t) '워리리즈'처럼 들립니다."
+    },
+    {
+      "phrase": "would have been",
+      "sounds_like": "우러빈",
+      "tip_ko": "would have가 woulda로 약해지고 been이 '빈'으로 짧아집니다."
+    }
+  ],
+  "createdAt": "2026-12-07T04:47:08.184Z"
+}

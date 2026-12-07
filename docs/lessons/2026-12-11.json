@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-11",
+  "type": "news",
+  "topic": "retail shopping holiday",
+  "videoId": "S_H2cKHzJX4",
+  "title": "Holiday Deals May Not Offer the Best Discounts, Research Shows",
+  "channel": "TODAY",
+  "seconds": 230,
+  "title_ko": "블랙프라이데이 할인, 정말 최저가일까? 아마존 '가짜 할인' 논란",
+  "summary_ko": "한 진보 성향 시민단체가 아마존의 블랙프라이데이·사이버먼데이 추천 할인 상품 350개를 분석했습니다. 그 결과 9%는 행사 기간에 오히려 더 비쌌고, 5개 중 1개는 지난달에도 같은 가격이었습니다. 아마존은 연구에 심각한 결함이 있다고 반박했습니다. 전문가는 좋은 가격일 때 미리 사 두고 나중에 더 싸지면 반품 후 다시 사라고 조언합니다. 가격 추적 사이트를 활용하는 방법도 소개합니다. 미국에는 EU처럼 '할인가'를 명확히 정의하는 연방법이 없다는 점도 지적됩니다.",
+  "level": "B2",
+  "wordCount": 744,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 5.15,
+      "speaker": "Shopper",
+      "en": "I love a discount. I am not shopping from there unless they have a sale.",
+      "ko": "저는 할인을 정말 좋아해요. 세일을 안 하면 거기서 쇼핑 안 해요."
+    },
+    {
+      "start": 4.75,
+      "end": 16.65,
+      "speaker": "Vicky (Reporter)",
+      "en": "Americans love deals, and on Black Friday and Cyber Monday, Amazon promises millions of them. But have you ever wondered how many of those deals are actually worth buying?",
+      "ko": "미국인들은 할인을 좋아하고, 블랙프라이데이와 사이버먼데이에 아마존은 수백만 개의 할인을 약속합니다. 그런데 그중 실제로 살 만한 할인이 몇 개나 되는지 궁금해 본 적 있으신가요?"
+    },
+    {
+      "start": 16.25,
+      "end": 29.95,
+      "speaker": "Vicky (Reporter)",
+      "en": "Now a new report says some of those discounts are deceptive, after analyzing 350 Amazon deals promoted in its Black Friday and Cyber Monday best deals list, comparing the deal price to the item's price history.",
+      "ko": "그런데 새 보고서에 따르면 그중 일부 할인은 소비자를 속이는 것이라고 합니다. 아마존의 블랙프라이데이·사이버먼데이 '베스트 딜' 목록에 오른 상품 350개를 분석해 할인가와 그 상품의 가격 이력을 비교한 결과입니다."
+    },
+    {
+      "start": 29.55,
+      "end": 34.05,
+      "speaker": "Lindsay Owens",
+      "en": "When you advertise something as a discount, um, that should be real.",
+      "ko": "뭔가를 할인이라고 광고한다면, 음, 그건 진짜여야죠."
+    },
+    {
+      "start": 33.65,
+      "end": 40.15,
+      "speaker": "Vicky (Reporter)",
+      "en": "Lindsay Owens is the CEO of Groundwork Collaborative, the progressive advocacy group that conducted the study.",
+      "ko": "린지 오언스는 이번 연구를 진행한 진보 성향 시민단체 '그라운드워크 콜라보러티브'의 대표입니다."
+    },
+    {
+      "start": 39.75,
+      "end": 47.25,
+      "speaker": "Vicky (Reporter)",
+      "en": "I've heard from people that the price of an item they were looking at went up on Black Friday instead of going down.",
+      "ko": "보고 있던 상품 가격이 블랙프라이데이에 내려가기는커녕 오히려 올랐다는 얘기를 사람들한테 들었어요."
+    },
+    {
+      "start": 46.85,
+      "end": 49.55,
+      "speaker": "Lindsay Owens",
+      "en": "Yeah, I mean, this is exactly what we find in the study.",
+      "ko": "네, 그게 바로 저희가 연구에서 발견한 거예요."
+    },
+    {
+      "start": 49.15,
+      "end": 54.45,
+      "speaker": "Vicky (Reporter)",
+      "en": "Her team found 9% of the deals actually cost more during the sale events.",
+      "ko": "그녀의 팀은 할인 상품의 9%가 세일 기간에 오히려 더 비쌌다는 걸 발견했습니다."
+    },
+    {
+      "start": 54.05,
+      "end": 61.65,
+      "speaker": "Lindsay Owens",
+      "en": "These are prices that are actually higher on Black Friday than you could have gotten during the 30 days leading up to Black Friday.",
+      "ko": "블랙프라이데이 직전 30일 동안 살 수 있었던 가격보다 블랙프라이데이 당일 가격이 실제로 더 높았던 거죠."
+    },
+    {
+      "start": 61.25,
+      "end": 63.35,
+      "speaker": "Vicky (Reporter)",
+      "en": "So consumers are not imagining this.",
+      "ko": "그러니까 소비자들이 괜히 그렇게 느끼는 게 아니군요."
+    },
+    {
+      "start": 62.95,
+      "end": 64.15,
+      "speaker": "Lindsay Owens",
+      "en": "No.",
+      "ko": "아니죠."
+    },
+    {
+      "start": 63.75,
+      "end": 76.55,
+      "speaker": "Vicky (Reporter)",
+      "en": "For example, in their list of Amazon's best Cyber Monday deals in 2025, Amazon highlighted these UGG boots for up to 20% off, the price $179.",
+      "ko": "예를 들어 아마존은 2025년 사이버먼데이 베스트 딜 목록에서 이 어그 부츠를 최대 20% 할인한 179달러로 내세웠습니다."
+    },
+    {
+      "start": 76.15,
+      "end": 97.15,
+      "speaker": "Vicky (Reporter)",
+      "en": "But if shoppers had bought the boots a month earlier, they could have paid just $98. The study found that one in five deals had been offered at the same price in the previous month. A pair of Beats headphones on sale last Black Friday was $129 during the deal week, but shoppers could have gotten that same price nearly two weeks earlier.",
+      "ko": "하지만 한 달 전에 샀다면 98달러면 됐습니다. 연구에 따르면 할인 상품 5개 중 1개는 이전 달에도 같은 가격이었습니다. 지난 블랙프라이데이에 할인한 비츠 헤드폰은 할인 주간에 129달러였지만, 거의 2주 전에도 같은 가격에 살 수 있었습니다."
+    },
+    {
+      "start": 96.75,
+      "end": 105.25,
+      "speaker": "Vicky (Reporter)",
+      "en": "In a statement, Amazon called the study deeply flawed research, saying it did not account for early deals that began before sale events and lightning deals.",
+      "ko": "아마존은 성명에서 이 연구가 심각한 결함이 있다며, 세일 행사 전에 시작된 얼리 딜과 번개 할인을 고려하지 않았다고 밝혔습니다."
+    },
+    {
+      "start": 104.85,
+      "end": 113.05,
+      "speaker": "Vicky (Reporter)",
+      "en": "Amazon also said that a number of products included in the study were never deals, and that it listed those products on press releases by mistake,",
+      "ko": "아마존은 또 연구에 포함된 상품 중 상당수는 애초에 할인 상품이 아니었으며, 실수로 보도자료에 올렸다고 밝혔습니다."
+    },
+    {
+      "start": 112.65,
+      "end": 120.74,
+      "speaker": "Vicky (Reporter)",
+      "en": "including the UGG boots. In addition, the company noted that the research only looked at 2024 and 2025 events, saying,",
+      "ko": "어그 부츠도 그중 하나라고 했습니다. 또한 회사는 이 연구가 2024년과 2025년 행사만 살펴봤다고 지적하며 이렇게 말했습니다."
+    },
+    {
+      "start": 120.34,
+      "end": 130.94,
+      "speaker": "Vicky (Reporter)",
+      "en": "\"In 2026, we enhanced our strict event guardrails further so that event deals are almost always the lowest prices in 30 days.\" And shoppers should take solace.",
+      "ko": "\"2026년에는 엄격한 행사 기준을 더욱 강화해 행사 할인가가 거의 항상 30일 내 최저가가 되도록 했다.\" 그리고 소비자들이 위안 삼을 만한 점도 있습니다."
+    },
+    {
+      "start": 130.54,
+      "end": 144.54,
+      "speaker": "Vicky (Reporter)",
+      "en": "The biggest discounts of the holiday season do come during Black Friday and Cyber Monday, according to Adobe Analytics. E-commerce firm Profitero says Amazon has been the lowest-priced online retailer for several years in a row.",
+      "ko": "어도비 애널리틱스에 따르면 연말 쇼핑 시즌의 가장 큰 할인은 실제로 블랙프라이데이와 사이버먼데이에 몰려 있습니다. 전자상거래 업체 프로피테로는 아마존이 몇 년 연속 가장 저렴한 온라인 소매업체였다고 말합니다."
+    },
+    {
+      "start": 144.14,
+      "end": 155.84,
+      "speaker": "Lindsay Owens",
+      "en": "It is absolutely the case that the lion's share of products in our study were real deals, but I think we're shooting for an economy in which 100% of deals are in fact real deals.",
+      "ko": "저희 연구에서 상품 대부분이 진짜 할인이었던 건 분명한 사실입니다. 하지만 저희가 목표로 하는 건 할인이 100% 진짜인 경제예요."
+    },
+    {
+      "start": 155.44,
+      "end": 160.24,
+      "speaker": "Vicky (Reporter)",
+      "en": "What is your advice to consumers so that they are getting actual deals when they shop?",
+      "ko": "소비자들이 쇼핑할 때 진짜 할인을 받으려면 어떻게 하라고 조언하시겠어요?"
+    },
+    {
+      "start": 159.84,
+      "end": 166.74,
+      "speaker": "Lindsay Owens",
+      "en": "If you see a good price this month, you should probably pick the item up. You can always return it and repurchase it at the lower price point.",
+      "ko": "이번 달에 괜찮은 가격이 보이면 일단 사 두는 게 좋아요. 나중에 언제든 반품하고 더 낮은 가격에 다시 사면 되니까요."
+    },
+    {
+      "start": 166.34,
+      "end": 176.64,
+      "speaker": "Vicky (Reporter)",
+      "en": "Owens also says use price trackers like Keepa or CamelCamelCamel to check an item's price history to see if the sale price really is the best deal of the year.",
+      "ko": "오언스는 또 킵파(Keepa)나 캐멀캐멀캐멀 같은 가격 추적 사이트로 상품의 가격 이력을 확인해서, 할인가가 정말 올해 최저가인지 보라고 조언합니다."
+    },
+    {
+      "start": 176.24,
+      "end": 184.64,
+      "speaker": "Craig (Anchor)",
+      "en": "I mean, so Vicky, it really does seem like it's kind of up to shoppers here to make sure that they're getting fair pricing. Is there anything else, though, that they can be doing?",
+      "ko": "그러니까 비키, 결국 공정한 가격에 사는지는 소비자가 알아서 챙겨야 하는 것 같네요. 그래도 소비자가 할 수 있는 게 더 있을까요?"
+    },
+    {
+      "start": 184.24,
+      "end": 190.84,
+      "speaker": "Vicky (Reporter)",
+      "en": "Yeah, that's the frustrating part, Craig, right? There's no clear federal law right now that states exactly what delineates a sale price or a deal. Like,",
+      "ko": "네, 그게 답답한 부분이에요, 크레이그. 지금은 무엇이 할인가나 할인인지 정확히 규정하는 명확한 연방법이 없거든요."
+    },
+    {
+      "start": 190.44,
+      "end": 202.54,
+      "speaker": "Vicky (Reporter)",
+      "en": "in the EU, for example, if a retailer says this is on sale, they also have to post the price of the item over the past 30 days. So researchers like Owens say that's what we should have here in the US. For its part, I should mention,",
+      "ko": "예를 들어 EU에서는 판매자가 세일이라고 하면 지난 30일간의 가격도 함께 게시해야 해요. 그래서 오언스 같은 연구자들은 미국에도 그런 제도가 있어야 한다고 말합니다. 아마존 측 입장도 말씀드려야겠는데요,"
+    },
+    {
+      "start": 202.14,
+      "end": 212.64,
+      "speaker": "Vicky (Reporter)",
+      "en": "Amazon said it ran its own analysis of the deals in the study, and they found that 98% of the time those items were on sale or were a deal. We did ask for some of that raw data, and it was not shared with us.",
+      "ko": "아마존은 연구에 나온 할인 상품을 자체 분석한 결과, 98%가 실제로 세일 중이거나 할인 상품이었다고 밝혔습니다. 저희가 그 원자료를 요청했지만 공유받지 못했습니다."
+    },
+    {
+      "start": 212.24,
+      "end": 215.24,
+      "speaker": "Craig (Anchor)",
+      "en": "Okay. Well, that doesn't surprise, but Vicky, thank you.",
+      "ko": "그렇군요. 뭐, 놀랍지는 않네요. 비키, 고마워요."
+    },
+    {
+      "start": 214.84,
+      "end": 216.14,
+      "speaker": "Vicky (Reporter)",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "start": 215.74,
+      "end": 230.84,
+      "speaker": "Announcer",
+      "en": "Hey, thanks for watching. And don't forget you can catch the Today show every morning on NBC, or take Today when you're on the go. Just follow the Today podcast on Apple Podcasts, Spotify, or wherever you listen.",
+      "ko": "시청해 주셔서 감사합니다. 투데이 쇼는 매일 아침 NBC에서 보실 수 있고, 이동 중에도 함께하실 수 있습니다. 애플 팟캐스트, 스포티파이 등 즐겨 쓰는 앱에서 투데이 팟캐스트를 팔로우하세요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "Black Friday and Cyber Monday",
+      "category": "cultural",
+      "meaning_ko": "블랙프라이데이와 사이버먼데이 (미국 최대 쇼핑 할인 시즌)",
+      "explanation_ko": "블랙프라이데이는 추수감사절(11월 넷째 목요일) 다음 날인 금요일로, 대규모 오프라인 할인이 열립니다. 사이버먼데이는 그다음 월요일로, 온라인 할인이 집중되는 날입니다. 이 시기부터 연말 쇼핑 시즌(holiday season)이 시작됩니다.",
+      "example_en": "I always wait for Black Friday to buy electronics.",
+      "example_ko": "나는 전자제품은 항상 블랙프라이데이까지 기다렸다가 사.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "worth buying",
+      "category": "colloquial",
+      "meaning_ko": "살 만한 가치가 있는",
+      "explanation_ko": "'worth + -ing'는 '~할 가치가 있다'라는 뜻으로, 일상 회화에서 아주 자주 씁니다. worth watching(볼 만한), worth a try(해 볼 만한)처럼 응용할 수 있습니다.",
+      "example_en": "Is this jacket really worth buying at full price?",
+      "example_ko": "이 재킷 정가 주고 살 만한 거야?",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "progressive advocacy group",
+      "category": "news_jargon",
+      "meaning_ko": "진보 성향의 시민 옹호 단체",
+      "explanation_ko": "미국 뉴스는 단체를 소개할 때 정치 성향(progressive=진보, conservative=보수)을 밝혀 그 단체의 관점을 짐작할 수 있게 합니다. advocacy group은 특정 정책이나 이익을 위해 활동하는 단체를 말합니다.",
+      "example_en": "A conservative advocacy group filed the lawsuit.",
+      "example_ko": "한 보수 성향 단체가 소송을 제기했다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "leading up to",
+      "category": "phrasal_verb",
+      "meaning_ko": "~에 이르기까지의, ~ 직전의",
+      "explanation_ko": "어떤 날짜나 사건 바로 전 기간을 가리킬 때 씁니다. 'the weeks leading up to the election(선거 전 몇 주)'처럼 뉴스에서 자주 나옵니다.",
+      "example_en": "I was so nervous in the days leading up to the interview.",
+      "example_ko": "면접 전 며칠 동안 너무 긴장됐어.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "consumers are not imagining this",
+      "category": "colloquial",
+      "meaning_ko": "소비자들이 괜히 그렇게 느끼는 게 아니다",
+      "explanation_ko": "'You're not imagining it'은 '네 착각이 아니야, 실제로 그래'라는 뜻으로, 상대의 의심이 맞다고 확인해 줄 때 씁니다.",
+      "example_en": "You're not imagining it — the bags really are getting smaller.",
+      "example_ko": "네 착각 아니야. 봉지가 진짜 작아지고 있어.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "deeply flawed",
+      "category": "news_jargon",
+      "meaning_ko": "심각한 결함이 있는",
+      "explanation_ko": "기업이나 정부가 불리한 연구·보고서를 반박할 때 단골로 쓰는 표현입니다. 'The study is deeply flawed'는 공식 성명에 자주 나오는 정형화된 반박 문구입니다.",
+      "example_en": "The company dismissed the report as deeply flawed.",
+      "example_ko": "회사는 그 보고서에 심각한 결함이 있다며 일축했다.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "lightning deals",
+      "category": "cultural",
+      "meaning_ko": "번개 할인 (짧은 시간 동안 수량 한정으로 하는 할인)",
+      "explanation_ko": "아마존의 대표적인 할인 방식으로, 몇 시간 동안만 한정 수량을 할인가에 팝니다. 한국의 '타임딜'과 비슷합니다.",
+      "example_en": "I grabbed a TV during a lightning deal this morning.",
+      "example_ko": "오늘 아침 번개 할인 때 TV 하나 건졌어.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "guardrails",
+      "category": "metaphor",
+      "meaning_ko": "안전장치, 규제 기준",
+      "explanation_ko": "원래는 도로의 '가드레일'이라는 뜻입니다. 기업·정책 분야에서는 문제가 생기지 않도록 막는 규칙이나 제한을 비유적으로 가리킵니다. AI 규제 뉴스에서도 매우 자주 쓰입니다.",
+      "example_en": "We need stronger guardrails around AI.",
+      "example_ko": "AI에 대해 더 강력한 안전장치가 필요하다.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "take solace",
+      "category": "idiom",
+      "meaning_ko": "위안을 얻다, 위로로 삼다",
+      "explanation_ko": "'take solace in ~'은 안 좋은 상황에서도 그나마 위로가 되는 점을 찾는다는 뜻입니다. 다소 격식 있는 표현으로, 뉴스나 글에서 자주 씁니다.",
+      "example_en": "We lost the game, but we can take solace in how well we played.",
+      "example_ko": "경기는 졌지만 잘 싸웠다는 데서 위안을 삼을 수 있어.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "the lion's share",
+      "category": "idiom",
+      "meaning_ko": "대부분, 가장 큰 몫",
+      "explanation_ko": "사자가 사냥감의 가장 큰 몫을 차지한다는 이솝 우화에서 나온 표현입니다. 영상에서는 빠르게 말해 'lion share'처럼 들리지만, 원래는 lion's share입니다.",
+      "example_en": "The lion's share of the budget goes to marketing.",
+      "example_ko": "예산의 대부분이 마케팅에 들어간다.",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "shooting for",
+      "category": "phrasal_verb",
+      "meaning_ko": "~을 목표로 하다",
+      "explanation_ko": "'shoot for ~'는 '~을 겨냥하다'에서 나와 '목표로 삼다'라는 뜻이 되었습니다. aim for보다 더 구어적입니다.",
+      "example_en": "We're shooting for a Friday launch.",
+      "example_ko": "금요일 출시를 목표로 하고 있어요.",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "pick the item up",
+      "category": "phrasal_verb",
+      "meaning_ko": "(물건을) 사다, 장만하다",
+      "explanation_ko": "pick up은 '줍다' 말고도 구어에서 '사다'라는 뜻으로 많이 씁니다. 'Can you pick up some milk?(우유 좀 사 올래?)'처럼 씁니다.",
+      "example_en": "I picked up a new phone case on sale.",
+      "example_ko": "세일할 때 새 폰 케이스를 하나 샀어.",
+      "sentence_no": 20
+    },
+    {
+      "phrase": "price point",
+      "category": "news_jargon",
+      "meaning_ko": "가격대, 판매 가격",
+      "explanation_ko": "마케팅·비즈니스 용어로, 상품에 매겨진 특정 가격 수준을 말합니다. 그냥 price라고 해도 되지만 업계 말투처럼 들립니다.",
+      "example_en": "This model sells well at a lower price point.",
+      "example_ko": "이 모델은 낮은 가격대에서 잘 팔린다.",
+      "sentence_no": 20
+    },
+    {
+      "phrase": "it's kind of up to shoppers",
+      "category": "idiom",
+      "meaning_ko": "결국 소비자에게 달려 있다, 소비자가 알아서 해야 한다",
+      "explanation_ko": "'It's up to you'는 '너한테 달렸어, 네가 결정해'라는 뜻입니다. 여기서는 '책임이 소비자에게 떠넘겨져 있다'는 뉘앙스입니다. kind of는 말을 부드럽게 하는 구어 표현입니다.",
+      "example_en": "It's up to you where we eat tonight.",
+      "example_ko": "오늘 저녁 어디서 먹을지는 네가 정해.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "For its part",
+      "category": "news_jargon",
+      "meaning_ko": "(~ 측) 입장에서는, 한편 ~ 측은",
+      "explanation_ko": "뉴스에서 상대측(주로 비판받는 기업이나 기관)의 입장을 소개할 때 쓰는 전형적인 연결 표현입니다.",
+      "example_en": "For its part, the city said it is reviewing the policy.",
+      "example_ko": "시 당국은 해당 정책을 검토 중이라고 밝혔다.",
+      "sentence_no": 24
+    },
+    {
+      "phrase": "on the go",
+      "category": "idiom",
+      "meaning_ko": "이동 중에, 바쁘게 돌아다니는 중에",
+      "explanation_ko": "출퇴근하거나 돌아다니는 중이라는 뜻입니다. 광고에서 '언제 어디서나'라는 의미로 자주 씁니다. 'snacks on the go(간편 간식)'처럼도 씁니다.",
+      "example_en": "I usually eat breakfast on the go.",
+      "example_ko": "나는 보통 이동하면서 아침을 먹어.",
+      "sentence_no": 28
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "have you ever",
+      "sounds_like": "해뷰에버",
+      "tip_ko": "have의 v와 you가 이어져 '해뷰'로 들립니다. ever까지 끊지 말고 한 덩어리로 이어 말하세요."
+    },
+    {
+      "phrase": "could have gotten",
+      "sounds_like": "쿠더 가튼",
+      "tip_ko": "could have는 '쿠더(coulda)'로 약하게 줄어듭니다. gotten의 tt는 목에서 막히는 소리라 '가튼'에 가깝습니다."
+    },
+    {
+      "phrase": "leading up to",
+      "sounds_like": "리딩어펄투",
+      "tip_ko": "leading의 d가 부드럽게 굴러가고, up to는 '어퍼'처럼 연음됩니다. to는 '터'로 약하게 발음합니다."
+    },
+    {
+      "phrase": "pick the item up",
+      "sounds_like": "픽디아이러멉",
+      "tip_ko": "item의 t가 미국식 플랩으로 굴러 'r'처럼 들리고, item과 up이 이어져 '아이러멉'이 됩니다."
+    },
+    {
+      "phrase": "kind of",
+      "sounds_like": "카인더 (kinda)",
+      "tip_ko": "구어에서 kind of는 거의 항상 'kinda'로 줄여 말합니다. of는 '어' 정도로만 남습니다."
+    },
+    {
+      "phrase": "don't forget",
+      "sounds_like": "돈 퍼겟",
+      "tip_ko": "don't의 t는 거의 들리지 않고, forget의 for는 '퍼'로 약해집니다. 강세는 -get에 둡니다."
+    }
+  ],
+  "createdAt": "2026-12-07T04:44:10.102Z"
+}

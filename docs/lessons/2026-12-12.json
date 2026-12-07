@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-12",
+  "type": "drama",
+  "topic": "Jerry Maguire",
+  "videoId": "itcSAT_SX9s",
+  "title": "Jerry Maguire | Ray And Jerry's Late Night Chat | Love Love",
+  "channel": "Love Love",
+  "seconds": 236,
+  "title_ko": "제리 맥과이어 | 한밤중 레이와 제리의 대화",
+  "summary_ko": "영화 '제리 맥과이어'의 여러 장면을 이어 붙인 영상입니다. 잠들지 않은 꼬마 레이와 제리가 한밤중에 이야기를 나누고, 중간중간 로드 티드웰의 전화, 도로시와 언니 로렐의 대화, 도로시와 제리의 데이트 장면이 섞여 나옵니다. 마지막에는 제리가 레이에게 동물원에 데려가겠다고 약속하는 따뜻한 장면으로 끝납니다.",
+  "level": "B2",
+  "wordCount": 396,
+  "sentences": [
+    {
+      "start": 5.45,
+      "end": 6.83,
+      "speaker": "Ray",
+      "en": "Hi, Jerry.",
+      "ko": "안녕, 제리."
+    },
+    {
+      "start": 8.88,
+      "end": 14.17,
+      "speaker": "Jerry",
+      "en": "Hi, Ray. Aren't you supposed to be in bed?",
+      "ko": "안녕, 레이. 지금 자고 있어야 하는 거 아니야?"
+    },
+    {
+      "start": 14.03,
+      "end": 14.92,
+      "speaker": "Ray",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "start": 16.34,
+      "end": 20.06,
+      "speaker": "Jerry",
+      "en": "Don't worry, I won't tell.",
+      "ko": "걱정 마, 엄마한테 안 이를게."
+    },
+    {
+      "start": 21.4,
+      "end": 25.32,
+      "speaker": "Ray",
+      "en": "The human head weighs eight pounds.",
+      "ko": "사람 머리 무게는 8파운드래요."
+    },
+    {
+      "start": 35.74,
+      "end": 39.41,
+      "speaker": "",
+      "en": "Jerry Maguire. I think it's this one.",
+      "ko": "제리 맥과이어입니다. / 이거인 것 같아."
+    },
+    {
+      "start": 41.34,
+      "end": 46.77,
+      "speaker": "Rod",
+      "en": "You should dream about me. I should be on your mind constantly.",
+      "ko": "넌 꿈에서도 날 봐야 해. 항상 내 생각만 하고 있어야 한다고."
+    },
+    {
+      "start": 46.37,
+      "end": 50.99,
+      "speaker": "Rod",
+      "en": "That's when the dollars will flow. The kwan will appear.",
+      "ko": "그래야 돈이 굴러 들어오지. 그래야 '콴'이 생기는 거야."
+    },
+    {
+      "start": 50.73,
+      "end": 55.37,
+      "speaker": "",
+      "en": "Who is this? Who is this? This is the Rod Tidwell.",
+      "ko": "누구세요? / 누구냐고? 나 로드 티드웰 님이시다."
+    },
+    {
+      "start": 54.97,
+      "end": 56.72,
+      "speaker": "Rod",
+      "en": "I need to speak with my agent.",
+      "ko": "내 에이전트랑 통화해야 돼."
+    },
+    {
+      "start": 56.44,
+      "end": 61.27,
+      "speaker": "",
+      "en": "We should be one. You a football player?",
+      "ko": "우린 한 몸이 돼야 해. / 당신 미식축구 선수예요?"
+    },
+    {
+      "start": 61.08,
+      "end": 65.93,
+      "speaker": "Laurel",
+      "en": "A football player? I'm a teacher about to whomp your ass!",
+      "ko": "미식축구 선수냐고? 난 당신 엉덩이를 걷어차 주려는 선생님이다!"
+    },
+    {
+      "start": 65.53,
+      "end": 67.82,
+      "speaker": "Rod",
+      "en": "Put Jerry on the phone!",
+      "ko": "제리 바꿔!"
+    },
+    {
+      "start": 69.26,
+      "end": 71.73,
+      "speaker": "Laurel",
+      "en": "You just can't fall for some drowning man.",
+      "ko": "물에 빠져 허우적대는 남자한테 그냥 빠지면 안 돼."
+    },
+    {
+      "start": 71.34,
+      "end": 73.66,
+      "speaker": "",
+      "en": "Be practical. Practical?",
+      "ko": "현실적으로 생각해. / 현실적으로?"
+    },
+    {
+      "start": 73.29,
+      "end": 76.83,
+      "speaker": "Laurel",
+      "en": "Turtleneck, sensible. V-neck, sexy. Turtleneck.",
+      "ko": "터틀넥은 무난하고, 브이넥은 섹시하지. 터틀넥 입어."
+    },
+    {
+      "start": 77.08,
+      "end": 82.46,
+      "speaker": "Dorothy",
+      "en": "Don't say that. What are other women my age doing right now?",
+      "ko": "그런 말 하지 마. 내 나이 또래 다른 여자들은 지금 뭘 하고 있을까?"
+    },
+    {
+      "start": 82.06,
+      "end": 85.76,
+      "speaker": "Dorothy",
+      "en": "They're out partying, trying to get a man.",
+      "ko": "밖에서 파티하면서 남자 잡으려고 애쓰고 있겠지."
+    },
+    {
+      "start": 85.36,
+      "end": 89.59,
+      "speaker": "Dorothy",
+      "en": "Trying to keep a man. Not me, I'm trying to raise a man.",
+      "ko": "남자를 붙잡아 두려고 애쓰거나. 근데 난 아니야, 난 남자를 키우고 있잖아."
+    },
+    {
+      "start": 89.96,
+      "end": 96.1,
+      "speaker": "Dorothy",
+      "en": "This one. I've got a 24-hour-a-day reminder of Roger for my whole life.",
+      "ko": "얘 말이야. 평생 하루 24시간 로저를 떠올리게 하는 존재가 있는 거지."
+    },
+    {
+      "start": 95.8,
+      "end": 100.99,
+      "speaker": "",
+      "en": "I've had three lovers in four years. That's not bad.",
+      "ko": "4년 동안 연인이 세 명 있었어. / 나쁘지 않네."
+    },
+    {
+      "start": 100.59,
+      "end": 104.96,
+      "speaker": "Dorothy",
+      "en": "All of them ran a distant second to a good book and a warm bath.",
+      "ko": "다들 좋은 책 한 권이랑 따뜻한 목욕에 한참 못 미쳤어."
+    },
+    {
+      "start": 105.1,
+      "end": 109.51,
+      "speaker": "Dorothy",
+      "en": "Look at me. I'm the oldest 26-year-old in the world.",
+      "ko": "날 봐. 난 세상에서 제일 늙은 스물여섯 살이야."
+    },
+    {
+      "start": 109.66,
+      "end": 114.45,
+      "speaker": "",
+      "en": "Now, how do I look? Good. Yeah? Thanks.",
+      "ko": "자, 나 어때? / 좋아. / 그래? 고마워."
+    },
+    {
+      "start": 114.05,
+      "end": 119.28,
+      "speaker": "",
+      "en": "72% of new buyers are African-American. That's what I am.",
+      "ko": "신규 구매자의 72%가 흑인이야. 그게 바로 나라고."
+    },
+    {
+      "start": 118.88,
+      "end": 123.57,
+      "speaker": "",
+      "en": "You talk too much. Talking is primitive communication.",
+      "ko": "넌 말이 너무 많아. / 말은 원시적인 소통 방식이야."
+    },
+    {
+      "start": 123.17,
+      "end": 127,
+      "speaker": "",
+      "en": "It was fun talking to you. Bye. Jerry!",
+      "ko": "얘기 즐거웠어요. 안녕. / 제리!"
+    },
+    {
+      "start": 127.58,
+      "end": 131.26,
+      "speaker": "",
+      "en": "I'll make a ham sandwich. I wanna say one thing.",
+      "ko": "햄 샌드위치 만들게. / 한 가지만 말하고 싶어."
+    },
+    {
+      "start": 131.39,
+      "end": 135.55,
+      "speaker": "",
+      "en": "You do listen to me. Well, I love you. Mayo?",
+      "ko": "넌 정말 내 말을 들어 주는구나. / 뭐, 사랑하니까. 마요네즈 넣을래?"
+    },
+    {
+      "start": 135.9,
+      "end": 139.05,
+      "speaker": "",
+      "en": "...repression, as a religion.",
+      "ko": "...억압을 종교처럼 여기는 거지."
+    },
+    {
+      "start": 139.06,
+      "end": 146.81,
+      "speaker": "Jerry",
+      "en": "When my daddy retired from the United Way after 38 years, he said, \"I wish they'd given me a more comfortable chair.\"",
+      "ko": "우리 아빠가 38년 만에 유나이티드 웨이에서 은퇴하실 때 그러셨어. \"좀 더 편한 의자를 줬으면 좋았을 텐데.\""
+    },
+    {
+      "start": 148.35,
+      "end": 150.15,
+      "speaker": "Ray",
+      "en": "And then my dad died.",
+      "ko": "그러고 나서 우리 아빠가 돌아가셨어요."
+    },
+    {
+      "start": 150.17,
+      "end": 155.91,
+      "speaker": "Ray",
+      "en": "My mom took me to the zoo, and I loved the zoo. And... Wait.",
+      "ko": "엄마가 날 동물원에 데려갔는데, 난 동물원이 정말 좋았어요. 그리고... / 잠깐."
+    },
+    {
+      "start": 155.51,
+      "end": 160.49,
+      "speaker": "",
+      "en": "I want to tell you more about my dad. No, let's go to the zoo.",
+      "ko": "우리 아빠 얘기 더 해 주고 싶은데. / 아니, 동물원 가요."
+    },
+    {
+      "start": 162.41,
+      "end": 165.21,
+      "speaker": "Jerry",
+      "en": "You're right.",
+      "ko": "네 말이 맞다."
+    },
+    {
+      "start": 166.16,
+      "end": 172.94,
+      "speaker": "Jerry",
+      "en": "It's just my whole life, I've been trying to talk. I mean, really talk.",
+      "ko": "그냥, 난 평생 얘기를 하려고 애써 왔거든. 내 말은, 진짜 속 얘기 말이야."
+    },
+    {
+      "start": 173.5,
+      "end": 177.1,
+      "speaker": "Jerry",
+      "en": "But no one wants to listen. You know that feeling?",
+      "ko": "근데 아무도 들으려 하지 않아. 그 기분 알아?"
+    },
+    {
+      "start": 177.31,
+      "end": 181.89,
+      "speaker": "",
+      "en": "They just look at you-- Let's go to the zoo, right now.",
+      "ko": "사람들은 그냥 널 쳐다보기만— / 지금 당장 동물원 가요."
+    },
+    {
+      "start": 181.63,
+      "end": 185.6,
+      "speaker": "Jerry",
+      "en": "The zoo, you know... The fucking zoo's closed.",
+      "ko": "동물원은 말이야... 그 빌어먹을 동물원은 문 닫았어."
+    },
+    {
+      "start": 189.35,
+      "end": 191.02,
+      "speaker": "Ray",
+      "en": "You said \"fuck.\"",
+      "ko": "아저씨 '퍽'이라고 했다."
+    },
+    {
+      "start": 192.67,
+      "end": 194.2,
+      "speaker": "Jerry",
+      "en": "Yeah, I did.",
+      "ko": "그래, 그랬지."
+    },
+    {
+      "start": 195.18,
+      "end": 196.86,
+      "speaker": "",
+      "en": "Is that...? I won't tell.",
+      "ko": "그거...? / 안 이를게요."
+    },
+    {
+      "start": 200.55,
+      "end": 204.91,
+      "speaker": "Jerry",
+      "en": "Well, then I'm gonna have to take you to the zoo.",
+      "ko": "그럼 내가 널 동물원에 데려가야겠네."
+    },
+    {
+      "start": 206.51,
+      "end": 210.92,
+      "speaker": "",
+      "en": "I gotta go to bed, my mom's coming. Oh, wait...",
+      "ko": "자러 가야 해요, 엄마 와요. / 아, 잠깐..."
+    },
+    {
+      "start": 212.66,
+      "end": 215.04,
+      "speaker": "Ray",
+      "en": "I hear my mom. I gotta go to bed.",
+      "ko": "엄마 소리 들려요. 자러 가야 해요."
+    },
+    {
+      "start": 216.1,
+      "end": 218.55,
+      "speaker": "",
+      "en": "Thanks for listening. Sure.",
+      "ko": "얘기 들어줘서 고마워. / 뭘요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "Aren't you supposed to be in bed?",
+      "category": "colloquial",
+      "meaning_ko": "지금 자고 있어야 하는 거 아니야?",
+      "explanation_ko": "be supposed to는 '원래 ~하기로 되어 있다'. 늦게까지 안 자는 아이에게 어른이 흔히 하는 말입니다.",
+      "example_en": "Aren't you supposed to be at work right now?",
+      "example_ko": "너 지금 회사에 있어야 하는 거 아니야?",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "I won't tell.",
+      "category": "colloquial",
+      "meaning_ko": "(다른 사람한테) 안 이를게, 비밀로 할게.",
+      "explanation_ko": "tell 뒤에 목적어 없이 쓰면 '고자질하다, 일러바치다'라는 뜻이 됩니다. 영상 마지막에 레이가 제리에게 이 말을 그대로 돌려주는 게 포인트예요.",
+      "example_en": "You ate the last cookie? Don't worry, I won't tell.",
+      "example_ko": "마지막 쿠키 네가 먹었어? 걱정 마, 안 이를게.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "the kwan",
+      "category": "cultural",
+      "meaning_ko": "돈뿐 아니라 사랑·존중·공동체까지 다 갖춘 진정한 성공",
+      "explanation_ko": "영화 속 로드 티드웰이 만든 말로, 실제 영어 단어가 아닙니다. 영화가 유명해지면서 팬들 사이에서 일종의 유행어가 됐어요.",
+      "example_en": "He's got money, but he doesn't have the kwan.",
+      "example_ko": "그 사람 돈은 있지만 진짜 '콴'은 없어.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "whomp your ass",
+      "category": "profanity",
+      "meaning_ko": "너를 혼쭐내다, 흠씬 두들겨 패다",
+      "explanation_ko": "whomp은 '세게 치다'라는 의성어 느낌의 동사이고, ass가 들어가서 거친 표현이 됩니다. kick your ass와 비슷한 말이에요. 친한 사이에서 농담으로는 쓰지만, 공식적인 자리에서는 쓰면 안 됩니다.",
+      "example_en": "Say that again and I'll whomp your ass.",
+      "example_ko": "한 번만 더 그 소리 하면 혼쭐을 내 주겠어.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "Put Jerry on the phone",
+      "category": "colloquial",
+      "meaning_ko": "제리 바꿔 줘",
+      "explanation_ko": "put A on the phone은 'A를 전화 받게 하다', 즉 전화를 바꿔 달라는 말입니다.",
+      "example_en": "Can you put your mom on the phone?",
+      "example_ko": "엄마 좀 바꿔 줄래?",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "fall for some drowning man",
+      "category": "metaphor",
+      "meaning_ko": "인생이 무너지고 있는 남자한테 반하다",
+      "explanation_ko": "fall for는 '~에게 반하다'라는 구동사이고, drowning man(물에 빠진 남자)은 직장을 잃고 곤경에 처한 제리를 빗댄 말입니다.",
+      "example_en": "I fell for him the moment I saw him.",
+      "example_ko": "그를 본 순간 반해 버렸어.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "raise a man",
+      "category": "wordplay",
+      "meaning_ko": "남자(아들)를 키우다",
+      "explanation_ko": "앞에 나온 get a man(남자를 잡다), keep a man(남자를 붙잡아 두다)과 짝을 이루는 말장난입니다. 싱글맘인 처지를 재치 있게 표현했어요.",
+      "example_en": "I'm not dating right now. I'm busy raising two kids.",
+      "example_ko": "난 지금 연애 안 해. 애 둘 키우느라 바빠.",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "ran a distant second to",
+      "category": "idiom",
+      "meaning_ko": "~에 한참 못 미쳤다",
+      "explanation_ko": "경주에서 1등과 큰 차이로 2등을 했다는 데서 나온 표현입니다. 연인들이 책이나 목욕보다도 못했다는 유머예요.",
+      "example_en": "For me, coffee runs a distant second to tea.",
+      "example_ko": "나한테 커피는 차에 한참 못 미쳐.",
+      "sentence_no": 21
+    },
+    {
+      "phrase": "the oldest 26-year-old in the world",
+      "category": "metaphor",
+      "meaning_ko": "나이에 비해 너무 늙은 듯 사는 사람",
+      "explanation_ko": "나이는 젊은데 생활은 노인처럼 재미없다는 자조적인 과장 표현입니다.",
+      "example_en": "I'm in bed by nine. I'm the oldest 30-year-old you'll ever meet.",
+      "example_ko": "난 9시면 자. 세상에서 제일 늙은 서른 살일걸.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "the United Way",
+      "category": "cultural",
+      "meaning_ko": "유나이티드 웨이 (미국의 대표적인 비영리 자선 단체)",
+      "explanation_ko": "한국의 사회복지공동모금회(사랑의 열매)와 비슷한 단체입니다. 38년을 일하고도 받은 게 '좀 더 편한 의자' 소원뿐이었다는 씁쓸한 이야기예요.",
+      "example_en": "She volunteers at the United Way every weekend.",
+      "example_ko": "그녀는 주말마다 유나이티드 웨이에서 자원봉사를 해.",
+      "sentence_no": 31
+    },
+    {
+      "phrase": "The fucking zoo's closed",
+      "category": "profanity",
+      "meaning_ko": "빌어먹을 동물원은 문 닫았어",
+      "explanation_ko": "fucking은 강조용 욕설로, 실제 뜻보다는 짜증을 드러냅니다. 아이 앞에서 무심코 욕을 내뱉어 레이가 'You said fuck'이라고 지적하는 장면이에요. 매우 거친 말이니 실제로 쓸 때는 아주 조심해야 하고, 공식적인 자리나 아이 앞에서는 절대 쓰면 안 됩니다.",
+      "example_en": "(순화된 버전) The darn zoo's closed.",
+      "example_ko": "그놈의 동물원은 문 닫았어.",
+      "sentence_no": 42
+    },
+    {
+      "phrase": "gonna have to / gotta",
+      "category": "colloquial",
+      "meaning_ko": "~해야겠다 / ~해야 해",
+      "explanation_ko": "gonna = going to, gotta = (have) got to를 줄인 구어체입니다. 말할 때는 아주 흔히 쓰지만, 격식 있는 글에서는 쓰지 않아요.",
+      "example_en": "I gotta go. I'm gonna be late.",
+      "example_ko": "나 가야 해. 늦겠어.",
+      "sentence_no": 46
+    },
+    {
+      "phrase": "Mayo?",
+      "category": "colloquial",
+      "meaning_ko": "마요네즈 넣을래?",
+      "explanation_ko": "mayonnaise를 줄인 말입니다. 사랑 고백 직후에 샌드위치 얘기로 넘어가며 어색함을 넘기는 장면이에요.",
+      "example_en": "Do you want mayo or mustard?",
+      "example_ko": "마요네즈 넣을래, 머스터드 넣을래?",
+      "sentence_no": 29
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "Aren't you supposed to",
+      "sounds_like": "안츄 서포스터",
+      "tip_ko": "aren't you에서 t와 y가 만나 '츄'로 발음되고, supposed to는 d가 사라지면서 to가 약하게 '터'로 들립니다."
+    },
+    {
+      "phrase": "I won't tell",
+      "sounds_like": "아이 원ㅌ 텔",
+      "tip_ko": "won't의 t는 거의 소리 나지 않고 숨을 멈추는 정도로만 처리합니다. want와 헷갈리지 않게 '오'를 길게 발음하세요."
+    },
+    {
+      "phrase": "I gotta go",
+      "sounds_like": "아이 가러 고",
+      "tip_ko": "gotta의 tt가 굴러가서 'ㄹ'처럼 들리는 미국식 플랩 발음입니다."
+    },
+    {
+      "phrase": "I'm gonna have to",
+      "sounds_like": "암 거나 해프터",
+      "tip_ko": "I'm gonna는 '암거나'로 뭉개지고, have to는 v가 f로 바뀌어 '해프터'가 됩니다."
+    },
+    {
+      "phrase": "It was fun talking to you",
+      "sounds_like": "잇워즈 펀 토킨 투유",
+      "tip_ko": "talking의 -ing는 '킨'처럼 짧게 끝내고, to는 약하게 '터'로 처리해도 자연스럽습니다."
+    },
+    {
+      "phrase": "I want to tell you",
+      "sounds_like": "아이 워너 텔유",
+      "tip_ko": "want to는 회화에서 거의 항상 '워너(wanna)'로 줄어듭니다."
+    }
+  ],
+  "createdAt": "2026-12-07T04:45:15.601Z"
+}
