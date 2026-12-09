@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-15",
+  "type": "news",
+  "topic": "small business",
+  "videoId": "jZ_ZBjtiIh0",
+  "title": "Goldman Sachs spends big to give small businesses an AI boost",
+  "channel": "NBC News",
+  "seconds": 173,
+  "title_ko": "골드만삭스, 거액 투자로 소상공인의 AI 도입 지원",
+  "summary_ko": "골드만삭스가 오픈AI·구글·앤트로픽·메타와 손잡고 5억 달러를 들여 소상공인 지원 프로그램을 확대하고 '소상공인 AI 연구소'를 만듭니다. 원자재 가격과 관세 부담에 시달리는 정밀 부품 제조업체 사장은 AI로 비용을 줄이길 기대하면서도 사람을 대체할 수는 없다고 말합니다. 세탁소 사장은 AI로 이메일과 재무 보고서를 처리하고, 직원들이 대화할 수 있는 자신의 AI 분신 영상까지 실험하고 있습니다.",
+  "level": "B2",
+  "wordCount": 427,
+  "sentences": [
+    {
+      "start": 0.85,
+      "end": 11.65,
+      "speaker": "Reporter",
+      "en": "At Linda Tool, Mike DeMarino makes parts for airplanes, electronics, and industrial machines. Precision manufacturing that takes time and skill.",
+      "ko": "린다 툴에서 마이크 드마리노는 비행기, 전자제품, 산업용 기계에 들어가는 부품을 만듭니다. 시간과 기술이 필요한 정밀 제조업이죠."
+    },
+    {
+      "start": 11.25,
+      "end": 13.77,
+      "speaker": "Reporter",
+      "en": "Nothing replaces a skilled tradesperson.",
+      "ko": "숙련된 기술자를 대신할 수 있는 건 없죠."
+    },
+    {
+      "start": 13.37,
+      "end": 15.41,
+      "speaker": "Mike DeMarino",
+      "en": "Yeah, by far, nothing.",
+      "ko": "네, 단연코 없습니다."
+    },
+    {
+      "start": 15.01,
+      "end": 17.69,
+      "speaker": "Reporter",
+      "en": "But as prices for everything are rising...",
+      "ko": "하지만 모든 물가가 오르면서..."
+    },
+    {
+      "start": 17.29,
+      "end": 25.69,
+      "speaker": "Mike DeMarino",
+      "en": "We're fighting material costs, tariffs, labor increases, insurance increases, utility increases.",
+      "ko": "원자재 비용, 관세, 인건비 상승, 보험료 상승, 공과금 상승과 싸우고 있어요."
+    },
+    {
+      "start": 25.29,
+      "end": 30.65,
+      "speaker": "Reporter",
+      "en": "He's hoping a new tool, artificial intelligence, will control his costs.",
+      "ko": "그는 새로운 도구인 인공지능이 비용을 잡아주길 바라고 있습니다."
+    },
+    {
+      "start": 30.25,
+      "end": 35.21,
+      "speaker": "Reporter",
+      "en": "If you can find a way to use AI to keep your costs from rising, that would be a win for you.",
+      "ko": "AI를 활용해 비용 상승을 막을 방법을 찾는다면, 사장님께는 큰 이득이겠네요."
+    },
+    {
+      "start": 34.81,
+      "end": 37.33,
+      "speaker": "Mike DeMarino",
+      "en": "Oh, sure. Sure, 100%.",
+      "ko": "그럼요. 물론이죠, 100퍼센트."
+    },
+    {
+      "start": 36.93,
+      "end": 54.89,
+      "speaker": "Reporter",
+      "en": "Goldman Sachs is offering to help. For years, it has supported companies, including Linda Tool, through its program 10,000 Small Businesses. The bank is now spending $500 million partnering with OpenAI, Google, Anthropic, and Meta to expand it and launch a Small Business AI Institute.",
+      "ko": "골드만삭스가 돕겠다고 나섰습니다. 이 은행은 수년간 '1만 소상공인' 프로그램을 통해 린다 툴을 비롯한 기업들을 지원해 왔는데요. 이제 5억 달러를 들여 오픈AI, 구글, 앤트로픽, 메타와 손잡고 이 프로그램을 확대하고 '소상공인 AI 연구소'를 출범합니다."
+    },
+    {
+      "start": 54.49,
+      "end": 65.01,
+      "speaker": "Goldman Sachs executive",
+      "en": "You've got to embrace new technology, always. Because if you're not embracing it, trying to figure out how it can make your businesses better, there's a real chance that you can fall behind.",
+      "ko": "새로운 기술은 늘 받아들여야 합니다. 기술을 받아들여서 사업을 어떻게 더 낫게 만들지 고민하지 않으면, 뒤처질 가능성이 정말 크니까요."
+    },
+    {
+      "start": 64.61,
+      "end": 78.33,
+      "speaker": "Reporter",
+      "en": "Goldman says most of the small businesses it mentors use AI, but just 15% have fully integrated it into their core operations. At this laundromat, owner Rochelle Balanzat is folding AI into her business.",
+      "ko": "골드만삭스에 따르면 자사가 멘토링하는 소상공인 대부분이 AI를 쓰지만, 핵심 업무에 완전히 접목한 곳은 15%에 불과합니다. 이 빨래방에서는 사장 로셸 발란자트가 AI를 사업에 녹여내고 있습니다."
+    },
+    {
+      "start": 77.93,
+      "end": 86.41,
+      "speaker": "Rochelle Balanzat",
+      "en": "As a mom, it's been tremendously helpful in helping me just go through my chat messages, go through my emails, read my financial reports.",
+      "ko": "엄마로서 채팅 메시지나 이메일을 훑어보고 재무 보고서를 읽는 데 엄청나게 도움이 됐어요."
+    },
+    {
+      "start": 86.01,
+      "end": 92.17,
+      "speaker": "Reporter",
+      "en": "She uses AI in her pickup and delivery systems to manage expenses and crunch data.",
+      "ko": "그녀는 수거·배달 시스템에 AI를 활용해 비용을 관리하고 데이터를 분석합니다."
+    },
+    {
+      "start": 91.77,
+      "end": 98.69,
+      "speaker": "Rochelle Balanzat",
+      "en": "I wouldn't want to replace myself, but I would love to be everywhere every time.",
+      "ko": "저 자신을 대체하고 싶진 않지만, 언제나 모든 곳에 있을 수 있다면 좋겠어요."
+    },
+    {
+      "start": 98.29,
+      "end": 101.49,
+      "speaker": "Reporter",
+      "en": "So, she's playing around with cloning herself.",
+      "ko": "그래서 그녀는 자신을 복제하는 실험을 해보고 있습니다."
+    },
+    {
+      "start": 101.09,
+      "end": 105.53,
+      "speaker": "AI clone",
+      "en": "Juliette's mission is to simplify the laundry and dry cleaning process.",
+      "ko": "줄리엣의 사명은 세탁과 드라이클리닝 과정을 간편하게 만드는 것입니다."
+    },
+    {
+      "start": 105.13,
+      "end": 109.09,
+      "speaker": "Reporter",
+      "en": "Creating an AI live video that employees can talk with.",
+      "ko": "직원들이 대화할 수 있는 AI 실시간 영상을 만든 거죠."
+    },
+    {
+      "start": 108.69,
+      "end": 110.05,
+      "speaker": "Daniela",
+      "en": "Hi, Rochelle.",
+      "ko": "안녕하세요, 로셸."
+    },
+    {
+      "start": 109.65,
+      "end": 111.73,
+      "speaker": "AI clone",
+      "en": "Hello, Daniela. It's lovely to hear from...",
+      "ko": "안녕하세요, 다니엘라. 연락 주셔서 반가워..."
+    },
+    {
+      "start": 111.33,
+      "end": 116.24,
+      "speaker": "",
+      "en": "No. No. No.",
+      "ko": "말도 안 돼. 세상에. 진짜?"
+    },
+    {
+      "start": 116.89,
+      "end": 118.93,
+      "speaker": "Reporter",
+      "en": "Even in Spanish.",
+      "ko": "스페인어도 됩니다."
+    },
+    {
+      "start": 118.53,
+      "end": 120.77,
+      "speaker": "AI clone",
+      "en": "¿En qué más puedo ayudarle?",
+      "ko": "(스페인어) 또 무엇을 도와드릴까요?"
+    },
+    {
+      "start": 120.37,
+      "end": 125.65,
+      "speaker": "Rochelle Balanzat",
+      "en": "It's sort of just like an extra set of hands to help be there for my team.",
+      "ko": "우리 팀 곁에서 도와주는 일손이 하나 더 생긴 것 같은 느낌이에요."
+    },
+    {
+      "start": 125.25,
+      "end": 139.37,
+      "speaker": "Reporter",
+      "en": "But she hasn't yet rolled out AI text or chat to her customers, worried it will turn them off. As Balanzat experiments at her dry cleaner, over on the shop floor, DeMarino is cautiously feeling his way.",
+      "ko": "하지만 그녀는 고객이 거부감을 느낄까 봐 아직 고객용 AI 문자나 채팅은 도입하지 않았습니다. 발란자트가 세탁소에서 실험하는 동안, 공장 현장의 드마리노는 조심스럽게 길을 더듬어 가고 있습니다."
+    },
+    {
+      "start": 138.97,
+      "end": 141.65,
+      "speaker": "Mike DeMarino",
+      "en": "It can help us plan.",
+      "ko": "계획 세우는 데 도움이 될 수 있고요."
+    },
+    {
+      "start": 141.25,
+      "end": 145.73,
+      "speaker": "Mike DeMarino",
+      "en": "It can help us manage tools, and I'm sure there's a lot more it can do.",
+      "ko": "공구 관리에도 도움이 되고, 분명 할 수 있는 게 훨씬 더 많을 거예요."
+    },
+    {
+      "start": 145.33,
+      "end": 146.77,
+      "speaker": "Mike DeMarino",
+      "en": "And I don't know yet.",
+      "ko": "그건 아직 저도 모르겠어요."
+    },
+    {
+      "start": 146.37,
+      "end": 149.17,
+      "speaker": "Reporter",
+      "en": "But he doesn't see it replacing workers.",
+      "ko": "하지만 그는 AI가 직원을 대체할 거라고는 보지 않습니다."
+    },
+    {
+      "start": 148.77,
+      "end": 153.41,
+      "speaker": "Mike DeMarino",
+      "en": "Machines are expensive; people are priceless.",
+      "ko": "기계는 비싸지만, 사람은 값을 매길 수 없죠."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "skilled tradesperson",
+      "category": "cultural",
+      "meaning_ko": "숙련 기술자(기능공)",
+      "explanation_ko": "tradesperson은 용접공·전기공·기계공처럼 손기술로 일하는 직업인을 성별 중립적으로 부르는 말입니다(예전엔 tradesman). 미국에서는 대학 대신 기술직(the trades)을 택하는 흐름과 함께 자주 등장하는 단어예요.",
+      "example_en": "We're struggling to hire skilled tradespeople.",
+      "example_ko": "숙련 기술자를 구하기가 정말 힘들어요.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "by far",
+      "category": "idiom",
+      "meaning_ko": "단연코, 훨씬",
+      "explanation_ko": "비교에서 차이가 압도적일 때 강조하는 표현입니다. 여기서는 'nothing'을 강조해 '정말 그 무엇도 (대신할 수) 없다'는 뜻이에요.",
+      "example_en": "This is by far the best pizza in town.",
+      "example_ko": "여기가 단연코 동네 최고의 피자집이야.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "We're fighting material costs",
+      "category": "metaphor",
+      "meaning_ko": "원자재 비용과 씨름하고 있다",
+      "explanation_ko": "fight를 '비용·문제와 맞서 버틴다'는 비유로 썼습니다. 오르는 비용을 적처럼 표현해 경영난을 생생하게 전달하죠. tariffs(관세)는 미국의 수입 관세 정책으로 원자재 값이 오른 시사 배경을 담고 있습니다.",
+      "example_en": "Small shops are fighting rising rent and labor costs.",
+      "example_ko": "작은 가게들은 오르는 임대료와 인건비와 씨름하고 있다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "a win for you",
+      "category": "colloquial",
+      "meaning_ko": "당신에게 이득인 일",
+      "explanation_ko": "win은 명사로 '좋은 결과, 득'을 뜻하는 구어 표현입니다. 'That's a win-win.'(서로 이득), 'Take the win.'(좋은 걸로 받아들여) 같은 말도 자주 씁니다.",
+      "example_en": "Getting a free upgrade? That's a win.",
+      "example_ko": "무료 업그레이드라고? 개이득이네.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "Sure, 100%",
+      "category": "colloquial",
+      "meaning_ko": "물론이죠, 완전 맞아요",
+      "explanation_ko": "100%(one hundred percent)를 단독으로 써서 '전적으로 동의한다'는 뜻을 나타내는 요즘 구어체입니다. 'Absolutely'와 비슷해요.",
+      "example_en": "\"You coming tonight?\" \"100%.\"",
+      "example_ko": "\"오늘 밤 올 거지?\" \"당연하지.\"",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "10,000 Small Businesses",
+      "category": "cultural",
+      "meaning_ko": "골드만삭스의 '1만 소상공인' 지원 프로그램",
+      "explanation_ko": "골드만삭스가 2009년부터 운영해 온 소상공인 교육·자금 지원 프로그램 이름입니다. 고유명사라서 'ten thousand small businesses'라고 읽어요.",
+      "example_en": "She graduated from the 10,000 Small Businesses program last year.",
+      "example_ko": "그녀는 작년에 '1만 소상공인' 프로그램을 수료했다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "You've got to",
+      "category": "colloquial",
+      "meaning_ko": "~해야 한다",
+      "explanation_ko": "have to와 같은 뜻의 구어 표현으로, 실제로는 'you gotta'처럼 발음합니다. 강하게 권하거나 당연하다는 느낌을 줍니다.",
+      "example_en": "You've got to try this place.",
+      "example_ko": "여기 꼭 가봐야 해.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "fall behind",
+      "category": "phrasal_verb",
+      "meaning_ko": "뒤처지다",
+      "explanation_ko": "경쟁이나 진도에서 다른 사람보다 뒤로 밀린다는 구동사입니다. 기술·경제 뉴스에서 아주 자주 나와요.",
+      "example_en": "If you miss a week of class, it's easy to fall behind.",
+      "example_ko": "수업을 한 주 빠지면 금방 뒤처져.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "folding AI into her business",
+      "category": "metaphor",
+      "meaning_ko": "AI를 사업에 자연스럽게 녹여 넣다",
+      "explanation_ko": "fold A into B는 원래 요리에서 재료를 살살 섞어 넣는 동작입니다. 여기서는 세탁소(빨래를 접는 곳)라서 'fold'를 쓴 가벼운 말장난이기도 해요.",
+      "example_en": "We're folding the new team into our sales department.",
+      "example_ko": "새 팀을 영업부에 합치는 중이에요.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "crunch data",
+      "category": "colloquial",
+      "meaning_ko": "데이터를 분석하다(대량으로 처리하다)",
+      "explanation_ko": "crunch numbers/data는 많은 숫자를 계산하고 분석한다는 관용 표현입니다. 비즈니스 대화에서 아주 흔하게 씁니다.",
+      "example_en": "Let me crunch the numbers and get back to you.",
+      "example_ko": "숫자 좀 계산해보고 다시 연락드릴게요.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "playing around with",
+      "category": "phrasal_verb",
+      "meaning_ko": "~을 이것저것 시험해 보다",
+      "explanation_ko": "진지하게 도입하기 전에 가볍게 실험해 본다는 뉘앙스의 구동사입니다. 'mess around with'도 비슷하게 씁니다.",
+      "example_en": "I've been playing around with the new photo app.",
+      "example_ko": "새 사진 앱을 이것저것 만져보고 있어.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "an extra set of hands",
+      "category": "idiom",
+      "meaning_ko": "추가 일손",
+      "explanation_ko": "hands가 '일하는 사람, 일손'을 뜻하는 관용 표현입니다. 'We could use an extra pair of hands.'(일손이 하나 더 있으면 좋겠다)도 같은 의미예요.",
+      "example_en": "Having my mom around is like an extra set of hands with the baby.",
+      "example_ko": "엄마가 계시니까 아기 볼 일손이 하나 더 생긴 것 같아.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "rolled out",
+      "category": "news_jargon",
+      "meaning_ko": "(서비스·제품을) 출시하다, 도입하다",
+      "explanation_ko": "roll out은 새 제품, 정책, 서비스를 단계적으로 공개하고 시행한다는 뜻으로 뉴스와 IT 업계에서 매우 자주 쓰입니다.",
+      "example_en": "The company rolled out a new update last week.",
+      "example_ko": "그 회사는 지난주에 새 업데이트를 배포했다.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "turn them off",
+      "category": "phrasal_verb",
+      "meaning_ko": "(고객의) 흥미를 잃게 하다, 거부감을 주다",
+      "explanation_ko": "turn off는 기계를 끈다는 뜻 말고도 '사람의 마음이 식게 하다'라는 뜻이 있습니다. 명사형 'a turn-off'는 '정 떨어지는 점'이에요.",
+      "example_en": "Pushy salespeople really turn me off.",
+      "example_ko": "강매하는 판매원은 정말 정 떨어져.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "feeling his way",
+      "category": "idiom",
+      "meaning_ko": "조심스럽게 더듬어 가며 나아가다",
+      "explanation_ko": "어둠 속에서 손으로 더듬으며 길을 찾는 모습에서 나온 표현으로, 익숙하지 않은 일에 신중하게 접근한다는 뜻입니다. 'shop floor'는 사무실이 아닌 공장의 실제 작업 현장을 말해요.",
+      "example_en": "I'm new to this job, so I'm still feeling my way.",
+      "example_ko": "이 일이 처음이라 아직 조심스럽게 익혀가는 중이에요.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "Machines are expensive; people are priceless",
+      "category": "wordplay",
+      "meaning_ko": "기계는 비싸지만, 사람은 값을 매길 수 없다",
+      "explanation_ko": "expensive(비싼)와 priceless(값을 매길 수 없을 만큼 귀중한)를 대비시킨 말장난입니다. priceless는 '가격이 없다(싸다)'가 아니라 '돈으로 살 수 없을 만큼 소중하다'는 뜻이라는 점에 주의하세요.",
+      "example_en": "That moment with my kids was priceless.",
+      "example_ko": "아이들과 함께한 그 순간은 돈으로 살 수 없을 만큼 소중했어.",
+      "sentence_no": 27
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "You've got to embrace",
+      "sounds_like": "유브 가러 임브레이스 (you gotta)",
+      "tip_ko": "got to가 'gotta[가러]'로 줄고, t는 미국식으로 부드러운 'ㄹ' 소리가 납니다. have의 've'는 거의 들리지 않을 만큼 약하게 발음해요."
+    },
+    {
+      "phrase": "figure out how it can",
+      "sounds_like": "피겨라웃 하우 잇큰",
+      "tip_ko": "figure와 out이 이어져 '피겨라웃'이 되고, can은 약하게 '큰'으로 발음합니다."
+    },
+    {
+      "phrase": "I wouldn't want to",
+      "sounds_like": "아이 우든 워너",
+      "tip_ko": "wouldn't의 t는 삼키듯 멈추고, want to는 'wanna[워너]'로 줄어듭니다."
+    },
+    {
+      "phrase": "turn them off",
+      "sounds_like": "턴엄오프",
+      "tip_ko": "them의 th가 빠져서 'em[엄]'이 되고, 뒤의 off와 붙어서 '턴어머프'처럼 들립니다."
+    },
+    {
+      "phrase": "a lot more it can do",
+      "sounds_like": "얼라럼모어 잇큰두",
+      "tip_ko": "a lot의 t가 'ㄹ' 소리로 바뀌어 '얼랏'이 '얼라ㄹ'처럼 다음 단어와 이어집니다."
+    },
+    {
+      "phrase": "It can help us",
+      "sounds_like": "잇큰 헬퍼스",
+      "tip_ko": "help와 us가 연음되어 '헬퍼스'가 되고, can은 '큰'으로 약하게 발음합니다."
+    }
+  ],
+  "createdAt": "2026-12-09T03:32:46.196Z"
+}
