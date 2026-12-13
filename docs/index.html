@@ -217,10 +217,18 @@ function setNeedTap(on) {
   if (on) document.querySelector(".video").scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
-async function playRange(start, end, t) {
+/**
+ * start~end 구간 재생. hold=true 이면 끝나도 멈추지 않고 그대로 둠(바로 다음 구간으로 이어 재생할 때).
+ * 자막 끝 시각이 실제 영상 길이보다 길어도 영상이 끝나면(ended) 구간 끝으로 처리.
+ */
+async function playRange(start, end, t, { hold = false } = {}) {
   check(t);
+  const dur = player.getDuration?.() || 0;
+  if (dur > 0) end = Math.min(end, dur - 0.05);
   player.seekTo(start, true);
   player.playVideo();
+  const seekAt = performance.now();
+  let seenInside = false; // seekTo 직후 getCurrentTime 이 옛 값(이전 구간 끝)을 줄 수 있어, 구간 안으로 들어온 걸 확인한 뒤에만 끝 판정
   let last = performance.now(), notPlayingSince = last, playedMs = 0, askedTap = false;
   try {
     while (true) {
@@ -241,14 +249,17 @@ async function playRange(start, end, t) {
       last = now;
       const ct = player.getCurrentTime();
       setBar((ct - start) / (end - start), false);
-      if (ct >= end) break;
+      if (ct >= start - 0.5 && ct < end - 0.2) seenInside = true;
+      const settled = seenInside || now - seekAt > 3000;
+      if (settled && ct >= end) break;
+      if (settled && now - seekAt > 1000 && player.getPlayerState?.() === 0) break; // 영상 자체가 끝남
       // 실제 재생시간이 너무 길어지면(광고 등) 안전하게 탈출
       if (playedMs > (end - start) * 1000 / rate() + 30000) break;
     }
   } finally {
     if (askedTap) setNeedTap(false);
   }
-  player.pauseVideo();
+  if (!hold) player.pauseVideo();
 }
 
 // ───────── 녹음 ─────────
@@ -382,13 +393,14 @@ setInterval(() => {
 }, 120);
 
 // ───────── 단계 구현 ─────────
+// ①② 전체 듣기: 회차 사이에 멈추지 않고 처음으로 바로 이어서 재생, ①→② 단계 전환도 끊김 없이 이어짐
 async function stageBlind(t) {
   subMode = "none"; $("sub").innerHTML = `<div class="en hidden">🎧 자막 없이 들어 보세요</div>`;
-  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t); await sleep(800); }
+  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t, { hold: true }); }
 }
 async function stageEnglish(t) {
   subMode = "en"; lastShown = -1;
-  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t); await sleep(800); }
+  for (let r = 1; r <= 3; r++) { setCounter(`<b>${r}</b> / 3회`); await playRange(...fullRange(), t, { hold: true }); }
   subMode = "none";
 }
 async function stageSentence(t) {
@@ -477,6 +489,7 @@ async function runFrom(stageIdx, sentenceIdx = 0) {
 }
 function finish() {
   subMode = "none";
+  try { player.pauseVideo(); } catch {}
   progress({ completed: true, next: 0 });
   $("sub").innerHTML = `<div class="done-box"><div class="big">🎉</div><b>오늘 수업 완료!</b><div class="ko">출퇴근길에 ⑥번만 한 번 더 해 보면 완벽하게 외워져요. 내일 아침 7시에 또 만나요.</div>${recOn() ? `<div class="ko" style="margin-top:8px"><button class="link" data-tabgo="recs">🎧 방금 녹음한 내 목소리 들어보기</button></div>` : ""}</div>`;
   setCounter(""); setBar(1, false);
