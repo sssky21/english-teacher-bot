@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-20",
+  "type": "drama",
+  "topic": "How I Met Your Mother",
+  "videoId": "H57L717p6Lk",
+  "title": "How I Met Your Mother - \"Lifelong Treasure of Destiny\"",
+  "channel": "Caner Aydın",
+  "seconds": 227,
+  "title_ko": "How I Met Your Mother – \"평생 운명의 보물\"",
+  "summary_ko": "테드는 빅토리아의 독일인 약혼자 클라우스에게 왜 빅토리아와 결혼하고 싶지 않은지 묻습니다. 클라우스는 독일어에 '평생 운명의 보물(Lebenslangerschicksalsschatz)'이라는 단어가 있다고 설명합니다. 그는 빅토리아가 좋은 사람이지만 '거의 원하는 것, 하지만 딱 그건 아닌 것'일 뿐이라고 말합니다. 또 진짜 운명의 상대는 시간이 지나며 생기는 게 아니라 한순간에 온몸으로 느끼는 것이라고 합니다. 마지막에 미래의 테드는 그 '언제'는 아직 한참 남았지만 '어디서'는 바로 그곳이었다고 암시합니다.",
+  "level": "B2",
+  "wordCount": 362,
+  "sentences": [
+    {
+      "start": 1.19,
+      "end": 3.59,
+      "speaker": "Ted",
+      "en": "Uh, excuse me?",
+      "ko": "저기, 실례합니다."
+    },
+    {
+      "start": 3.31,
+      "end": 5.59,
+      "speaker": "Klaus",
+      "en": "Oh, hey. It's you.",
+      "ko": "아, 안녕하세요. 당신이군요."
+    },
+    {
+      "start": 5.19,
+      "end": 11.17,
+      "speaker": "Klaus",
+      "en": "Ja, okay, I'm not sure what kind of vibe I was giving off before, but I am not interested in your schnitzel, okay?",
+      "ko": "그래요, 아까 제가 무슨 분위기를 풍겼는지는 모르겠지만, 전 당신 슈니첼엔 관심 없어요, 알겠죠?"
+    },
+    {
+      "start": 10.79,
+      "end": 13.19,
+      "speaker": "Ted",
+      "en": "No, no, no, no, no. God, no.",
+      "ko": "아뇨, 아뇨, 아니에요. 맙소사, 절대 아니에요."
+    },
+    {
+      "start": 12.89,
+      "end": 15.19,
+      "speaker": "Ted",
+      "en": "I just have one quick question:",
+      "ko": "그냥 간단히 하나만 물어볼게요."
+    },
+    {
+      "start": 14.89,
+      "end": 20.19,
+      "speaker": "Ted",
+      "en": "Victoria seems like a great girl. Why wouldn't you want to marry her?",
+      "ko": "빅토리아는 정말 좋은 여자 같던데, 왜 그녀와 결혼하고 싶지 않은 거죠?"
+    },
+    {
+      "start": 19.9,
+      "end": 25.19,
+      "speaker": "Klaus",
+      "en": "Ach, okay, Victoria is wunderbar. I'm sorry, wunderbar is the German word for wonderful.",
+      "ko": "아, 그게요, 빅토리아는 분더바예요. 미안해요, 분더바는 독일어로 '멋지다'는 뜻이에요."
+    },
+    {
+      "start": 24.9,
+      "end": 26.29,
+      "speaker": "Ted",
+      "en": "Yeah, no, I know.",
+      "ko": "네, 아뇨, 알아요."
+    },
+    {
+      "start": 25.9,
+      "end": 27.29,
+      "speaker": "Klaus",
+      "en": "Oh, you speak German?",
+      "ko": "오, 독일어 할 줄 알아요?"
+    },
+    {
+      "start": 26.9,
+      "end": 31.19,
+      "speaker": "Klaus",
+      "en": "(In German) Do you speak German?! I don't have any friends in America who speak German! This makes me so lonely, so lonely!",
+      "ko": "(독일어로) 독일어 할 줄 알아요?! 미국엔 독일어 하는 친구가 하나도 없어요! 그래서 너무 외로워요, 너무 외롭다고요!"
+    },
+    {
+      "start": 30.9,
+      "end": 34.19,
+      "speaker": "Ted",
+      "en": "No. No, no, no... No, just-just-just the one word.",
+      "ko": "아뇨, 아뇨... 그냥, 그 단어 하나만 알아요."
+    },
+    {
+      "start": 35.9,
+      "end": 47.19,
+      "speaker": "Klaus",
+      "en": "Oh. Oh. Ah... Okay, Victoria. There is a word in German: Lebenslangerschicksalsschatz. And the closest translation would be... \"Lifelong Treasure of Destiny.\"",
+      "ko": "아, 그렇군요... 자, 빅토리아 얘기죠. 독일어에 '레벤스랑어쉭잘스샤츠'라는 단어가 있어요. 가장 가깝게 번역하면... '평생 운명의 보물'이에요."
+    },
+    {
+      "start": 46.9,
+      "end": 57.19,
+      "speaker": "Klaus",
+      "en": "And Victoria is wunderbar, but she is not my Lebenslangerschicksalsschatz. She is my Beinaheleidenschaftsgegenstand, you know?",
+      "ko": "빅토리아는 멋진 사람이지만 제 '평생 운명의 보물'은 아니에요. 그녀는 제 '바이나에라이덴샤프츠게겐슈탄트'예요, 무슨 말인지 알죠?"
+    },
+    {
+      "start": 56.9,
+      "end": 65.19,
+      "speaker": "Klaus",
+      "en": "You know wunderbar but you don't know Beinaheleidenschaftsgegenstand? That is something we learn in kindergarten. I'm sorry, \"kindergarten\" is the German word for—",
+      "ko": "분더바는 알면서 바이나에라이덴샤프츠게겐슈탄트는 몰라요? 그건 유치원에서 배우는 건데. 미안해요, '킨더가르텐'은 독일어로—"
+    },
+    {
+      "start": 64.8,
+      "end": 67.19,
+      "speaker": "Ted",
+      "en": "No, no, I know that one. Oh, okay.",
+      "ko": "아뇨, 그건 알아요. 아, 그렇군요."
+    },
+    {
+      "start": 67.8,
+      "end": 71.19,
+      "speaker": "Klaus",
+      "en": "But you don't know Beinaheleidenschaftsgegenstand? You are maddeningly inconsistent.",
+      "ko": "그런데 바이나에라이덴샤프츠게겐슈탄트는 모른다고요? 당신은 미칠 만큼 종잡을 수가 없네요."
+    },
+    {
+      "start": 72.8,
+      "end": 83.19,
+      "speaker": "Klaus",
+      "en": "It means... the thing that is almost, the thing that you want... but it's not quite. Das ist Victoria to me.",
+      "ko": "그 뜻은... 거의 다 된 것, 내가 원하는 것... 그런데 딱 그건 아닌 것. 저한테는 그게 빅토리아예요."
+    },
+    {
+      "start": 83.8,
+      "end": 91.19,
+      "speaker": "Ted",
+      "en": "How do you know she's not Lebenslangerschicksalsschatz? I mean, maybe as the years go by, she'll get Lebenslangerschicksalsschatz-ier.",
+      "ko": "그녀가 '평생 운명의 보물'이 아니라는 걸 어떻게 알아요? 해가 갈수록 점점 더 '평생 운명의 보물'스러워질 수도 있잖아요."
+    },
+    {
+      "start": 91.8,
+      "end": 101.19,
+      "speaker": "Klaus",
+      "en": "Oh, nein, nein, nein. Lebenslangerschicksalsschatz is not something that develops over time. It is something that happens instantaneously.",
+      "ko": "오, 아니, 아니에요. '평생 운명의 보물'은 시간이 지나면서 생기는 게 아니에요. 한순간에 일어나는 거예요."
+    },
+    {
+      "start": 102.8,
+      "end": 113.19,
+      "speaker": "Klaus",
+      "en": "It courses through you like the water of a river after a storm... filling you and emptying you all at once.",
+      "ko": "폭풍이 지나간 뒤의 강물처럼 온몸을 휩쓸고 지나가요... 당신을 가득 채우는 동시에 텅 비게 만들죠."
+    },
+    {
+      "start": 120.8,
+      "end": 140.19,
+      "speaker": "Klaus",
+      "en": "You feel it throughout your body... in your hands... in your heart... in your stomach... in your skin...",
+      "ko": "온몸으로 느껴요... 손에서도... 심장에서도... 배 속에서도... 피부에서도..."
+    },
+    {
+      "start": 141.8,
+      "end": 148.19,
+      "speaker": "Klaus",
+      "en": "Of course you feel it in your Schlauchmachendejungen. Pardon my French. Have you ever felt this way about someone?",
+      "ko": "물론 당신의 '거시기'에서도 느끼죠. 말이 좀 상스러웠네요. 누군가에게 이런 감정을 느껴본 적 있어요?"
+    },
+    {
+      "start": 148.8,
+      "end": 152.19,
+      "speaker": "Ted",
+      "en": "Yeah, I think so.",
+      "ko": "네, 그런 것 같아요."
+    },
+    {
+      "start": 151.8,
+      "end": 155.19,
+      "speaker": "Klaus",
+      "en": "If you have to think about it, you have not felt it.",
+      "ko": "생각해 봐야 안다면, 느껴본 적이 없는 거예요."
+    },
+    {
+      "start": 155.8,
+      "end": 158.19,
+      "speaker": "Ted",
+      "en": "And you're absolutely sure you'll find that someday?",
+      "ko": "그럼 언젠가 그걸 꼭 찾게 된다고 확신해요?"
+    },
+    {
+      "start": 158.8,
+      "end": 165.19,
+      "speaker": "Klaus",
+      "en": "Of course. Everyone does eventually. You just never know when or where.",
+      "ko": "물론이죠. 결국엔 누구나 찾게 돼요. 다만 언제, 어디서일지는 절대 모를 뿐이죠."
+    },
+    {
+      "start": 165.8,
+      "end": 173.19,
+      "speaker": "Future Ted (Narrator)",
+      "en": "And he was right. Unfortunately, the \"when\" of it was still a little ways down the road.",
+      "ko": "그리고 그의 말이 맞았어. 안타깝게도 그 '언제'는 아직 좀 더 기다려야 했지만."
+    },
+    {
+      "start": 174.8,
+      "end": 178.19,
+      "speaker": "Future Ted (Narrator)",
+      "en": "But the \"where\" of it?",
+      "ko": "하지만 그 '어디서'는?"
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "give off a vibe",
+      "category": "phrasal_verb",
+      "meaning_ko": "(어떤) 분위기·느낌을 풍기다",
+      "explanation_ko": "give off는 원래 냄새·열·빛을 '내뿜다'라는 뜻인데, vibe(분위기, 느낌)와 함께 쓰면 '그런 인상을 주다'가 됩니다. 클라우스는 테드가 자기에게 작업을 거는 줄 알고 이렇게 말합니다.",
+      "example_en": "I don't know why, but he gives off a weird vibe.",
+      "example_ko": "이유는 모르겠는데 그 사람한테서 묘한 느낌이 나.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "I am not interested in your schnitzel",
+      "category": "wordplay",
+      "meaning_ko": "당신한테 (성적으로) 관심 없어요",
+      "explanation_ko": "슈니첼은 독일식 돈가스지만 여기서는 남성의 '그것'을 돌려 말하는 농담입니다. 클라우스는 테드가 화장실까지 따라온 걸 작업으로 오해했어요. 친한 사이에서 농담으로나 쓸 표현이고 공식적인 자리에서는 피하세요.",
+      "example_en": "Relax, nobody's interested in your schnitzel.",
+      "example_ko": "진정해, 아무도 너한테 그런 관심 없어.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "God, no.",
+      "category": "colloquial",
+      "meaning_ko": "맙소사, 절대 아니야",
+      "explanation_ko": "No를 세게 강조하는 구어 표현으로, 상상만 해도 당황스럽다는 뉘앙스가 담겨 있습니다. 일상 대화에서 자주 쓰여요.",
+      "example_en": "Me, date him? God, no.",
+      "example_ko": "내가 걔랑 사귄다고? 말도 안 돼.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "wunderbar / kindergarten",
+      "category": "cultural",
+      "meaning_ko": "영어권에서도 널리 알려진 독일어 단어들",
+      "explanation_ko": "wunderbar(멋진)나 kindergarten(유치원)은 미국인도 다 아는 독일어입니다. 클라우스가 굳이 그 뜻을 설명하니 테드가 '알아요'라고 하는 장면이 웃음 포인트예요. 독일어는 단어를 이어 붙여 아주 긴 합성어를 만드는 언어라서, 이 장면의 긴 단어들도 그 특징을 이용한 농담입니다(일부는 작가가 지어낸 말).",
+      "example_en": "The food here is just wunderbar!",
+      "example_ko": "여기 음식 정말 끝내줘!",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "maddeningly inconsistent",
+      "category": "colloquial",
+      "meaning_ko": "미칠 노릇으로 오락가락하는, 종잡을 수 없는",
+      "explanation_ko": "maddeningly는 '화가 날 정도로'라는 뜻의 강조 부사입니다. 쉬운 단어는 알면서 그 단어는 모른다는 테드에게 과장되게 짜증 내는 대사예요.",
+      "example_en": "The weather this week has been maddeningly unpredictable.",
+      "example_ko": "이번 주 날씨는 미칠 만큼 종잡을 수가 없었어.",
+      "sentence_no": 15
+    },
+    {
+      "phrase": "as the years go by",
+      "category": "idiom",
+      "meaning_ko": "세월이 흐르면서",
+      "explanation_ko": "go by는 시간이 '지나가다'라는 뜻의 구동사입니다. over time과 비슷하지만 좀 더 감성적인 표현이에요.",
+      "example_en": "As the years go by, you learn what really matters.",
+      "example_ko": "세월이 흐르면서 정말 중요한 게 뭔지 알게 돼.",
+      "sentence_no": 17
+    },
+    {
+      "phrase": "Lebenslangerschicksalsschatz-ier",
+      "category": "wordplay",
+      "meaning_ko": "더 '평생 운명의 보물'스러워지는",
+      "explanation_ko": "영어의 비교급 어미 -ier(happier, funnier처럼)를 긴 독일어 명사에 억지로 붙인 말장난입니다. 영어에서는 이렇게 아무 명사에 -ier나 -y를 붙여 장난스럽게 말하는 일이 많아요.",
+      "example_en": "This party needs to get a little more party-ier.",
+      "example_ko": "이 파티 좀 더 파티다워져야겠어.",
+      "sentence_no": 17
+    },
+    {
+      "phrase": "course through",
+      "category": "metaphor",
+      "meaning_ko": "(감정·피 등이) 온몸을 세차게 흐르다",
+      "explanation_ko": "course는 동사로 '빠르게 흐르다'라는 뜻입니다. 주로 adrenaline, blood, emotion과 함께 쓰여 강렬한 감정을 강물에 빗댄 비유가 돼요.",
+      "example_en": "I felt adrenaline coursing through my veins.",
+      "example_ko": "혈관 속으로 아드레날린이 솟구치는 게 느껴졌어.",
+      "sentence_no": 19
+    },
+    {
+      "phrase": "Pardon my French",
+      "category": "idiom",
+      "meaning_ko": "험한 말 써서 미안해요",
+      "explanation_ko": "욕이나 상스러운 말을 한 뒤 '프랑스어(외국어)를 써서 실례'라며 농담처럼 사과하는 관용구입니다. 클라우스는 독일어로 남성의 그곳을 말해 놓고 이렇게 말해서 이중으로 웃겨요. 'Schlauchmachendejungen'은 작가가 지어낸 말입니다. 표현 자체는 가벼운 자리에서 자주 써도 괜찮아요.",
+      "example_en": "That guy is a total jerk, pardon my French.",
+      "example_ko": "그 자식 완전 재수 없어, 말이 좀 험했네.",
+      "sentence_no": 21
+    },
+    {
+      "phrase": "If you have to think about it, you have not felt it",
+      "category": "idiom",
+      "meaning_ko": "고민해야 안다면 그건 진짜가 아니다",
+      "explanation_ko": "'If you have to ask, ~' 같은 형태로 영어에서 자주 쓰는 패턴입니다. 진짜 사랑은 따져볼 필요 없이 바로 안다는 뜻이에요.",
+      "example_en": "If you have to ask how much it costs, you can't afford it.",
+      "example_ko": "가격을 물어봐야 한다면 넌 그걸 살 형편이 안 되는 거야.",
+      "sentence_no": 23
+    },
+    {
+      "phrase": "a little ways down the road",
+      "category": "idiom",
+      "meaning_ko": "아직 좀 먼 미래의 일",
+      "explanation_ko": "down the road는 '앞으로, 나중에'라는 뜻입니다. a little ways는 '조금 떨어진'이라는 미국 구어체 표현이에요(문법적으로는 a little way가 맞지만 미국인은 ways를 많이 씁니다). 이 시리즈의 내레이터인 미래의 테드가 '그날은 아직 멀었다'고 암시하는 말이에요.",
+      "example_en": "Retirement is still a little ways down the road for me.",
+      "example_ko": "나한테 은퇴는 아직 좀 먼 얘기야.",
+      "sentence_no": 26
+    },
+    {
+      "phrase": "the \"when\" of it / the \"where\" of it",
+      "category": "colloquial",
+      "meaning_ko": "그 일의 '시기' / 그 일의 '장소'",
+      "explanation_ko": "의문사 when, where 앞에 the를 붙여 명사처럼 쓰는 구어 표현입니다. 클라우스가 말한 'when or where'를 내레이터가 그대로 받아서 쓴 거예요.",
+      "example_en": "I know what happened; I just don't know the why of it.",
+      "example_ko": "무슨 일이 있었는지는 알아. 그 이유를 모를 뿐이지.",
+      "sentence_no": 27
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "what kind of vibe",
+      "sounds_like": "왓카인더 바이브",
+      "tip_ko": "what의 t는 거의 안 들리고, kind of는 '카인더'로 줄어듭니다."
+    },
+    {
+      "phrase": "giving off",
+      "sounds_like": "기빈오프",
+      "tip_ko": "-ing의 g가 탈락해 givin'처럼 되고, 뒤의 off와 이어져 '기비노프'에 가깝게 들립니다."
+    },
+    {
+      "phrase": "Why wouldn't you",
+      "sounds_like": "와이 우든츄",
+      "tip_ko": "wouldn't의 t와 you가 만나서 '츄'로 소리가 바뀝니다. 중간의 d는 약하게 발음하세요."
+    },
+    {
+      "phrase": "you don't know",
+      "sounds_like": "유 돈노",
+      "tip_ko": "don't의 t가 탈락해 know와 붙어서 '돈노'가 됩니다."
+    },
+    {
+      "phrase": "Have you ever felt",
+      "sounds_like": "해뷰 에버 펠트",
+      "tip_ko": "have you가 '해뷰'로 이어집니다. ever 끝의 r은 혀를 굴려 부드럽게 넘기세요."
+    },
+    {
+      "phrase": "a little ways down the road",
+      "sounds_like": "어 리를웨이즈 다운더 로드",
+      "tip_ko": "little의 t는 미국식으로 굴려서 '리를'이 됩니다. down the는 '다운더'로 붙여 읽으세요."
+    }
+  ],
+  "createdAt": "2026-12-14T03:38:31.273Z"
+}

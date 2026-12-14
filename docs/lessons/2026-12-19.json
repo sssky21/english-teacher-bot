@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-19",
+  "type": "news",
+  "topic": "social media",
+  "videoId": "BzJBQcNg06U",
+  "title": "'Cigfluencers' are pushing smoking on social media against doctors’ orders",
+  "channel": "NBC News",
+  "seconds": 209,
+  "title_ko": "'시그플루언서'의 등장: SNS에서 다시 멋있어진 담배",
+  "summary_ko": "두아 리파, 찰리 XCX 같은 스타들의 흡연 사진이 '시그플루언서(cigfluencer)' 계정을 통해 퍼지면서 담배가 SNS에서 다시 유행하고 있습니다. 미국 성인 흡연율은 1965년 이후 약 73% 줄었습니다. TV 광고 금지, 담배회사 소송 합의, 공공장소 금연법, 그리고 CDC의 금연 광고 'Tips From Former Smokers' 같은 요인 덕분이었습니다. 하지만 청소년 사이에서는 전자담배와 니코틴 파우치 사용이 급증했습니다. 게다가 트럼프 행정부가 CDC 금연 부서 예산을 삭감하면서 금연 캠페인도 중단됐습니다. 이를 두고 20개 주가 소송을 제기한 상태입니다.",
+  "level": "B2",
+  "wordCount": 651,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 5.89,
+      "speaker": "Reporter",
+      "en": "Dua Lipa, Jeremy Allen White, Charli XCX, what do they all have in common?",
+      "ko": "두아 리파, 제레미 앨런 화이트, 찰리 XCX. 이들의 공통점은 뭘까요?"
+    },
+    {
+      "start": 5.49,
+      "end": 8.49,
+      "speaker": "Reporter",
+      "en": "They're holding something called a cigarette.",
+      "ko": "모두 '담배'라는 물건을 들고 있습니다."
+    },
+    {
+      "start": 8.09,
+      "end": 16.01,
+      "speaker": "Reporter",
+      "en": "It's been a while since cigs have been in the limelight, perhaps thanks to all the data showing they're very bad for your health.",
+      "ko": "담배가 주목받은 건 꽤 오래전 일입니다. 건강에 아주 해롭다는 데이터가 쏟아진 탓이겠죠."
+    },
+    {
+      "start": 15.61,
+      "end": 19.93,
+      "speaker": "Reporter",
+      "en": "Now, images of celebrities smoking are spreading because of accounts like Cigfluencers.",
+      "ko": "그런데 요즘 'Cigfluencers' 같은 계정들을 통해 유명인의 흡연 사진이 퍼지고 있습니다."
+    },
+    {
+      "start": 19.53,
+      "end": 26.41,
+      "speaker": "Reporter",
+      "en": "And despite a constant drop in use among adults over several decades, the habit, or addiction, is lighting up social media.",
+      "ko": "수십 년간 성인 흡연이 꾸준히 줄었는데도, 이 습관, 아니 중독이 SNS를 달구고 있습니다."
+    },
+    {
+      "start": 26.01,
+      "end": 30.09,
+      "speaker": "Influencer",
+      "en": "Here is a list of cigs that do not count. I'm a cigfluencer.",
+      "ko": "'안 친 걸로 치는' 담배 목록을 알려드릴게요. 저는 시그플루언서예요."
+    },
+    {
+      "start": 29.69,
+      "end": 35.17,
+      "speaker": "Influencer",
+      "en": "Toxic, call me old-fashioned, I don't care. I love to see that cigarettes are coming back in style.",
+      "ko": "해롭다고요? 구식이라 해도 상관없어요. 담배가 다시 유행하는 게 너무 좋아요."
+    },
+    {
+      "start": 34.77,
+      "end": 38.65,
+      "speaker": "Reporter",
+      "en": "We reached out to these content creators and cigfluencers for interviews and did not hear back.",
+      "ko": "저희는 이 크리에이터들과 시그플루언서들에게 인터뷰를 요청했지만 답을 받지 못했습니다."
+    },
+    {
+      "start": 38.25,
+      "end": 42.77,
+      "speaker": "Reporter",
+      "en": "But it's not just social media. Cigarettes are gracing the covers of glossy magazines again.",
+      "ko": "SNS만이 아닙니다. 담배가 고급 잡지 표지에도 다시 등장하고 있습니다."
+    },
+    {
+      "start": 42.37,
+      "end": 54.33,
+      "speaker": "Reporter",
+      "en": "It might remind you of a different era when Hollywood and the advertising industry, fueled by tobacco company money, glamorized cigarettes for decades, even satirized in the movie Thank You for Smoking.",
+      "ko": "이 모습은 어떤 시대를 떠올리게 합니다. 할리우드와 광고업계가 담배회사 돈을 등에 업고 수십 년간 담배를 미화하던 시절이죠. 영화 '땡큐 포 스모킹'에서 풍자되기도 했습니다."
+    },
+    {
+      "start": 53.93,
+      "end": 57.73,
+      "speaker": "Movie clip",
+      "en": "The message Hollywood needs to send out is smoking is cool.",
+      "ko": "할리우드가 전해야 할 메시지는 '흡연은 멋지다'는 겁니다."
+    },
+    {
+      "start": 57.33,
+      "end": 59.86,
+      "speaker": "Ad",
+      "en": "Come to where the flavor is.",
+      "ko": "풍미가 있는 곳으로 오세요."
+    },
+    {
+      "start": 59.46,
+      "end": 62.05,
+      "speaker": "Ad",
+      "en": "Come to Marlboro Country.",
+      "ko": "말보로 컨트리로 오세요."
+    },
+    {
+      "start": 61.65,
+      "end": 65.97,
+      "speaker": "Reporter",
+      "en": "But towards the end of the last century, those ads were replaced by these.",
+      "ko": "하지만 지난 세기말 무렵, 그런 광고들은 이런 광고로 바뀌었습니다."
+    },
+    {
+      "start": 65.57,
+      "end": 73.77,
+      "speaker": "Anti-smoking ad",
+      "en": "We're going to leave this here for you so you can see what 1,200 people actually look like.",
+      "ko": "1,200명이 실제로 어느 정도인지 보시라고 여기 남겨 두겠습니다."
+    },
+    {
+      "start": 73.37,
+      "end": 79.37,
+      "speaker": "Reporter",
+      "en": "The smoking rate for US adults dragged down some 73% since 1965, thanks to a number of factors.",
+      "ko": "미국 성인 흡연율은 여러 요인 덕분에 1965년 이후 약 73% 떨어졌습니다."
+    },
+    {
+      "start": 78.97,
+      "end": 83.29,
+      "speaker": "Reporter",
+      "en": "Cigarette commercials banned on broadcast TV starting in the '70s.",
+      "ko": "70년대부터 지상파 TV에서 담배 광고가 금지됐고,"
+    },
+    {
+      "start": 82.89,
+      "end": 91.17,
+      "speaker": "Reporter",
+      "en": "A major tobacco lawsuit and settlement as the massive public health costs of smoking-related diseases like lung cancer were seen.",
+      "ko": "폐암 같은 흡연 관련 질병이 막대한 공중보건 비용을 낳는다는 게 드러나면서 대형 담배 소송과 합의도 있었습니다."
+    },
+    {
+      "start": 90.77,
+      "end": 94.77,
+      "speaker": "Reporter",
+      "en": "And new laws against smoking in some public places, all contributing to the decline.",
+      "ko": "일부 공공장소 흡연을 금지하는 새 법들까지 모두 흡연율 감소에 기여했습니다."
+    },
+    {
+      "start": 94.37,
+      "end": 97.33,
+      "speaker": "Former smoker (ad)",
+      "en": "I struggled with depression for years.",
+      "ko": "저는 수년간 우울증에 시달렸어요."
+    },
+    {
+      "start": 96.93,
+      "end": 100.17,
+      "speaker": "Former smoker (ad)",
+      "en": "I thought I needed cigarettes to cope.",
+      "ko": "버티려면 담배가 필요하다고 생각했죠."
+    },
+    {
+      "start": 99.77,
+      "end": 102.41,
+      "speaker": "Former smoker (ad)",
+      "en": "But then I started losing my teeth.",
+      "ko": "그런데 이가 빠지기 시작했어요."
+    },
+    {
+      "start": 102.01,
+      "end": 112.53,
+      "speaker": "Reporter",
+      "en": "A long-running ad campaign by the CDC called Tips From Former Smokers and others like it, funded by the big tobacco settlement, showed the real-life consequences of smoking.",
+      "ko": "CDC가 오래 진행한 'Tips From Former Smokers(전직 흡연자의 조언)' 같은 광고 캠페인들은 대형 담배 소송 합의금으로 운영됐고, 흡연이 실제로 낳는 결과를 보여줬습니다."
+    },
+    {
+      "start": 112.13,
+      "end": 115.65,
+      "speaker": "Reporter",
+      "en": "Gum disease, throat cancer, surgeries, and voice boxes.",
+      "ko": "잇몸병, 후두암, 수술, 그리고 인공 성대까지요."
+    },
+    {
+      "start": 115.25,
+      "end": 118.21,
+      "speaker": "Former smoker (ad)",
+      "en": "Get used to eating only soft foods.",
+      "ko": "부드러운 음식만 먹는 데 익숙해지세요."
+    },
+    {
+      "start": 117.81,
+      "end": 129.37,
+      "speaker": "Reporter",
+      "en": "The CDC estimates its ads helped more than 16.4 million people try to quit smoking and save some $7 billion in smoking-related health care costs over the years.",
+      "ko": "CDC는 이 광고들이 그동안 1,640만 명 이상의 금연 시도를 도왔고, 흡연 관련 의료비 약 70억 달러를 아꼈다고 추산합니다."
+    },
+    {
+      "start": 128.97,
+      "end": 132.05,
+      "speaker": "Reporter",
+      "en": "But while cigarette use declined, vaping and pouches surged.",
+      "ko": "하지만 담배 사용이 줄어드는 사이 전자담배와 니코틴 파우치는 급증했습니다."
+    },
+    {
+      "start": 131.65,
+      "end": 141.93,
+      "speaker": "Reporter",
+      "en": "E-cigarette use was up 567% among high school students from 2011 to 2022, according to the American Lung Association,",
+      "ko": "미국폐협회에 따르면 2011년부터 2022년까지 고등학생의 전자담배 사용은 567% 늘었고,"
+    },
+    {
+      "start": 141.53,
+      "end": 145.93,
+      "speaker": "Reporter",
+      "en": "and nicotine pouches are spiking in popularity, almost quadrupling in the last 4 years.",
+      "ko": "니코틴 파우치 인기도 치솟아 최근 4년 사이 거의 네 배가 됐습니다."
+    },
+    {
+      "start": 145.53,
+      "end": 149.37,
+      "speaker": "Reporter",
+      "en": "The FDA recently allowed some to be sold with labels saying they're safer than cigarettes.",
+      "ko": "FDA는 최근 일부 제품에 '담배보다 안전하다'는 표시를 붙여 팔 수 있도록 허용했습니다."
+    },
+    {
+      "start": 148.97,
+      "end": 153.85,
+      "speaker": "Influencer",
+      "en": "Getting outside and smoking a cigarette with your friends is better than frying your brain on social media.",
+      "ko": "SNS로 뇌를 썩히느니 친구들이랑 밖에 나가서 담배 피우는 게 더 나아요."
+    },
+    {
+      "start": 153.45,
+      "end": 159.17,
+      "speaker": "Reporter",
+      "en": "As young people are more exposed to nicotine products, they're likely seeing fewer ads against them.",
+      "ko": "젊은이들이 니코틴 제품에 더 많이 노출되는 반면, 이를 경고하는 광고는 아마 더 적게 보고 있을 겁니다."
+    },
+    {
+      "start": 158.77,
+      "end": 167.53,
+      "speaker": "Reporter",
+      "en": "Some anti-tobacco initiatives, like Tips, shut down late last year after the Trump administration's sweeping cuts to the CDC's Office on Smoking and Health,",
+      "ko": "트럼프 행정부가 CDC 흡연·건강국을 대폭 축소한 뒤, Tips 같은 일부 금연 사업은 작년 말에 중단됐습니다."
+    },
+    {
+      "start": 167.13,
+      "end": 172.73,
+      "speaker": "Reporter",
+      "en": "also pausing what anti-smoking groups say is critical funding to state tobacco control programs across the country.",
+      "ko": "이 축소로 전국 각 주의 담배 규제 프로그램에 대한 지원금도 끊겼는데, 금연 단체들은 이 돈이 꼭 필요하다고 말합니다."
+    },
+    {
+      "start": 172.33,
+      "end": 176.05,
+      "speaker": "Reporter",
+      "en": "We reached out to the White House and the CDC for comment and have not heard back.",
+      "ko": "저희는 백악관과 CDC에 입장을 요청했지만 아직 답을 받지 못했습니다."
+    },
+    {
+      "start": 175.65,
+      "end": 180.21,
+      "speaker": "Reporter",
+      "en": "20 mostly blue states are suing to block those cuts and others.",
+      "ko": "민주당 성향이 대부분인 20개 주가 이번 삭감과 다른 삭감들을 막으려고 소송을 냈습니다."
+    },
+    {
+      "start": 179.81,
+      "end": 188.05,
+      "speaker": "Reporter",
+      "en": "In a court filing earlier this year, the Department of Health said many personnel cuts at the FDA have been reversed, but no mention of the CDC office that runs Tips.",
+      "ko": "보건부는 올해 초 법원에 낸 서류에서 FDA 인력 감축 상당수를 철회했다고 밝혔지만, Tips를 운영하는 CDC 부서 얘기는 없었습니다."
+    },
+    {
+      "start": 187.65,
+      "end": 193.09,
+      "speaker": "Influencer",
+      "en": "I don't want your vape. I want to go outside in the cold and warm myself up with a cigarette.",
+      "ko": "네 전자담배는 필요 없어. 추운 데 나가서 담배 한 대로 몸 좀 녹이고 싶어."
+    },
+    {
+      "start": 192.69,
+      "end": 200.29,
+      "speaker": "Reporter",
+      "en": "It's all breathing new life into an old habit that won't seem to die. Dr. Akshay Syal, NBC News.",
+      "ko": "이 모든 게 좀처럼 사라지지 않는 오래된 습관에 새 숨을 불어넣고 있습니다. NBC 뉴스 악샤이 시알 박사였습니다."
+    },
+    {
+      "start": 199.89,
+      "end": 209.73,
+      "speaker": "Anchor",
+      "en": "We thank you for watching and remember, stay updated on breaking news and top stories on the NBC News app or watch live on our YouTube channel.",
+      "ko": "시청해 주셔서 감사합니다. 속보와 주요 뉴스는 NBC 뉴스 앱에서 확인하시거나 저희 유튜브 채널에서 생방송으로 시청하세요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "cigfluencer",
+      "category": "wordplay",
+      "meaning_ko": "담배 피우는 모습을 퍼뜨리는 인플루언서",
+      "explanation_ko": "cig(담배의 구어체 줄임말)와 influencer를 합친 신조어입니다. 자막에는 'sigfluencer'로 잘못 적혀 있습니다. 'cigs'도 cigarettes를 줄인 구어체 표현입니다.",
+      "example_en": "She went from fashion blogger to full-time cigfluencer.",
+      "example_ko": "그녀는 패션 블로거였다가 전업 시그플루언서가 됐다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "in the limelight",
+      "category": "idiom",
+      "meaning_ko": "세간의 주목을 받는",
+      "explanation_ko": "옛날 극장에서 무대 조명으로 쓰던 석회광(limelight)에서 나온 표현입니다. 대중의 관심 한가운데 있다는 뜻입니다.",
+      "example_en": "He's not used to being in the limelight.",
+      "example_ko": "그는 주목받는 데 익숙하지 않다.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "lighting up social media",
+      "category": "wordplay",
+      "meaning_ko": "SNS를 뜨겁게 달구다",
+      "explanation_ko": "light up은 '화제가 되어 들끓게 하다'라는 뜻인데, 동시에 '담배에 불을 붙이다'라는 뜻도 있습니다. 담배 기사에 맞춘 말장난입니다.",
+      "example_en": "The video is lighting up the internet.",
+      "example_ko": "그 영상이 인터넷을 달구고 있다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "call me old-fashioned",
+      "category": "idiom",
+      "meaning_ko": "구식이라고 해도 좋지만",
+      "explanation_ko": "남들이 촌스럽다고 생각할 만한 취향이나 의견을 말하기 전에 붙이는 관용 표현입니다.",
+      "example_en": "Call me old-fashioned, but I still write letters by hand.",
+      "example_ko": "구식이라 해도 할 수 없지만, 난 아직 손편지를 써.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "coming back in style",
+      "category": "idiom",
+      "meaning_ko": "다시 유행하다",
+      "explanation_ko": "in style은 '유행 중인'이라는 뜻입니다. 패션이나 트렌드가 돌아올 때 씁니다.",
+      "example_en": "Baggy jeans are coming back in style.",
+      "example_ko": "통 넓은 청바지가 다시 유행하고 있다.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "reached out to ... did not hear back",
+      "category": "news_jargon",
+      "meaning_ko": "연락했지만 답을 받지 못했다",
+      "explanation_ko": "미국 기자들이 리포트에 꼭 넣는 정형 문구입니다. reach out to는 '연락을 취하다', hear back은 '회신을 받다'라는 뜻의 구동사입니다. 반론할 기회를 줬다는 걸 보여주는 문장입니다.",
+      "example_en": "I reached out to HR, but I haven't heard back yet.",
+      "example_ko": "인사팀에 연락했는데 아직 답이 없어.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "gracing the covers of glossy magazines",
+      "category": "metaphor",
+      "meaning_ko": "고급 잡지 표지를 장식하다",
+      "explanation_ko": "grace는 '자리를 빛내다'라는 뜻입니다. glossy magazine은 광택 종이로 만든 패션·연예 잡지를 말합니다.",
+      "example_en": "She has graced the cover of Vogue three times.",
+      "example_ko": "그녀는 보그 표지를 세 번 장식했다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "Thank You for Smoking / Marlboro Country",
+      "category": "cultural",
+      "meaning_ko": "담배 업계를 풍자한 영화 / 말보로의 유명한 카우보이 광고 문구",
+      "explanation_ko": "'Thank You for Smoking'(2005)은 담배 로비스트를 풍자한 코미디 영화입니다. 'Come to Marlboro Country'는 카우보이를 내세워 흡연을 남성적이고 멋지게 포장한 전설적인 광고 문구입니다.",
+      "example_en": "The Marlboro Man became an American icon.",
+      "example_ko": "말보로 맨은 미국의 아이콘이 됐다.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "those ads replaced by these",
+      "category": "news_jargon",
+      "meaning_ko": "그 광고들이 이것들로 대체됐다",
+      "explanation_ko": "뉴스 리포트에서는 be동사를 빼고 헤드라인처럼 짧게 말하는 경우가 많습니다. 원래는 'those ads were replaced by these'입니다. 'Cigarette commercials banned...'도 같은 방식입니다.",
+      "example_en": "Schools closed across the state due to snow.",
+      "example_ko": "폭설로 주 전역 학교 휴교.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "frying your brain",
+      "category": "slang",
+      "meaning_ko": "뇌를 망가뜨리다, 머리를 썩히다",
+      "explanation_ko": "fry는 '튀기다'라는 뜻입니다. 지나친 자극으로 머리가 멍해지고 망가진다는 구어체 과장 표현입니다. 일상에서 편하게 써도 됩니다.",
+      "example_en": "Too much screen time will fry your brain.",
+      "example_ko": "화면을 너무 오래 보면 머리가 멍해져.",
+      "sentence_no": 30
+    },
+    {
+      "phrase": "sweeping cuts",
+      "category": "news_jargon",
+      "meaning_ko": "대대적인 삭감",
+      "explanation_ko": "sweeping은 '전면적인, 광범위한'이라는 뜻입니다. 정부 예산이나 인력 감축 뉴스에 자주 나옵니다.",
+      "example_en": "The company announced sweeping layoffs.",
+      "example_ko": "그 회사는 대규모 해고를 발표했다.",
+      "sentence_no": 32
+    },
+    {
+      "phrase": "blue states",
+      "category": "cultural",
+      "meaning_ko": "민주당 성향의 주",
+      "explanation_ko": "미국 선거 지도에서 민주당은 파란색, 공화당은 빨간색(red states)으로 표시하는 데서 나온 말입니다.",
+      "example_en": "Most blue states voted against the bill.",
+      "example_ko": "민주당 성향 주들 대부분이 법안에 반대했다.",
+      "sentence_no": 35
+    },
+    {
+      "phrase": "breathing new life into",
+      "category": "metaphor",
+      "meaning_ko": "~에 새로운 활력을 불어넣다",
+      "explanation_ko": "한물간 것을 되살린다는 비유입니다. 뒤의 'an old habit that won't seem to die'(좀처럼 죽지 않는 습관)와 '숨/죽음'이 대비되는 표현입니다. 흡연이 '숨'과 관련 있다는 점에서 말장난 느낌도 있습니다.",
+      "example_en": "The new director breathed new life into the old franchise.",
+      "example_ko": "새 감독이 낡은 시리즈에 새 활력을 불어넣었다.",
+      "sentence_no": 38
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "what do they all",
+      "sounds_like": "와더 데이올",
+      "tip_ko": "what의 t가 약해져 do와 붙고, do는 '더'로 약하게 발음됩니다."
+    },
+    {
+      "phrase": "It's been a while",
+      "sounds_like": "츠빈어와일",
+      "tip_ko": "It's의 i가 거의 들리지 않고, been a가 '비너'처럼 이어집니다."
+    },
+    {
+      "phrase": "We're going to leave",
+      "sounds_like": "위어 거너 리브",
+      "tip_ko": "going to가 '거너/gonna'로 줄어듭니다."
+    },
+    {
+      "phrase": "reached out to",
+      "sounds_like": "리치다웃투",
+      "tip_ko": "reached의 -ed(t 소리)가 out과 연음되어 '리치다웃'처럼 들립니다."
+    },
+    {
+      "phrase": "I want to go outside",
+      "sounds_like": "아이 워너 고 아웃사이드",
+      "tip_ko": "want to가 '워너(wanna)'로 줄어듭니다."
+    },
+    {
+      "phrase": "have not heard back",
+      "sounds_like": "해브낫 허(r)드백",
+      "tip_ko": "not의 t는 거의 소리 나지 않고 멈추기만 하며, heard의 d도 back 앞에서 약해집니다."
+    }
+  ],
+  "createdAt": "2026-12-14T03:37:22.924Z"
+}

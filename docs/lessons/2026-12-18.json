@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-18",
+  "type": "drama",
+  "topic": "New Girl",
+  "videoId": "-STtD96doeo",
+  "title": "The New Girl | MPGiS S1 | Episode 1",
+  "channel": "TheMostPopularGirls",
+  "seconds": 177,
+  "title_ko": "전학생: 화장실 서열 싸움 (MPGiS 시즌1 1화)",
+  "summary_ko": "캔자스주 오버랜드 파크의 한 고등학교. 응원단장이자 학교 퀸카인 매켄지가 '자기' 화장실에서 낯선 전학생 디안드라와 마주칩니다. 매켄지는 서열을 가르치려 들지만, 디안드라는 눈 하나 깜짝하지 않고 받아칩니다. 옆에서 친구 트리샤는 누가 '문 담당'인지에만 정신이 팔려 있습니다. 결국 디안드라는 원할 때마다 그 화장실에서 볼일을 볼 권리를 얻어 냅니다. 욕설이 아주 많은 패러디 시트콤입니다.",
+  "level": "B1",
+  "wordCount": 399,
+  "sentences": [
+    {
+      "start": 0.34,
+      "end": 11.84,
+      "speaker": "Trisha",
+      "en": "Well, then, I was all like, \"No, and then you were like, you are!\" And then he was all like, \"No, but then you are!\" And I was all like, \"I kind of am.\" So long story short, he's kind of my boyfriend right now.",
+      "ko": "그래서 내가 \"아니, 그러니까 네가 그렇다고!\" 했더니 걔가 \"아니, 그래도 네가 그렇지!\" 하는 거야. 그래서 내가 \"좀 그렇긴 하지.\" 했지. 결론만 말하면, 걔 지금 내 남친 비슷한 거야."
+    },
+    {
+      "start": 11.44,
+      "end": 14.39,
+      "speaker": "Mackenzie",
+      "en": "I am so pretty.",
+      "ko": "나 진짜 예쁘다."
+    },
+    {
+      "start": 13.99,
+      "end": 19.57,
+      "speaker": "Trisha",
+      "en": "You really are! Is there, like, cheer practice today?",
+      "ko": "진짜 예뻐! 근데 오늘 치어 연습 있나?"
+    },
+    {
+      "start": 19.17,
+      "end": 22.73,
+      "speaker": "Mackenzie",
+      "en": "Um... excuse me?",
+      "ko": "음… 저기요?"
+    },
+    {
+      "start": 22.33,
+      "end": 24.3,
+      "speaker": "Mackenzie",
+      "en": "Hello?",
+      "ko": "여보세요?"
+    },
+    {
+      "start": 23.9,
+      "end": 25.88,
+      "speaker": "Deandra",
+      "en": "What?",
+      "ko": "뭐?"
+    },
+    {
+      "start": 25.48,
+      "end": 28.74,
+      "speaker": "Mackenzie",
+      "en": "Who the fuck are you?",
+      "ko": "넌 대체 누구야?"
+    },
+    {
+      "start": 28.34,
+      "end": 30.07,
+      "speaker": "Deandra",
+      "en": "Who the fuck are you?",
+      "ko": "그러는 넌 대체 누군데?"
+    },
+    {
+      "start": 29.67,
+      "end": 31.5,
+      "speaker": "Mackenzie",
+      "en": "I asked you first.",
+      "ko": "내가 먼저 물어봤거든."
+    },
+    {
+      "start": 31.1,
+      "end": 33.3,
+      "speaker": "Deandra",
+      "en": "I asked you second.",
+      "ko": "난 두 번째로 물어봤거든."
+    },
+    {
+      "start": 32.9,
+      "end": 40.11,
+      "speaker": "Trisha",
+      "en": "Ah! Ah! She's Mackenzie Zales! Duh. Head cheerleader! Homecoming queen! Part-time model!",
+      "ko": "아! 아! 얘가 매켄지 제일스잖아! 당연하지. 응원단장! 홈커밍 퀸! 파트타임 모델!"
+    },
+    {
+      "start": 39.71,
+      "end": 41,
+      "speaker": "Deandra",
+      "en": "Oh.",
+      "ko": "아."
+    },
+    {
+      "start": 40.6,
+      "end": 43.62,
+      "speaker": "Mackenzie",
+      "en": "Who the fuck are you?!",
+      "ko": "그래서 넌 대체 누구냐고?!"
+    },
+    {
+      "start": 43.22,
+      "end": 45.75,
+      "speaker": "Deandra",
+      "en": "I'm Deandra. I'm new.",
+      "ko": "난 디안드라야. 새로 왔어."
+    },
+    {
+      "start": 45.35,
+      "end": 48.11,
+      "speaker": "Mackenzie",
+      "en": "Who the fuck let you in here?",
+      "ko": "대체 누가 널 여기 들여보냈어?"
+    },
+    {
+      "start": 47.71,
+      "end": 48.75,
+      "speaker": "Deandra",
+      "en": "Ashley.",
+      "ko": "애슐리."
+    },
+    {
+      "start": 48.35,
+      "end": 49.58,
+      "speaker": "Mackenzie",
+      "en": "Ashley who?",
+      "ko": "어느 애슐리?"
+    },
+    {
+      "start": 49.18,
+      "end": 50.92,
+      "speaker": "Deandra",
+      "en": "Ashley Kachadorian.",
+      "ko": "애슐리 카차도리안."
+    },
+    {
+      "start": 50.52,
+      "end": 54.05,
+      "speaker": "Trisha",
+      "en": "Ashley Kachadorian isn't even in charge of the door!",
+      "ko": "애슐리 카차도리안은 문 담당도 아니잖아!"
+    },
+    {
+      "start": 53.65,
+      "end": 57.91,
+      "speaker": "Mackenzie",
+      "en": "So, Deandra, let me tell you how things work here—",
+      "ko": "자, 디안드라, 여기가 어떻게 돌아가는지 알려 줄게—"
+    },
+    {
+      "start": 57.51,
+      "end": 59.75,
+      "speaker": "Deandra",
+      "en": "I already know how things work around here.",
+      "ko": "여기 어떻게 돌아가는지 이미 알거든."
+    },
+    {
+      "start": 59.35,
+      "end": 64.97,
+      "speaker": "Trisha",
+      "en": "Ashley Kachadorian is in charge of the snacks! Why is she letting people inside of the door?!",
+      "ko": "애슐리 카차도리안은 간식 담당이잖아! 걔가 왜 사람들을 들여보내?!"
+    },
+    {
+      "start": 64.57,
+      "end": 71.27,
+      "speaker": "Mackenzie",
+      "en": "This is my bathroom. This is my school. And this is me telling you that you need to learn your place.",
+      "ko": "여긴 내 화장실이야. 여긴 내 학교야. 그리고 지금 너한테 분수를 알라고 말하는 거야."
+    },
+    {
+      "start": 70.87,
+      "end": 74.5,
+      "speaker": "Deandra",
+      "en": "Guess what? I already know all those things.",
+      "ko": "근데 있잖아? 그거 다 이미 알아."
+    },
+    {
+      "start": 74.1,
+      "end": 75.29,
+      "speaker": "Mackenzie",
+      "en": "Oh, really?",
+      "ko": "아, 그래?"
+    },
+    {
+      "start": 74.89,
+      "end": 75.69,
+      "speaker": "Deandra",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "start": 75.29,
+      "end": 82.05,
+      "speaker": "Trisha",
+      "en": "Jenna Darabond is in charge of the door! What the fuck is she doing letting Ashley Kachadorian let people in?",
+      "ko": "문 담당은 제나 다라본드잖아! 걔는 대체 왜 애슐리 카차도리안이 사람들을 들여보내게 놔두는 거야?"
+    },
+    {
+      "start": 81.65,
+      "end": 84.77,
+      "speaker": "Mackenzie",
+      "en": "You're not from around here, are you, Deandra?",
+      "ko": "너 이 동네 사람 아니지, 디안드라?"
+    },
+    {
+      "start": 84.37,
+      "end": 87.05,
+      "speaker": "Deandra",
+      "en": "I just transferred from Atchison.",
+      "ko": "애치슨에서 막 전학 왔어."
+    },
+    {
+      "start": 86.65,
+      "end": 88.77,
+      "speaker": "Mackenzie",
+      "en": "Where the fuck is that?",
+      "ko": "거기가 대체 어딘데?"
+    },
+    {
+      "start": 88.37,
+      "end": 89.91,
+      "speaker": "Deandra",
+      "en": "North of Topeka. West of the 71!",
+      "ko": "토피카 북쪽. 71번 도로 서쪽!"
+    },
+    {
+      "start": 89.51,
+      "end": 96.19,
+      "speaker": "Mackenzie",
+      "en": "Well, let me tell you how things work around here in Overland Park!",
+      "ko": "그럼 여기 오버랜드 파크가 어떻게 돌아가는지 알려 줄게!"
+    },
+    {
+      "start": 95.79,
+      "end": 99.45,
+      "speaker": "Deandra",
+      "en": "I already know how things work around here in Overland Park!",
+      "ko": "여기 오버랜드 파크가 어떻게 돌아가는지 이미 알거든!"
+    },
+    {
+      "start": 99.05,
+      "end": 99.98,
+      "speaker": "Mackenzie",
+      "en": "Really?!",
+      "ko": "그래?!"
+    },
+    {
+      "start": 99.58,
+      "end": 102.83,
+      "speaker": "Deandra",
+      "en": "Yeah. Steven Carmichael told me all about it.",
+      "ko": "응. 스티븐 카마이클이 다 얘기해 줬어."
+    },
+    {
+      "start": 102.43,
+      "end": 107.65,
+      "speaker": "Trisha",
+      "en": "Is Jenna Darabond sick? Does she have mono? I feel like her dad might have died.",
+      "ko": "제나 다라본드 아픈가? 키스병 걸렸나? 왠지 걔네 아빠 돌아가셨을 것 같기도 해."
+    },
+    {
+      "start": 107.25,
+      "end": 110.91,
+      "speaker": "Mackenzie",
+      "en": "What the fuck are you doing talking to Steven Carmichael?",
+      "ko": "네가 왜 스티븐 카마이클이랑 얘기를 해?"
+    },
+    {
+      "start": 110.51,
+      "end": 113.06,
+      "speaker": "Deandra",
+      "en": "We have Algebra 2 together.",
+      "ko": "대수학 2 수업을 같이 들어."
+    },
+    {
+      "start": 112.66,
+      "end": 114.83,
+      "speaker": "Mackenzie",
+      "en": "That's my fucking boyfriend, bitch.",
+      "ko": "걔 내 남친이거든, 이 년아."
+    },
+    {
+      "start": 114.43,
+      "end": 117.42,
+      "speaker": "Deandra",
+      "en": "Oh, really? That's not what Shay Van Buren said.",
+      "ko": "아, 그래? 셰이 밴 뷰렌 말은 다르던데."
+    },
+    {
+      "start": 117.02,
+      "end": 119.18,
+      "speaker": "Mackenzie",
+      "en": "Shay Van Buren is a fucking liar!",
+      "ko": "셰이 밴 뷰렌은 완전 거짓말쟁이야!"
+    },
+    {
+      "start": 118.78,
+      "end": 122.49,
+      "speaker": "Deandra",
+      "en": "She seemed to know a lot about you and Justin Michaelson.",
+      "ko": "걔는 너랑 저스틴 마이클슨 얘기를 꽤 많이 알던데."
+    },
+    {
+      "start": 122.09,
+      "end": 128.03,
+      "speaker": "Mackenzie",
+      "en": "Okay, Deandra, just what the fuck do you want?!",
+      "ko": "좋아, 디안드라, 그래서 원하는 게 대체 뭔데?!"
+    },
+    {
+      "start": 127.63,
+      "end": 135.03,
+      "speaker": "Deandra",
+      "en": "I want to poop here. Whenever I want, for as long as I want.",
+      "ko": "여기서 똥 싸고 싶어. 내가 원할 때마다, 원하는 만큼 오래."
+    },
+    {
+      "start": 135.95,
+      "end": 141.92,
+      "speaker": "Mackenzie",
+      "en": "Fine. But know this. I do not like you.",
+      "ko": "좋아. 근데 이건 알아 둬. 난 네가 싫어."
+    },
+    {
+      "start": 141.52,
+      "end": 145.27,
+      "speaker": "Deandra",
+      "en": "I feel indifferent towards you.",
+      "ko": "난 너한테 아무 감정 없어."
+    },
+    {
+      "start": 144.87,
+      "end": 147,
+      "speaker": "Mackenzie",
+      "en": "I'll be watching you.",
+      "ko": "지켜볼 거야."
+    },
+    {
+      "start": 146.6,
+      "end": 148.59,
+      "speaker": "Deandra",
+      "en": "I'm going to poop now.",
+      "ko": "나 이제 똥 쌀 거야."
+    },
+    {
+      "start": 148.19,
+      "end": 155.59,
+      "speaker": "Trisha",
+      "en": "Wait, Jenna Depananian's dad is sick. Jenna Darabond's dad is a senator! Duh, Trisha.",
+      "ko": "잠깐, 아빠가 아픈 건 제나 데파나니안이네. 제나 다라본드 아빠는 상원의원이지! 바보야, 트리샤."
+    },
+    {
+      "start": 162.85,
+      "end": 164.15,
+      "speaker": "Deandra",
+      "en": "Owned!",
+      "ko": "내가 이겼다!"
+    },
+    {
+      "start": 163.85,
+      "end": 170.25,
+      "speaker": "Deandra",
+      "en": "Have fun smelling my poops, bitches.",
+      "ko": "내 똥 냄새 잘 맡아라, 이 년들아."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "be all like",
+      "category": "slang",
+      "meaning_ko": "~라고 하는 거야 (남의 말이나 반응을 흉내 내며 전할 때)",
+      "explanation_ko": "10대들이 대화를 실감 나게 옮길 때 쓰는 구어체 표현입니다. 'he said'를 대신해 'he was all like'라고 하고, 뒤에 그 사람의 말투나 표정까지 흉내 냅니다. 'all'을 빼고 'I was like'라고 해도 됩니다. 친구끼리만 쓰는 아주 캐주얼한 말투입니다.",
+      "example_en": "And then she was all like, \"Don't talk to me!\"",
+      "example_ko": "그랬더니 걔가 \"나한테 말 걸지 마!\" 이러는 거야.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "long story short",
+      "category": "idiom",
+      "meaning_ko": "간단히 말하면, 결론만 말하면",
+      "explanation_ko": "'to make a long story short'를 줄인 표현으로, 긴 이야기를 끊고 결론으로 넘어갈 때 씁니다. 일상 대화에서 아주 자주 쓰이고 써도 전혀 문제없습니다.",
+      "example_en": "Long story short, I missed the flight.",
+      "example_ko": "결론만 말하면, 비행기를 놓쳤어.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "kind of",
+      "category": "colloquial",
+      "meaning_ko": "좀, 약간, ~비슷한",
+      "explanation_ko": "말을 부드럽게 하거나 애매하게 흐릴 때 씁니다. 'kinda'로 발음됩니다. 'I kind of am'은 '나 좀 그렇긴 하지'라며 은근히 인정하는 말이고, 'kind of my boyfriend'는 '공식은 아니지만 남친 같은 사이'라는 뜻입니다.",
+      "example_en": "I'm kind of tired right now.",
+      "example_ko": "나 지금 좀 피곤해.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "Who the fuck are you?",
+      "category": "profanity",
+      "meaning_ko": "넌 대체 누구야? (공격적)",
+      "explanation_ko": "의문사 뒤에 'the fuck'를 넣으면 짜증이나 분노가 강해집니다(What the fuck / Where the fuck). 강한 욕설이라 처음 보는 사람에게 쓰면 바로 싸움이 될 수 있습니다. 실제로는 쓰지 마세요. 순화하고 싶다면 'Who the heck are you?'라고 하면 됩니다.",
+      "example_en": "Where the hell did you put my keys?",
+      "example_ko": "내 열쇠 대체 어디 둔 거야?",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "Duh",
+      "category": "slang",
+      "meaning_ko": "당연하지, 그것도 몰라?",
+      "explanation_ko": "너무 뻔한 걸 모르는 상대를 무시하듯 말하는 감탄사입니다. 52번 문장의 'Duh, Trisha'는 자기 실수를 깨닫고 '나 바보네' 하는 뜻입니다. 친구 사이에서 장난으로는 써도 되지만, 윗사람에게 쓰면 무례합니다.",
+      "example_en": "Of course it's cold, it's winter. Duh.",
+      "example_ko": "당연히 춥지, 겨울이잖아. 그걸 몰라?",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "Homecoming Queen",
+      "category": "cultural",
+      "meaning_ko": "홈커밍 퀸 (학교 축제에서 뽑히는 인기 여학생)",
+      "explanation_ko": "미국 고등학교와 대학교는 가을에 '홈커밍' 행사(풋볼 경기와 댄스파티)를 엽니다. 이때 투표로 킹과 퀸을 뽑는데, 'Head Cheerleader'(응원단장)와 함께 미국 학원물에서 '학교 최고 인기녀'를 나타내는 전형적인 타이틀입니다.",
+      "example_en": "She was voted homecoming queen in her senior year.",
+      "example_ko": "그녀는 고3 때 홈커밍 퀸으로 뽑혔다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "be in charge of",
+      "category": "idiom",
+      "meaning_ko": "~을 담당하다, 책임지다",
+      "explanation_ko": "이 장면에서는 친구들끼리 '문 담당', '간식 담당'처럼 역할을 나눠 놓은 게 웃음 포인트입니다. 직장에서도 아주 많이 쓰는 표현입니다.",
+      "example_en": "Who's in charge of the project?",
+      "example_ko": "이 프로젝트 담당자가 누구예요?",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "learn your place",
+      "category": "idiom",
+      "meaning_ko": "분수를 알다, 주제를 파악하다",
+      "explanation_ko": "상대에게 '너는 서열이 낮으니 까불지 마라'라고 위협하는 거만한 표현입니다. 'Know your place'라고도 합니다. 상대를 깔보는 말이라 실제로 쓰면 매우 무례합니다.",
+      "example_en": "You're new here, so learn your place.",
+      "example_ko": "넌 신입이니까 분수를 좀 알아.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "not from around here",
+      "category": "colloquial",
+      "meaning_ko": "이 동네 사람이 아닌",
+      "explanation_ko": "외지인에게 '이 근처 출신이 아니죠?'라고 묻는 흔한 표현입니다. 여기서는 텃세를 부리는 뉘앙스가 담겨 있습니다.",
+      "example_en": "You're not from around here, are you?",
+      "example_ko": "이 동네 분 아니시죠?",
+      "sentence_no": 27
+    },
+    {
+      "phrase": "Topeka / Overland Park / the 71",
+      "category": "cultural",
+      "meaning_ko": "미국 캔자스주의 지명과 고속도로",
+      "explanation_ko": "토피카는 캔자스주의 주도이고, 오버랜드 파크는 캔자스시티 근교의 교외 도시, 애치슨은 작은 시골 도시입니다. 'the 71'은 71번 고속도로를 가리킵니다. 미국 서부, 특히 캘리포니아 사람들은 고속도로 번호 앞에 'the'를 붙여 부릅니다. 시골 출신 전학생과 교외 부잣집 퀸카의 대비가 깔린 설정입니다.",
+      "example_en": "Take the 405 and get off at Sunset.",
+      "example_ko": "405번 도로 타고 가다가 선셋에서 빠져.",
+      "sentence_no": 30
+    },
+    {
+      "phrase": "mono",
+      "category": "cultural",
+      "meaning_ko": "전염성 단핵구증 (일명 '키스병')",
+      "explanation_ko": "'mononucleosis'의 줄임말입니다. 침으로 옮는 병이라 '키스병'이라고도 하며, 미국 10대 사이에 흔합니다. 몇 주씩 학교를 빠지게 되는 대표적인 병이라 학원물에 자주 나옵니다.",
+      "example_en": "He missed three weeks of school because of mono.",
+      "example_ko": "걔 키스병 때문에 학교 3주 빠졌어.",
+      "sentence_no": 35
+    },
+    {
+      "phrase": "bitch",
+      "category": "profanity",
+      "meaning_ko": "이 년, 나쁜 년 (여성을 비하하는 욕)",
+      "explanation_ko": "여성을 겨냥한 강한 욕설입니다. 친한 친구끼리 장난으로 쓰기도 하지만('bitches'), 기본적으로 매우 모욕적인 말입니다. 학습자는 실제로 쓰지 않는 게 좋습니다. 'my fucking boyfriend'의 fucking은 감정을 강하게 하는 강조어로, 역시 욕설입니다.",
+      "example_en": "(사용 비권장) Back off, he's mine.",
+      "example_ko": "물러서, 걔 내 거야.",
+      "sentence_no": 38
+    },
+    {
+      "phrase": "poop",
+      "category": "colloquial",
+      "meaning_ko": "똥, 똥 싸다",
+      "explanation_ko": "아이 같은 구어체 단어로, 명사와 동사로 모두 씁니다. 욕은 아니지만 유치한 말이라 공식적인 자리에서는 쓰지 않습니다. 정중하게는 'use the restroom'이라고 합니다. 'poops'라고 복수형을 쓴 것도 웃음 포인트입니다.",
+      "example_en": "The dog pooped on the carpet again.",
+      "example_ko": "개가 또 카펫에 똥 쌌어.",
+      "sentence_no": 43
+    },
+    {
+      "phrase": "I'll be watching you.",
+      "category": "idiom",
+      "meaning_ko": "지켜볼 거야 (경고)",
+      "explanation_ko": "'네 행동을 감시하겠다, 까불지 마라'라는 경고성 대사입니다. 영화에서 자주 나오는 표현입니다.",
+      "example_en": "Don't try anything funny. I'll be watching you.",
+      "example_ko": "수작 부릴 생각 마. 지켜볼 거야.",
+      "sentence_no": 46
+    },
+    {
+      "phrase": "Owned!",
+      "category": "slang",
+      "meaning_ko": "완전 박살 냈다! 내가 이겼다!",
+      "explanation_ko": "게임 문화에서 나온 속어로, 상대를 완전히 이기거나 망신을 줬을 때 외칩니다. 'pwned'라고도 씁니다. 친구끼리 장난으로 쓰기에는 괜찮습니다.",
+      "example_en": "He tried to argue with her and got totally owned.",
+      "example_ko": "걔가 그녀한테 따지려다 완전 털렸어.",
+      "sentence_no": 49
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "kind of",
+      "sounds_like": "카인더 (kinda)",
+      "tip_ko": "of가 약해져 '어'로만 남고 kind의 d와 이어집니다. 'kinda my boyfriend'처럼 한 덩어리로 말해 보세요."
+    },
+    {
+      "phrase": "Who the fuck are you?",
+      "sounds_like": "후더퍽카유",
+      "tip_ko": "the는 '더'로 아주 약하고 짧게 말합니다. fuck의 k가 are에 붙어 '퍽카'처럼 이어집니다. 강세는 fuck와 you에 둡니다."
+    },
+    {
+      "phrase": "let me tell you",
+      "sounds_like": "레미텔류 (lemme tell ya)",
+      "tip_ko": "let me가 '레미'로 줄어듭니다. tell you는 l과 y가 붙어 '텔류'처럼 들립니다."
+    },
+    {
+      "phrase": "What the fuck are you doing",
+      "sounds_like": "워더퍽카유두인",
+      "tip_ko": "What의 t는 거의 들리지 않습니다. doing의 -ing은 '-인'으로 약하게 끝납니다."
+    },
+    {
+      "phrase": "I'm going to poop now",
+      "sounds_like": "아임거나 풉 나우 (gonna)",
+      "tip_ko": "going to가 'gonna'로 줄어듭니다. 무심하고 담담한 톤을 그대로 흉내 내 보세요."
+    },
+    {
+      "phrase": "Not from around here, are you",
+      "sounds_like": "낫프럼어라운히어, 아유",
+      "tip_ko": "from around가 '프러머라운'처럼 이어집니다. 문장 끝 'are you?'는 끝을 내려 말해 확인하는 느낌을 줍니다."
+    }
+  ],
+  "createdAt": "2026-12-14T03:35:48.063Z"
+}

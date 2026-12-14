@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-17",
+  "type": "news",
+  "topic": "airline flights",
+  "videoId": "ka3ZSvPr6Nw",
+  "title": "American Airlines CEO Robert Isom on Q3 results: Rising fuel costs are the main issue",
+  "channel": "CNBC Television",
+  "seconds": 268,
+  "title_ko": "아메리칸항공 CEO 로버트 아이섬의 3분기 실적 인터뷰: \"문제는 연료비 상승\"",
+  "summary_ko": "CNBC 기자 필 레보가 아메리칸항공 CEO 로버트 아이섬을 인터뷰합니다. 3분기 손실이 예상보다 컸고, 연간 실적 전망도 적자로 바뀌었습니다. 아이섬은 사상 최대 매출을 강조하면서 적자의 원인은 연료비라고 설명합니다. 기자는 경쟁사 델타·유나이티드는 흑자인 점, 운항 공급(capacity)이 지나치게 많다는 비판을 차례로 따집니다. 아이섬은 내년 공급 증가 속도를 크게 늦추겠다고 답합니다. 끝으로 일론 머스크의 스타링크와 계속 거래할지 묻자, 고객이 원하는 최고의 기내 와이파이를 위해 스타링크를 쓰겠다고 밝힙니다.",
+  "level": "C1",
+  "wordCount": 921,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 5.77,
+      "speaker": "Phil LeBeau",
+      "en": "And we are here. Robert Isom, CEO of American Airlines. You reported Q3 results,",
+      "ko": "연결됐습니다. 아메리칸항공의 로버트 아이섬 CEO입니다. 3분기 실적을 발표하셨는데요,"
+    },
+    {
+      "start": 5.37,
+      "end": 13.29,
+      "speaker": "Phil LeBeau",
+      "en": "a wider-than-expected loss for the third quarter, but it's the guidance where you are now forecasting a full-year loss.",
+      "ko": "3분기 손실이 예상보다 컸습니다. 하지만 더 눈에 띄는 건 실적 전망인데, 이제 연간 적자를 예상하고 계시죠."
+    },
+    {
+      "start": 12.89,
+      "end": 23.49,
+      "speaker": "Phil LeBeau",
+      "en": "What do you say to investors who will look at this and they'll say, \"This is not good enough. You were forecasting in July maybe a slight profit to a slight loss, but now it's going to be a deeper loss\"?",
+      "ko": "이걸 보고 \"이걸로는 부족하다. 7월에는 소폭 흑자에서 소폭 적자 정도를 예상하더니, 이제는 적자가 더 커지지 않느냐\"고 할 투자자들에게 뭐라고 하시겠습니까?"
+    },
+    {
+      "start": 23.09,
+      "end": 36.57,
+      "speaker": "Robert Isom",
+      "en": "Well, Phil, I'd start with this: record revenue and record revenue growth. And I want to shout out to our team under some really trying circumstances during the third quarter. They produced just a fantastic product for our customers.",
+      "ko": "필, 먼저 이것부터 말씀드리죠. 사상 최대 매출에 사상 최대 매출 성장입니다. 3분기에 정말 힘든 여건 속에서도 애써 준 우리 직원들에게 고맙다는 말을 하고 싶습니다. 고객들에게 정말 훌륭한 서비스를 제공했어요."
+    },
+    {
+      "start": 36.17,
+      "end": 55.89,
+      "speaker": "Robert Isom",
+      "en": "Now, in regard to the financial results, it's all fuel. That's the issue. Fuel in the third quarter up $1.9 billion. As we look out into the fourth quarter, up $2.8 billion. $7 billion more this year. I'm really pleased with the revenue growth. It shows that the initiatives that we're focused on are working.",
+      "ko": "재무 실적 얘기를 하자면, 전부 연료비 때문입니다. 그게 문제예요. 3분기 연료비가 19억 달러 늘었고, 4분기에는 28억 달러 늘어날 걸로 봅니다. 올해만 70억 달러가 더 드는 거죠. 매출 성장에는 정말 만족합니다. 저희가 집중하는 전략들이 효과를 내고 있다는 뜻이니까요."
+    },
+    {
+      "start": 55.49,
+      "end": 57.37,
+      "speaker": "Phil LeBeau",
+      "en": "But, you know, people will look at this.",
+      "ko": "하지만 사람들은 이렇게 볼 겁니다."
+    },
+    {
+      "start": 56.97,
+      "end": 68.65,
+      "speaker": "Phil LeBeau",
+      "en": "Everybody's had fuel in the airline industry. Your two main competitors, Delta and United, they have fuel as well, but they turned a profit. People will look at this and they'll say, \"What are they doing that you're not doing?\"",
+      "ko": "항공업계는 모두 연료비 부담을 겪었습니다. 두 주요 경쟁사인 델타와 유나이티드도 마찬가지인데, 그 회사들은 흑자를 냈죠. 사람들은 \"저 회사들은 하는데 아메리칸은 못 하는 게 뭐냐\"고 물을 겁니다."
+    },
+    {
+      "start": 68.25,
+      "end": 70.41,
+      "speaker": "Robert Isom",
+      "en": "Phil, we all start from different spots.",
+      "ko": "필, 출발점이 다 다릅니다."
+    },
+    {
+      "start": 70.01,
+      "end": 76.33,
+      "speaker": "Robert Isom",
+      "en": "We came into this year not producing as much profitability. We've had a longer recovery from the pandemic.",
+      "ko": "저희는 올해를 시작할 때부터 수익성이 그만큼 높지 않았습니다. 팬데믹에서 회복하는 데도 더 오래 걸렸고요."
+    },
+    {
+      "start": 75.93,
+      "end": 93.73,
+      "speaker": "Robert Isom",
+      "en": "But as I take a look out into the future, what we're doing is we're focusing on the right things. Our unit revenue increased, especially as we reestablished our network. I'm very pleased. And our cost performance has been the best in the business. So if you take a look at the differential between that unit revenue growth and CASM-ex, you'll see that we're making up ground.",
+      "ko": "하지만 앞을 내다보면 저희는 옳은 일에 집중하고 있습니다. 특히 노선망을 재구축하면서 단위 매출이 늘었어요. 아주 만족합니다. 비용 관리도 업계 최고 수준이고요. 단위 매출 성장률과 CASM-ex(연료비 제외 좌석마일당 비용)의 차이를 보시면 격차를 좁히고 있다는 걸 아실 겁니다."
+    },
+    {
+      "start": 93.33,
+      "end": 106.69,
+      "speaker": "Phil LeBeau",
+      "en": "You are making up ground, but some look at your network and they say, \"You still have too much capacity. You've got too many flights that are either low-margin or frankly not terribly profitable, and you should be eliminating them.\" What do you say to that?",
+      "ko": "격차를 좁히고는 있지만, 노선망을 보고 \"여전히 공급이 너무 많다. 마진이 낮거나 솔직히 별로 수익이 안 나는 항공편이 너무 많으니 없애야 한다\"고 말하는 사람들도 있습니다. 여기에 뭐라고 하시겠습니까?"
+    },
+    {
+      "start": 106.29,
+      "end": 134.17,
+      "speaker": "Robert Isom",
+      "en": "Well, one of our four pillars: growing back our network. We've grown less than the other major network carriers since the pandemic. And what this is is just reestablishing. So whether it's getting back in Chicago, building our network back in Miami, in Philadelphia, this is all about making sure that we have a network that is the leading network for North America. And that is something I'm really pleased that we have in place. And it is a driver of what we see going forward.",
+      "ko": "저희 4대 핵심 전략 중 하나가 노선망 복원입니다. 팬데믹 이후 저희는 다른 대형 항공사들보다 덜 성장했어요. 그러니 지금은 원래 자리를 되찾는 과정일 뿐입니다. 시카고에 다시 자리 잡는 일이든, 마이애미와 필라델피아에서 노선망을 다시 키우는 일이든, 모두 북미 최고의 노선망을 갖추려는 겁니다. 그걸 갖춰 놓은 게 정말 만족스럽고, 앞으로의 성장도 그게 이끌 겁니다."
+    },
+    {
+      "start": 133.77,
+      "end": 137.33,
+      "speaker": "Phil LeBeau",
+      "en": "Capacity cuts, or not as much as some people would like you to do?",
+      "ko": "그럼 공급을 줄이시겠다는 건가요, 아니면 일부에서 바라는 만큼은 아니라는 건가요?"
+    },
+    {
+      "start": 136.93,
+      "end": 159.61,
+      "speaker": "Robert Isom",
+      "en": "Oh, as we look into the next year, we've reestablished ourselves. And as I look at capacity and think about GDP, I think about fuel prices, I think about customer demand and competitive dynamics. And we're going to materially decelerate in terms of growth. We'll have more to say about that as we get into the first quarter, but you can expect my bias in terms of capacity is to the downside.",
+      "ko": "내년을 보면 저희는 이미 제자리를 되찾았습니다. 공급을 정할 때 저는 GDP, 연료 가격, 고객 수요, 경쟁 구도를 함께 봅니다. 그래서 성장 속도를 크게 늦출 겁니다. 1분기에 들어서면 더 자세히 말씀드리겠지만, 공급은 줄이는 쪽으로 기울어 있다고 보셔도 됩니다."
+    },
+    {
+      "start": 159.21,
+      "end": 165.05,
+      "speaker": "Phil LeBeau",
+      "en": "Are you planning for oil to stay at these levels into the first quarter, if not the first half of the year?",
+      "ko": "유가가 상반기까지는 아니더라도 1분기까지는 지금 수준에 머물 걸로 보고 계획을 세우고 계신가요?"
+    },
+    {
+      "start": 164.65,
+      "end": 173.73,
+      "speaker": "Robert Isom",
+      "en": "The biggest issue that we've dealt with is not that oil prices or fuel prices are high. Jet fuel prices are high. That's not the biggest issue.",
+      "ko": "저희가 겪은 가장 큰 문제는 유가나 연료 가격이 높다는 게 아닙니다. 항공유 가격이 높긴 하죠. 하지만 그게 가장 큰 문제는 아닙니다."
+    },
+    {
+      "start": 173.33,
+      "end": 216.81,
+      "speaker": "Robert Isom",
+      "en": "It's the volatility, and that we've been catching up. If we had talked, you know, two months ago, three months ago, we were expecting profitability in the fourth quarter, significant profitability in the fourth quarter, but things have changed greatly. So, as we look out into the new year, yes, I think that fuel prices are going to be higher longer, but we adjust to that. And so, whether it's capacity and better matching supply and demand, or giving our customers something that they are willing and want to pay more for, that's what we're all about. And whether it's our network, our customer experience, where you've seen we've invested in Starlink and seatback video, the drive to premium revenue, and, you know, that is something that is certainly producing results, and ultimately having the industry's leading loyalty program.",
+      "ko": "문제는 변동성이고, 저희가 계속 뒤따라가며 대응해 왔다는 겁니다. 두세 달 전에 이야기를 나눴다면 4분기 흑자, 그것도 상당한 흑자를 예상한다고 했을 거예요. 그런데 상황이 크게 바뀌었습니다. 그래서 새해를 내다보면 연료 가격이 더 오래 높은 수준에 머물 거라고 봅니다. 하지만 저희는 거기에 맞춰 조정합니다. 공급을 조정해 수요와 공급을 더 잘 맞추든, 고객이 기꺼이 돈을 더 내고 싶어 할 서비스를 제공하든, 그게 저희가 하는 일입니다. 노선망이든, 스타링크와 좌석 모니터에 투자한 고객 경험이든, 프리미엄 매출 확대든 모두 분명히 성과를 내고 있습니다. 그리고 궁극적으로는 업계 최고의 마일리지 프로그램을 갖추는 것이죠."
+    },
+    {
+      "start": 216.41,
+      "end": 236.93,
+      "speaker": "Phil LeBeau",
+      "en": "You mentioned Starlink. As you roll it out and add it to your fleet over the next year, given the reporting that the Wall Street Journal did regarding the Ukraine war and questions about who slowed down the Starlink service and whether it was ordered by Elon Musk. Again, that's a report. Elon Musk said, \"No, you know, this is not me who did this.\"",
+      "ko": "스타링크를 말씀하셨는데요. 내년에 걸쳐 스타링크를 보유 항공기에 도입하실 텐데, 월스트리트저널이 우크라이나 전쟁과 관련해 보도한 내용이 있습니다. 누가 스타링크 서비스 속도를 늦췄는지, 일론 머스크가 지시한 건 아닌지 하는 의문이죠. 다시 말하지만 어디까지나 보도 내용이고, 머스크는 \"아니다, 내가 한 게 아니다\"라고 했습니다."
+    },
+    {
+      "start": 236.53,
+      "end": 241.17,
+      "speaker": "Phil LeBeau",
+      "en": "But it raises the question, are you comfortable doing business with Starlink?",
+      "ko": "그래도 이런 의문이 생깁니다. 스타링크와 거래하는 게 괜찮으신가요?"
+    },
+    {
+      "start": 240.77,
+      "end": 258.61,
+      "speaker": "Robert Isom",
+      "en": "America has always been the leader in satellite Wi-Fi. We've had more aircraft equipped with satellite Wi-Fi than anybody for longer. As we take a look forward, our customers, they want connectivity. They demand it. And this is something that we are going to make sure that our customers have the best product in the marketplace.",
+      "ko": "아메리칸은 늘 위성 와이파이 분야의 선두였습니다. 위성 와이파이를 단 항공기도 어느 회사보다 많았고, 더 오래전부터 운영했죠. 앞으로를 보면 고객들은 인터넷 연결을 원합니다. 당연히 요구하죠. 그래서 저희 고객들이 시장 최고의 서비스를 누리도록 반드시 챙길 겁니다."
+    },
+    {
+      "start": 258.21,
+      "end": 259.65,
+      "speaker": "Phil LeBeau",
+      "en": "And that means Starlink?",
+      "ko": "그게 스타링크라는 말씀이죠?"
+    },
+    {
+      "start": 259.25,
+      "end": 261.09,
+      "speaker": "Robert Isom",
+      "en": "Starlink.",
+      "ko": "스타링크입니다."
+    },
+    {
+      "start": 260.69,
+      "end": 269.41,
+      "speaker": "Phil LeBeau",
+      "en": "All right, Robert Isom, CEO of American Airlines. Curveball, it came to us faster than we expected. Guys, we will send it back to you.",
+      "ko": "네, 지금까지 아메리칸항공의 로버트 아이섬 CEO였습니다. 예상치 못한 변수가 생겨서 생각보다 일찍 마무리하게 됐네요. 스튜디오로 다시 넘기겠습니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "guidance",
+      "category": "news_jargon",
+      "meaning_ko": "(기업의) 실적 전망치",
+      "explanation_ko": "경제 뉴스에서 guidance는 '지도'가 아니라 회사가 직접 발표하는 앞으로의 매출·이익 예상치를 뜻합니다. 'raise/cut guidance'(전망치를 올리다/내리다)라는 표현이 자주 나옵니다.",
+      "example_en": "The company cut its full-year guidance after a weak quarter.",
+      "example_ko": "그 회사는 분기 실적이 부진하자 연간 실적 전망치를 낮췄다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "shout out to",
+      "category": "colloquial",
+      "meaning_ko": "~에게 공개적으로 감사나 칭찬을 전하다",
+      "explanation_ko": "원래 힙합·방송 문화에서 온 구어체 표현입니다. 이제는 CEO가 공식 인터뷰에서 직원을 칭찬할 때도 쓸 만큼 흔합니다. 명사로는 'a shout-out'이라고 씁니다.",
+      "example_en": "I want to give a shout-out to my team for their hard work.",
+      "example_ko": "열심히 해 준 우리 팀에게 고맙다는 말을 전하고 싶어요.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "trying circumstances",
+      "category": "idiom",
+      "meaning_ko": "힘들고 고된 상황",
+      "explanation_ko": "여기서 trying은 '시도하는'이 아니라 '사람을 지치게 하는, 힘든'이라는 형용사입니다. 'trying times'(힘든 시기)도 같은 뜻으로 자주 씁니다.",
+      "example_en": "The nurses did amazing work under very trying circumstances.",
+      "example_ko": "간호사들은 매우 힘든 상황에서도 놀라운 일을 해냈다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "it's all fuel",
+      "category": "colloquial",
+      "meaning_ko": "전부 연료비 탓이다",
+      "explanation_ko": "'It's all + 명사'는 '원인은 오로지 그것 하나'라고 딱 잘라 말하는 구어체 표현입니다. 경영진이 다른 문제는 없다고 선을 그을 때 자주 씁니다.",
+      "example_en": "Sales are fine. The drop in profit? It's all shipping costs.",
+      "example_ko": "판매는 괜찮아요. 이익이 준 건 전부 운송비 때문이에요.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "turn a profit",
+      "category": "news_jargon",
+      "meaning_ko": "흑자를 내다, 이익을 내다",
+      "explanation_ko": "경제 뉴스에서 자주 쓰는 고정 표현으로, 'make a profit'과 같은 뜻입니다. 특히 적자에서 흑자로 돌아섰을 때 많이 씁니다.",
+      "example_en": "The startup finally turned a profit in its fifth year.",
+      "example_ko": "그 스타트업은 5년 차에 마침내 흑자를 냈다.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "start from different spots",
+      "category": "metaphor",
+      "meaning_ko": "출발점(조건)이 서로 다르다",
+      "explanation_ko": "달리기 출발선에 빗댄 표현입니다. 처음부터 형편이 달랐으니 단순 비교는 공정하지 않다고 반박할 때 씁니다.",
+      "example_en": "Don't compare yourself to him. You two started from different spots.",
+      "example_ko": "그 사람이랑 비교하지 마. 둘은 출발점이 달랐잖아.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "make up ground",
+      "category": "idiom",
+      "meaning_ko": "뒤처진 격차를 좁히다, 따라잡다",
+      "explanation_ko": "경주에서 뒤처진 거리(ground)를 만회한다는 비유입니다. 'gain ground', 'lose ground'와 함께 비즈니스 뉴스에서 자주 나옵니다.",
+      "example_en": "We fell behind early, but we're making up ground fast.",
+      "example_ko": "초반엔 뒤처졌지만 빠르게 따라잡고 있어요.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "CASM-ex",
+      "category": "news_jargon",
+      "meaning_ko": "연료비를 제외한 좌석마일당 비용",
+      "explanation_ko": "Cost per Available Seat Mile excluding fuel의 줄임말로, 항공업계의 핵심 비용 지표입니다. 좌석 하나를 1마일 운항하는 데 드는 비용에서 연료비를 뺀 값이에요. 그래서 '캐즘 엑스'라고 읽습니다.",
+      "example_en": "The airline kept its CASM-ex flat despite higher labor costs.",
+      "example_ko": "그 항공사는 인건비가 올랐는데도 CASM-ex를 그대로 유지했다.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "capacity",
+      "category": "news_jargon",
+      "meaning_ko": "(항공사의) 공급 좌석 규모, 운항 공급량",
+      "explanation_ko": "항공업계에서 capacity는 단순한 '용량'이 아니라 항공사가 시장에 내놓는 좌석·운항편의 총량을 뜻합니다. 'capacity cuts'는 운항편을 줄인다는 뜻입니다.",
+      "example_en": "Airlines are trimming capacity for the winter season.",
+      "example_ko": "항공사들이 겨울 시즌 운항 공급을 줄이고 있다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "pillars",
+      "category": "metaphor",
+      "meaning_ko": "(전략의) 핵심 축, 기둥",
+      "explanation_ko": "건물을 받치는 기둥에 빗대어 회사 전략의 핵심 요소를 말합니다. 'our four pillars'처럼 경영진이 즐겨 쓰는 기업 용어입니다.",
+      "example_en": "Customer service is one of the three pillars of our strategy.",
+      "example_ko": "고객 서비스는 우리 전략의 세 가지 핵심 축 중 하나입니다.",
+      "sentence_no": 11
+    },
+    {
+      "phrase": "my bias is to the downside",
+      "category": "news_jargon",
+      "meaning_ko": "(수치를) 줄이는 쪽으로 기울어 있다",
+      "explanation_ko": "여기서 bias는 '편견'이 아니라 '어느 쪽으로 기울어진 성향'이라는 뜻입니다. 금융·경영 화법으로, 아직 확정은 아니지만 줄일 가능성이 높다고 돌려 말하는 표현이에요. 반대말은 'to the upside'입니다.",
+      "example_en": "Our bias on interest rates is to the downside.",
+      "example_ko": "금리에 대해 저희는 인하 쪽으로 기울어 있습니다.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "materially decelerate",
+      "category": "news_jargon",
+      "meaning_ko": "상당한 폭으로 둔화시키다",
+      "explanation_ko": "materially는 '물질적으로'가 아니라 '의미 있는 수준으로, 상당히'라는 뜻의 기업·법률 용어입니다. 투자자에게 의미 있는 규모라는 뉘앙스가 담겨 있습니다.",
+      "example_en": "Revenue growth materially slowed in the second half.",
+      "example_ko": "하반기에 매출 성장이 상당히 둔화됐다.",
+      "sentence_no": 13
+    },
+    {
+      "phrase": "higher (for) longer",
+      "category": "news_jargon",
+      "meaning_ko": "높은 수준이 더 오래 지속되는",
+      "explanation_ko": "원래 'higher for longer'는 고금리가 오래 간다는 뜻의 경제 유행어입니다. 여기서는 연료 가격이 높은 상태로 오래 갈 거라는 의미로 썼습니다.",
+      "example_en": "Markets are bracing for rates to stay higher for longer.",
+      "example_ko": "시장은 금리가 높은 수준에서 더 오래 유지될 것에 대비하고 있다.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "roll out",
+      "category": "phrasal_verb",
+      "meaning_ko": "(새 서비스나 제품을) 단계적으로 도입하다, 출시하다",
+      "explanation_ko": "새 서비스나 제품을 순차적으로 선보일 때 쓰는 구동사입니다. 명사형은 'rollout'(도입, 출시)입니다.",
+      "example_en": "The bank will roll out the new app next month.",
+      "example_ko": "그 은행은 다음 달 새 앱을 출시한다.",
+      "sentence_no": 17
+    },
+    {
+      "phrase": "raises the question",
+      "category": "idiom",
+      "meaning_ko": "~라는 의문을 불러일으키다",
+      "explanation_ko": "기자가 민감한 질문을 꺼낼 때 자주 쓰는 표현입니다. '자연스럽게 이런 의문이 생긴다'며 질문을 부드럽게 던지는 방식이죠.",
+      "example_en": "The delay raises the question of whether the project is still on track.",
+      "example_ko": "이번 지연으로 프로젝트가 제대로 진행되고 있는지 의문이 생긴다.",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "Curveball",
+      "category": "metaphor",
+      "meaning_ko": "예상치 못한 변수, 돌발 상황",
+      "explanation_ko": "야구의 커브볼에서 온 비유로, 생각지 못한 일이 갑자기 생겼다는 뜻입니다. 'throw someone a curveball'이라고도 씁니다. 여기서는 생방송 진행이 예상보다 빨리 끝난 상황을 말합니다.",
+      "example_en": "Life threw me a curveball when I lost my job.",
+      "example_ko": "직장을 잃었을 때 인생이 예상치 못한 변수를 던졌다.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "send it back to you",
+      "category": "news_jargon",
+      "meaning_ko": "(방송을) 스튜디오로 넘기다",
+      "explanation_ko": "현장 기자가 중계를 마치고 진행자나 스튜디오에 방송을 다시 넘길 때 쓰는 생방송 표현입니다. 'Back to you'라고 짧게 말하기도 합니다.",
+      "example_en": "That's all from here. Back to you in the studio.",
+      "example_ko": "여기서는 여기까지입니다. 스튜디오로 넘기겠습니다.",
+      "sentence_no": 22
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "What do you say",
+      "sounds_like": "와러유 쎄이 (wha-dya say)",
+      "tip_ko": "What의 t가 약화되고 do you가 '댜/러유'처럼 뭉개져서 한 덩어리로 빠르게 발음됩니다."
+    },
+    {
+      "phrase": "want to shout out",
+      "sounds_like": "워너 샤우라웃",
+      "tip_ko": "want to는 '워너'로 줄고, shout out은 t가 모음 사이에서 굴러 '샤우라웃'처럼 이어집니다."
+    },
+    {
+      "phrase": "going to be",
+      "sounds_like": "거너 비 (gonna be)",
+      "tip_ko": "뉴스 인터뷰에서도 going to는 거의 항상 gonna로 줄어듭니다. 'it's gonna be a deeper loss'처럼 리듬을 살려 보세요."
+    },
+    {
+      "phrase": "turned a profit",
+      "sounds_like": "턴더 프라핏",
+      "tip_ko": "turned의 -ed(d)가 a와 이어져 '턴더'가 되고, profit의 끝 t는 거의 들리지 않습니다."
+    },
+    {
+      "phrase": "look at this",
+      "sounds_like": "루깥디스",
+      "tip_ko": "look의 k가 at과 연음되고 at의 t는 멈추듯 삼켜집니다. 'people will look at this'가 여러 번 나오니 반복해서 연습하세요."
+    },
+    {
+      "phrase": "making up ground",
+      "sounds_like": "메이끼넙 그라운",
+      "tip_ko": "making의 -ing가 up과 연결되어 '메이끼넙'이 되고, ground의 d는 약하게 끝납니다."
+    }
+  ],
+  "createdAt": "2026-12-14T03:34:24.281Z"
+}
