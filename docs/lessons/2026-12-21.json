@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-21",
+  "type": "news",
+  "topic": "space exploration NASA",
+  "videoId": "2u_3QG0gguI",
+  "title": "NASA Prepares to Launch the Most Advanced Telescope Ever Built",
+  "channel": "TODAY",
+  "seconds": 206,
+  "title_ko": "NASA, 역대 최첨단 우주망원경 '로먼' 발사 준비",
+  "summary_ko": "NASA가 발사 30일을 앞둔 낸시 그레이스 로먼 우주망원경을 소개하는 TODAY 리포트입니다. 허블보다 시야가 100배 넓어 수십억 개의 별과 수백만 개의 은하를 관측할 수 있고, 지구에서 100만 마일 떨어진 L2 궤도에서 매일 약 1테라바이트의 데이터를 보낼 예정입니다. 첫 이미지는 2027년 초에 나올 것으로 예상되며, 마지막에는 스튜디오 진행자들이 '필름 현상'을 두고 농담을 주고받습니다.",
+  "level": "B2",
+  "wordCount": 608,
+  "sentences": [
+    {
+      "start": 0.25,
+      "end": 9.01,
+      "speaker": "Correspondent",
+      "en": "Thirty days and counting until NASA launches a new deep space telescope that could literally rewrite astronomy textbooks,",
+      "ko": "NASA가 천문학 교과서를 말 그대로 다시 쓰게 할 수도 있는 새로운 심우주 망원경을 발사하기까지 이제 30일 남았습니다."
+    },
+    {
+      "start": 8.61,
+      "end": 28.13,
+      "speaker": "Correspondent",
+      "en": "unveiling new celestial objects and shedding light on the universe's mysteries, including dark matter, dark energy, exoplanets, virtually anything from our solar system to galaxies at the very edge of the universe, and upending everything we think we know about the universe.",
+      "ko": "이 망원경은 새로운 천체들을 드러내고, 암흑물질과 암흑에너지, 외계행성 등 태양계부터 우주 맨 끝의 은하까지 사실상 모든 우주의 수수께끼를 밝혀내며, 우리가 우주에 대해 안다고 생각하는 모든 것을 뒤집을 수 있습니다."
+    },
+    {
+      "start": 27.73,
+      "end": 39.05,
+      "speaker": "Scientist",
+      "en": "We're very likely to demonstrate that our standard model is wrong and to set ourselves on a path to figuring out: how does our universe really work?",
+      "ko": "우리는 기존의 표준 모형이 틀렸다는 걸 입증하게 될 가능성이 매우 높고, 우주가 실제로 어떻게 돌아가는지 밝혀내는 길로 들어서게 될 겁니다."
+    },
+    {
+      "start": 38.65,
+      "end": 47.05,
+      "speaker": "Correspondent",
+      "en": "We went into the NASA clean room to see the Roman telescope up close before NASA shipped it to Florida. Make no mistake,",
+      "ko": "저희는 NASA가 로먼 망원경을 플로리다로 보내기 전에 NASA 클린룸에 들어가 망원경을 가까이서 봤습니다. 분명히 말씀드리자면,"
+    },
+    {
+      "start": 46.65,
+      "end": 68.49,
+      "speaker": "Correspondent",
+      "en": "this telescope is going to revolutionize our understanding of the stars because its field of view is 100 times greater than that of Hubble. So that will allow it to see thousands of planets, millions of galaxies, billions, billions of stars that we have no idea are even out there.",
+      "ko": "이 망원경은 별에 대한 우리의 이해를 완전히 바꿔 놓을 겁니다. 시야가 허블보다 100배 넓기 때문이죠. 그래서 수천 개의 행성, 수백만 개의 은하, 그리고 존재하는지조차 몰랐던 수십억, 수십억 개의 별을 볼 수 있게 됩니다."
+    },
+    {
+      "start": 68.09,
+      "end": 75.69,
+      "speaker": "NASA Official",
+      "en": "I mean, this is going to be the greatest exploration asset that we've ever put into space right now, and it's, it's just, it's just the beginning.",
+      "ko": "그러니까, 이건 지금까지 우리가 우주에 보낸 것 중 최고의 탐사 자산이 될 거예요. 그리고 이건 그냥, 그냥 시작일 뿐입니다."
+    },
+    {
+      "start": 75.29,
+      "end": 82.29,
+      "speaker": "Correspondent",
+      "en": "Named after NASA's first chief astronomer, the Roman telescope is slated to launch on August 30th. It'll",
+      "ko": "NASA 최초의 수석 천문학자의 이름을 딴 로먼 망원경은 8월 30일에 발사될 예정입니다."
+    },
+    {
+      "start": 81.89,
+      "end": 91.29,
+      "speaker": "Correspondent",
+      "en": "take 30 days to get to its proper orbit, called L2, a million miles away, so Earth won't block its view. And then it",
+      "ko": "100만 마일 떨어진 L2라는 제 궤도까지 가는 데 30일이 걸리는데, 그곳에서는 지구가 시야를 가리지 않습니다."
+    },
+    {
+      "start": 90.89,
+      "end": 96.97,
+      "speaker": "Correspondent",
+      "en": "will begin opening our eyes to a galaxy and universe we barely understand. Over",
+      "ko": "그런 다음 우리가 거의 이해하지 못하는 은하와 우주에 대해 눈을 뜨게 해 주기 시작할 겁니다."
+    },
+    {
+      "start": 96.57,
+      "end": 112.97,
+      "speaker": "Correspondent",
+      "en": "the first five years, Roman will capture 50 times as many images as the Hubble telescope captured in three decades, streaming a massive amount of data and images back to Earth, too many for any one person to survey them all.",
+      "ko": "처음 5년 동안 로먼은 허블 망원경이 30년간 찍은 것의 50배나 되는 이미지를 촬영해 엄청난 양의 데이터와 이미지를 지구로 전송하게 되는데, 한 사람이 다 살펴보기엔 너무 많은 양입니다."
+    },
+    {
+      "start": 112.57,
+      "end": 117.29,
+      "speaker": "NASA Official",
+      "en": "We're talking about sending about 1 terabyte of data down to the ground every day.",
+      "ko": "매일 약 1테라바이트의 데이터를 지상으로 보내는 셈입니다."
+    },
+    {
+      "start": 116.89,
+      "end": 126.29,
+      "speaker": "NASA Official",
+      "en": "This is, this is kind of like streaming a million songs from a million miles from Earth down to Earth. Um, that's more music than I'll probably listen to in my whole life.",
+      "ko": "이건 말하자면 지구에서 100만 마일 떨어진 곳에서 노래 100만 곡을 지구로 스트리밍하는 것과 비슷해요. 음, 제가 평생 들을 음악보다 많을 거예요."
+    },
+    {
+      "start": 125.89,
+      "end": 128.29,
+      "speaker": "Anchors",
+      "en": "Wow. Wow. That's impressive. Cool.",
+      "ko": "와. 와. 대단하네요. 멋지다."
+    },
+    {
+      "start": 127.89,
+      "end": 134.01,
+      "speaker": "Anchor",
+      "en": "So, 1 TB of data, um, every day. How quickly are we going to see these images?",
+      "ko": "그러니까 매일 1테라바이트의 데이터라는 거죠. 이 이미지들은 얼마나 빨리 볼 수 있을까요?"
+    },
+    {
+      "start": 133.61,
+      "end": 138.85,
+      "speaker": "Correspondent",
+      "en": "So, it should take about a month to get into orbit, 90 days then to calibrate.",
+      "ko": "궤도에 진입하는 데 약 한 달, 그다음 보정하는 데 90일이 걸릴 겁니다."
+    },
+    {
+      "start": 138.45,
+      "end": 142.13,
+      "speaker": "Correspondent",
+      "en": "It's a 300-megapixel camera, right? And",
+      "ko": "3억 화소짜리 카메라거든요."
+    },
+    {
+      "start": 141.73,
+      "end": 152.73,
+      "speaker": "Correspondent",
+      "en": "then all those images will start to come back, we think, about 90 days after it actually gets in orbit, maybe early 2027. And we would expect to see the first images then feeding back to Earth.",
+      "ko": "그리고 그 이미지들은 실제로 궤도에 들어간 뒤 약 90일 후, 아마 2027년 초쯤부터 돌아오기 시작할 것으로 보입니다. 그때 첫 이미지들이 지구로 전송되는 걸 볼 수 있을 거예요."
+    },
+    {
+      "start": 152.33,
+      "end": 158.97,
+      "speaker": "Correspondent",
+      "en": "It will be capturing images 100 times, uh, more, 100 times more than Hubble can. And",
+      "ko": "허블보다 100배, 어, 100배 더 많은 이미지를 찍게 될 겁니다."
+    },
+    {
+      "start": 158.57,
+      "end": 165.61,
+      "speaker": "Correspondent",
+      "en": "get this, 1 month of observations of our galaxy would take a century with Hubble.",
+      "ko": "그리고 놀라운 건, 우리 은하를 한 달 관측한 분량을 허블로 하면 100년이 걸린다는 거예요."
+    },
+    {
+      "start": 165.21,
+      "end": 171.97,
+      "speaker": "Correspondent",
+      "en": "So this is just going to be a massive, a massive trove of photos, images, and data coming down to us.",
+      "ko": "그러니까 엄청난, 정말 엄청난 양의 사진과 이미지, 데이터가 우리에게 쏟아져 들어오게 되는 거죠."
+    },
+    {
+      "start": 171.57,
+      "end": 172.29,
+      "speaker": "Anchor",
+      "en": "Yeah.",
+      "ko": "그렇군요."
+    },
+    {
+      "start": 171.89,
+      "end": 173.81,
+      "speaker": "Anchor",
+      "en": "Carson, Heather, you had a question, too, didn't you?",
+      "ko": "카슨, 헤더, 당신도 질문 있지 않았어요?"
+    },
+    {
+      "start": 173.41,
+      "end": 183.77,
+      "speaker": "Anchor",
+      "en": "No, you answered it. I... 'cause it takes forever to get to L2, right? 'Cause L2 is the place where Earth's no longer obstructing the view for the camera. I was wondering how, how long it takes to develop the film.",
+      "ko": "아뇨, 답해 주셨어요. 그러니까 L2까지 가는 데 한참 걸리잖아요? L2가 지구가 카메라 시야를 더 이상 가리지 않는 곳이니까요. 저는 필름 현상하는 데 얼마나 걸리나 궁금했거든요."
+    },
+    {
+      "start": 183.37,
+      "end": 186.17,
+      "speaker": "Anchor",
+      "en": "Okay.",
+      "ko": "아, 네."
+    },
+    {
+      "start": 185.77,
+      "end": 190.21,
+      "speaker": "Anchor",
+      "en": "Well, they got to send people up there to do it, and they got to set up a whole lab. It's going to take a while.",
+      "ko": "뭐, 그거 하려면 사람을 거기까지 보내야 하고, 현상실도 통째로 차려야 하니까요. 시간 좀 걸리겠네요."
+    },
+    {
+      "start": 189.81,
+      "end": 191.89,
+      "speaker": "Anchor",
+      "en": "Yeah, that's a long time.",
+      "ko": "그러게요, 오래 걸리겠어요."
+    },
+    {
+      "start": 191.49,
+      "end": 206.77,
+      "speaker": "Narrator",
+      "en": "Hey, thanks for watching. And don't forget, you can catch the TODAY show every morning on NBC, or take TODAY when you're on the go. Just follow the TODAY podcast on Apple Podcasts, Spotify, or wherever you listen.",
+      "ko": "시청해 주셔서 감사합니다. 매일 아침 NBC에서 투데이 쇼를 볼 수 있다는 것도 잊지 마세요. 이동 중에도 투데이와 함께하세요. 애플 팟캐스트, 스포티파이 등 원하는 곳에서 투데이 팟캐스트를 팔로우하시면 됩니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "... days and counting",
+      "category": "news_jargon",
+      "meaning_ko": "~일 남았다, 카운트다운 중",
+      "explanation_ko": "큰 행사·발사 등을 앞두고 뉴스에서 자주 쓰는 표현입니다. 숫자가 계속 줄어들고 있다는 느낌을 줍니다.",
+      "example_en": "Ten days and counting until the election.",
+      "example_ko": "선거까지 이제 열흘 남았습니다.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "rewrite the textbooks",
+      "category": "metaphor",
+      "meaning_ko": "기존 지식을 완전히 뒤바꾸다",
+      "explanation_ko": "교과서를 새로 써야 할 만큼 획기적인 발견이라는 비유입니다. 과학 뉴스에서 자주 나옵니다.",
+      "example_en": "This fossil could rewrite the textbooks on human evolution.",
+      "example_ko": "이 화석은 인류 진화에 대한 상식을 완전히 바꿀 수도 있다.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "shed light on",
+      "category": "idiom",
+      "meaning_ko": "~을 밝히다, 해명하다",
+      "explanation_ko": "'빛을 비추다'에서 나온 관용구로, 잘 몰랐던 것을 이해할 수 있게 한다는 뜻입니다.",
+      "example_en": "The new report sheds light on the cause of the accident.",
+      "example_ko": "새 보고서가 사고 원인을 밝혀 준다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "upend",
+      "category": "news_jargon",
+      "meaning_ko": "뒤집다, 완전히 바꾸다",
+      "explanation_ko": "원래 '거꾸로 세우다'라는 뜻으로, 기존 질서나 상식을 뒤엎을 때 뉴스에서 즐겨 씁니다.",
+      "example_en": "The pandemic upended the way we work.",
+      "example_ko": "팬데믹은 우리가 일하는 방식을 뒤집어 놓았다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "set ourselves on a path to",
+      "category": "metaphor",
+      "meaning_ko": "~을 향한 길에 들어서다",
+      "explanation_ko": "어떤 목표를 향해 나아가기 시작한다는 비유적 표현입니다.",
+      "example_en": "This decision set us on a path to success.",
+      "example_ko": "이 결정으로 우리는 성공의 길에 들어섰다.",
+      "sentence_no": 2
+    },
+    {
+      "phrase": "Make no mistake",
+      "category": "idiom",
+      "meaning_ko": "분명히 말하지만, 틀림없이",
+      "explanation_ko": "뒤에 오는 말을 강하게 강조할 때 쓰는 표현입니다. 연설과 뉴스에서 자주 들립니다.",
+      "example_en": "Make no mistake, this will change everything.",
+      "example_ko": "분명히 말하지만, 이건 모든 걸 바꿀 겁니다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "be slated to",
+      "category": "news_jargon",
+      "meaning_ko": "~할 예정이다",
+      "explanation_ko": "be scheduled to와 같은 뜻으로, 뉴스에서 일정을 말할 때 많이 씁니다.",
+      "example_en": "The new bridge is slated to open next spring.",
+      "example_ko": "새 다리는 내년 봄에 개통될 예정이다.",
+      "sentence_no": 6
+    },
+    {
+      "phrase": "open our eyes to",
+      "category": "idiom",
+      "meaning_ko": "~에 눈뜨게 하다, 새롭게 깨닫게 하다",
+      "explanation_ko": "몰랐던 사실을 알게 해 준다는 뜻입니다. 망원경이 실제로 '보는' 도구라서 중의적으로 쓰였습니다.",
+      "example_en": "Traveling opened my eyes to other cultures.",
+      "example_ko": "여행 덕분에 다른 문화에 눈뜨게 됐다.",
+      "sentence_no": 8
+    },
+    {
+      "phrase": "Get this",
+      "category": "colloquial",
+      "meaning_ko": "이것 좀 들어 봐, 놀라운 건 말이야",
+      "explanation_ko": "놀라운 정보를 꺼내기 전에 상대의 주의를 끄는 구어 표현입니다.",
+      "example_en": "And get this — he never even read the book.",
+      "example_ko": "근데 놀라운 건, 걔가 그 책을 읽지도 않았다는 거야.",
+      "sentence_no": 18
+    },
+    {
+      "phrase": "trove",
+      "category": "news_jargon",
+      "meaning_ko": "(귀중한 것의) 보고, 대량의 모음",
+      "explanation_ko": "treasure trove(보물 창고)에서 나온 말로, 가치 있는 자료가 대량으로 있다는 뜻입니다.",
+      "example_en": "Investigators found a trove of documents.",
+      "example_ko": "수사관들이 방대한 문서 더미를 발견했다.",
+      "sentence_no": 19
+    },
+    {
+      "phrase": "'cause / cuz",
+      "category": "colloquial",
+      "meaning_ko": "because의 축약",
+      "explanation_ko": "구어에서 because를 줄여 '커즈'처럼 발음합니다. 문자나 대화에서 흔하지만 격식 있는 글에서는 피하세요.",
+      "example_en": "I left early 'cause I was tired.",
+      "example_ko": "피곤해서 일찍 나왔어.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "take forever",
+      "category": "colloquial",
+      "meaning_ko": "엄청 오래 걸리다",
+      "explanation_ko": "과장해서 '시간이 한참 걸린다'고 말하는 일상 표현입니다.",
+      "example_en": "The line at the DMV takes forever.",
+      "example_ko": "차량국 줄은 한참 걸려.",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "develop the film",
+      "category": "wordplay",
+      "meaning_ko": "필름을 현상하다 (농담)",
+      "explanation_ko": "디지털 카메라인데 옛날 필름 카메라처럼 '현상'이 필요하냐는 농담입니다. 다음 진행자가 '사람을 우주에 보내 현상실을 차려야 한다'며 맞장구치는 것도 농담이에요.",
+      "example_en": "Remember when we had to wait a week to develop the film?",
+      "example_ko": "필름 현상하려고 일주일씩 기다리던 때 기억나?",
+      "sentence_no": 22
+    },
+    {
+      "phrase": "got to",
+      "category": "colloquial",
+      "meaning_ko": "~해야 한다 (have got to)",
+      "explanation_ko": "have got to에서 have를 뺀 구어체로, 보통 'gotta'로 발음됩니다.",
+      "example_en": "I got to go now.",
+      "example_ko": "나 이제 가야 돼.",
+      "sentence_no": 24
+    },
+    {
+      "phrase": "on the go",
+      "category": "idiom",
+      "meaning_ko": "이동 중에, 바쁘게 움직이는 중에",
+      "explanation_ko": "출퇴근길처럼 돌아다니는 중에도 이용할 수 있다는 뜻으로 광고에서 자주 씁니다.",
+      "example_en": "This app lets you work on the go.",
+      "example_ko": "이 앱으로 이동 중에도 일할 수 있다.",
+      "sentence_no": 26
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "going to",
+      "sounds_like": "gonna",
+      "tip_ko": "'this telescope is going to revolutionize'에서 going to가 '거나'로 빠르게 축약됩니다."
+    },
+    {
+      "phrase": "got to",
+      "sounds_like": "gotta",
+      "tip_ko": "'they got to send people'에서 t가 부드러운 ㄹ처럼 바뀌어 '가러'에 가깝게 들립니다."
+    },
+    {
+      "phrase": "shedding light on",
+      "sounds_like": "shedding-lai-ton",
+      "tip_ko": "light의 t가 on과 이어지며 '라이론'처럼 부드럽게 연결됩니다."
+    },
+    {
+      "phrase": "Make no mistake",
+      "sounds_like": "mei-kno-mistake",
+      "tip_ko": "make의 k가 거의 터지지 않고 no와 붙어 한 덩어리로 발음됩니다."
+    },
+    {
+      "phrase": "get this",
+      "sounds_like": "ge-this",
+      "tip_ko": "get의 t가 멈추기만 하고 소리 나지 않아 '겟디스'보다 '게ㅅ디스'에 가깝습니다."
+    },
+    {
+      "phrase": "didn't you",
+      "sounds_like": "didn-chu",
+      "tip_ko": "t와 y가 만나 '츄' 소리로 변합니다(디든츄)."
+    }
+  ],
+  "createdAt": "2026-12-15T03:31:21.271Z"
+}
