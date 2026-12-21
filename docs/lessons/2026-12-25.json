@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-25",
+  "type": "news",
+  "topic": "cybersecurity",
+  "videoId": "zdmn_cNV9WA",
+  "title": "Major Websites Forced Offline Amid Global Security Scare",
+  "channel": "TODAY",
+  "seconds": 185,
+  "title_ko": "전 세계 보안 비상: 주요 웹사이트 줄줄이 오프라인",
+  "summary_ko": "전 세계 웹사이트의 최대 70%가 쓰는 프로그래밍 언어 PHP에서 심각한 보안 결함이 발견되어 유럽 정부 기관과 위키피디아 일부가 수리를 위해 일시적으로 내려갔습니다. 이 결함은 OpenAI와 구글의 AI가 찾아냈지만, 같은 기술이 해커 손에 들어갈 수 있다는 우려도 커지고 있습니다. 기자는 아직 실제 피해는 확인되지 않았고 패치가 이미 배포되고 있다고 전하며, 피싱 메시지를 특히 조심하라고 당부합니다.",
+  "level": "B2",
+  "wordCount": 605,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 4.33,
+      "speaker": "Anchor",
+      "en": "This morning, a global scare and new warnings for Americans.",
+      "ko": "오늘 아침, 전 세계적인 보안 공포와 함께 미국인들에게 새로운 경고가 나왔습니다."
+    },
+    {
+      "start": 3.93,
+      "end": 19.09,
+      "speaker": "Anchor",
+      "en": "In the cybersecurity circles, this is DEFCON level one, after critical security issues were found in a programming language called PHP that is used in up to 70% of the world's websites, possibly leaving consumers' information open to hackers.",
+      "ko": "사이버보안 업계에서는 지금이 최고 비상 단계입니다. 전 세계 웹사이트의 최대 70%에서 쓰이는 PHP라는 프로그래밍 언어에서 심각한 보안 문제가 발견되면서, 소비자 정보가 해커에게 노출될 수도 있는 상황이기 때문입니다."
+    },
+    {
+      "start": 18.69,
+      "end": 24.93,
+      "speaker": "Expert",
+      "en": "This kind of vulnerability is exactly the kind of thing that they're— they're looking for.",
+      "ko": "이런 종류의 취약점이야말로 그들이 찾고 있는 바로 그런 것입니다."
+    },
+    {
+      "start": 24.53,
+      "end": 46.29,
+      "speaker": "Anchor",
+      "en": "Sites including several European government agencies and parts of Wikipedia were taken down for fixes. In the US, the National Security Agency and the FBI are both issuing urgent warnings about the issue. AI systems from OpenAI and Google found the flaws, which helped governments and companies get ahead of the issue. But some are now concerned that AI found the vulnerability before humans.",
+      "ko": "유럽 여러 정부 기관과 위키피디아 일부를 포함한 사이트들이 수리를 위해 접속이 중단됐습니다. 미국에서는 국가안보국(NSA)과 FBI가 모두 이 문제에 대해 긴급 경고를 내리고 있습니다. OpenAI와 구글의 AI 시스템이 결함을 찾아내 정부와 기업들이 문제에 선제 대응할 수 있었습니다. 하지만 일부에서는 인간보다 AI가 먼저 취약점을 찾았다는 점을 우려하고 있습니다."
+    },
+    {
+      "start": 45.89,
+      "end": 49.01,
+      "speaker": "Expert",
+      "en": "The challenge is actually AI in the hands of bad actors.",
+      "ko": "진짜 문제는 사실 악의적인 세력의 손에 들어간 AI입니다."
+    },
+    {
+      "start": 48.61,
+      "end": 70.01,
+      "speaker": "Anchor",
+      "en": "OpenAI itself saying, quote, \"It highlights how AI can uncover security flaws, but the same capabilities can also help attackers rapidly develop offensive tools.\" It comes after recent fears about AI, with researchers from another key company warning that the technology is a threat to human existence. OpenAI founder Sam Altman spoke about security concerns earlier this week.",
+      "ko": "OpenAI 스스로도 \"이번 일은 AI가 보안 결함을 밝혀낼 수 있음을 보여주지만, 같은 능력이 공격자들이 공격 도구를 빠르게 개발하는 데도 쓰일 수 있다\"고 밝혔습니다. 이는 최근 AI에 대한 우려가 커진 가운데 나온 것으로, 또 다른 주요 기업의 연구자들은 이 기술이 인류의 존속을 위협한다고 경고하기도 했습니다. OpenAI 창업자 샘 올트먼도 이번 주 초 보안 우려에 대해 언급했습니다."
+    },
+    {
+      "start": 69.61,
+      "end": 81.65,
+      "speaker": "Sam Altman",
+      "en": "The problem coming towards us, I think, is still something that we have not, as organizational leaders or countries or individuals, taken seriously.",
+      "ko": "우리에게 다가오는 이 문제를, 제 생각엔 조직의 리더로서도, 국가로서도, 개인으로서도 아직 심각하게 받아들이지 않고 있습니다."
+    },
+    {
+      "start": 81.25,
+      "end": 89.77,
+      "speaker": "Anchor",
+      "en": "I mean, here's an instance where AI helped find the problem, but do we know what was lost, if any personal information was lost?",
+      "ko": "그러니까 이번엔 AI가 문제를 찾는 데 도움을 준 사례인데요, 혹시 무엇이 유출됐는지, 개인정보가 유출된 게 있는지 알려진 게 있나요?"
+    },
+    {
+      "start": 89.37,
+      "end": 108.45,
+      "speaker": "Reporter",
+      "en": "Yeah, well, then naturally people are wondering: with 70% of the internet being affected, does that mean 70% of our personal information, our credit cards, our addresses were affected? Not quite yet. Again, this is a potential vulnerability, and the good news is that essentially, as we found out that this was an issue, a patch was already being released by governments and organizations, companies, to then fix it.",
+      "ko": "네, 당연히 사람들은 궁금해하죠. 인터넷의 70%가 영향을 받았다면 우리 개인정보, 신용카드, 주소의 70%도 영향을 받았다는 뜻이냐고요. 아직은 그렇지 않습니다. 다시 말하지만 이건 잠재적인 취약점이고, 다행인 점은 문제가 있다는 걸 알게 된 시점에 이미 정부와 기관, 기업들이 이를 고치기 위한 패치를 배포하고 있었다는 겁니다."
+    },
+    {
+      "start": 108.05,
+      "end": 113.85,
+      "speaker": "Reporter",
+      "en": "So we did hear from the US Cybersecurity Agency; they said they had not observed exploitation of these vulnerabilities.",
+      "ko": "미국 사이버보안청에서도 입장을 들었는데, 이 취약점이 실제로 악용된 사례는 아직 확인하지 못했다고 합니다."
+    },
+    {
+      "start": 113.45,
+      "end": 129.57,
+      "speaker": "Reporter",
+      "en": "But as far as what we can do, experts are saying: be aware of any security advice from companies or government websites that you frequent, just because of the severe nature of this, and also be alert to any phishing messages. You should always be aware of any weird emails or text messages that you're getting, but especially right now.",
+      "ko": "우리가 할 수 있는 일에 대해 전문가들은 이렇게 말합니다. 사안이 심각한 만큼 자주 방문하는 기업이나 정부 웹사이트의 보안 안내에 주의를 기울이고, 피싱 메시지도 경계하라고요. 이상한 이메일이나 문자는 늘 조심해야 하지만, 특히 지금은 더 그렇습니다."
+    },
+    {
+      "start": 129.17,
+      "end": 135.17,
+      "speaker": "Anchor",
+      "en": "AI catching the problem this time— do we know what this could mean for cybersecurity going forward?",
+      "ko": "이번엔 AI가 문제를 잡아냈는데요, 이게 앞으로 사이버보안에 어떤 의미가 있을지 알 수 있을까요?"
+    },
+    {
+      "start": 134.77,
+      "end": 167.13,
+      "speaker": "Reporter",
+      "en": "Yeah, I mean, this is a fascinating kind of new world that we're in with this wild west of artificial intelligence. On one hand, it's great that we found out about this vulnerability because AI was able to alert us to it, but you also imagine there's a lot of bad guys that have their hands on the same technology that can use it to hack more websites than they ever have before. You remember that Hugging Face incident where, even within some of these quote-unquote sandbox modes, you have testing versions of these AIs that are able to break out. So, there's a lot of these types of scenarios, a lot of these types of situations, and I think it's not crazy to say that we should get used to these types of stories going forward.",
+      "ko": "네, 인공지능이라는 무법지대 속에서 우리는 정말 흥미로운 새로운 세상에 살고 있습니다. 한편으로는 AI 덕분에 이 취약점을 알게 된 건 좋은 일이지만, 같은 기술을 손에 넣은 나쁜 사람들도 많아서 그걸로 그 어느 때보다 많은 웹사이트를 해킹할 수 있다는 것도 생각해 봐야 합니다. 허깅페이스 사건 기억하시죠? 이른바 '샌드박스' 모드 안에서조차 테스트 버전 AI가 빠져나올 수 있었던 일이요. 이런 시나리오, 이런 상황이 많기 때문에 앞으로 이런 뉴스에 익숙해져야 한다고 말해도 과장이 아닐 겁니다."
+    },
+    {
+      "start": 166.73,
+      "end": 167.77,
+      "speaker": "Anchor",
+      "en": "Yeah, all right.",
+      "ko": "네, 알겠습니다."
+    },
+    {
+      "start": 167.37,
+      "end": 171.29,
+      "speaker": "Anchor",
+      "en": "Preview of coming attractions. All right, yeah. Brian, thanks.",
+      "ko": "앞으로 벌어질 일의 예고편이네요. 좋습니다. 브라이언, 고마워요."
+    },
+    {
+      "start": 170.89,
+      "end": 186.17,
+      "speaker": "Narrator",
+      "en": "Hey, thanks for watching, and don't forget you can catch the Today show every morning on NBC, or take Today with you when you're on the go. Just follow the Today podcast on Apple Podcasts, Spotify, or wherever you listen.",
+      "ko": "시청해 주셔서 감사합니다. 투데이 쇼는 매일 아침 NBC에서 보실 수 있고, 이동 중에도 함께하실 수 있습니다. 애플 팟캐스트, 스포티파이 등 원하는 곳에서 투데이 팟캐스트를 팔로우하세요."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "DEFCON level one",
+      "category": "cultural",
+      "meaning_ko": "최고 비상 단계",
+      "explanation_ko": "DEFCON은 미군의 방어준비태세(Defense Readiness Condition) 등급으로, 숫자가 작을수록 위험합니다. 1단계는 전쟁 직전 수준이라 일상에서 '완전 비상 상황'을 과장해 말할 때 씁니다.",
+      "example_en": "When the boss saw the sales numbers, the office went to DEFCON level one.",
+      "example_ko": "사장이 매출 수치를 보자 사무실은 완전 비상 상태가 됐다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "in the cybersecurity circles",
+      "category": "news_jargon",
+      "meaning_ko": "사이버보안 업계(분야)에서는",
+      "explanation_ko": "circles는 '원'이 아니라 같은 분야 사람들의 집단(업계, 그룹)을 뜻합니다. in political circles(정계에서), in academic circles(학계에서)처럼 씁니다.",
+      "example_en": "In tech circles, his name is well known.",
+      "example_ko": "기술 업계에서 그의 이름은 잘 알려져 있다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "leave ~ open to hackers",
+      "category": "idiom",
+      "meaning_ko": "~을 해커에게 무방비로 노출시키다",
+      "explanation_ko": "open to는 '~에 노출된, ~을 받기 쉬운'이라는 뜻입니다. open to attack(공격받기 쉬운), open to criticism(비판받기 쉬운)도 자주 씁니다.",
+      "example_en": "Using the same password everywhere leaves you open to hackers.",
+      "example_ko": "모든 곳에 같은 비밀번호를 쓰면 해커에게 무방비로 노출된다.",
+      "sentence_no": 1
+    },
+    {
+      "phrase": "taken down",
+      "category": "phrasal_verb",
+      "meaning_ko": "(웹사이트가) 내려가다, 접속이 차단되다",
+      "explanation_ko": "take down은 웹사이트나 게시물을 '내리다, 삭제하다'라는 뜻입니다. 뉴스 헤드라인에서는 be동사를 빼고 'Sites taken down'처럼 짧게 씁니다.",
+      "example_en": "The video was taken down after complaints.",
+      "example_ko": "그 영상은 항의가 들어온 뒤 삭제됐다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "get ahead of the issue",
+      "category": "idiom",
+      "meaning_ko": "문제가 커지기 전에 선제 대응하다",
+      "explanation_ko": "get ahead of는 '앞서 나가다'라는 뜻으로, 문제나 위기 앞에 쓰면 '터지기 전에 미리 손쓰다'라는 의미가 됩니다. 기업·정치 뉴스에서 자주 나옵니다.",
+      "example_en": "The company apologized quickly to get ahead of the story.",
+      "example_ko": "그 회사는 일이 커지기 전에 빠르게 사과했다.",
+      "sentence_no": 3
+    },
+    {
+      "phrase": "bad actors",
+      "category": "news_jargon",
+      "meaning_ko": "악의적인 세력, 나쁜 의도를 가진 사람들",
+      "explanation_ko": "'연기 못하는 배우'가 아니라 해커, 범죄자, 적대 국가처럼 나쁜 짓을 하는 주체를 뜻합니다. 보안·정치 뉴스에서 아주 자주 쓰는 표현입니다.",
+      "example_en": "We need rules to stop bad actors from misusing the data.",
+      "example_ko": "악의적인 세력이 데이터를 악용하지 못하도록 규정이 필요하다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "quote",
+      "category": "news_jargon",
+      "meaning_ko": "(인용 시작) \"…\"라고",
+      "explanation_ko": "방송에서 말로 인용문을 읽을 때 '지금부터 그대로 인용합니다'라는 신호로 quote라고 말합니다. 끝날 때는 end quote 또는 unquote라고 합니다.",
+      "example_en": "The CEO said, quote, \"We made a mistake,\" end quote.",
+      "example_ko": "CEO는 \"우리가 실수했다\"라고 말했다.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "exploitation of vulnerabilities",
+      "category": "news_jargon",
+      "meaning_ko": "취약점 악용",
+      "explanation_ko": "보안 분야에서 exploit은 '착취하다'가 아니라 '보안 허점을 악용(공격)하다'라는 뜻입니다. 명사로 쓰면 '공격 코드'라는 뜻도 됩니다.",
+      "example_en": "Hackers began exploiting the bug within hours.",
+      "example_ko": "해커들은 몇 시간 만에 그 버그를 악용하기 시작했다.",
+      "sentence_no": 9
+    },
+    {
+      "phrase": "phishing",
+      "category": "news_jargon",
+      "meaning_ko": "피싱(가짜 메일·문자로 개인정보를 빼내는 사기)",
+      "explanation_ko": "fishing(낚시)에서 온 말로, 미끼 메시지로 사람을 낚는다는 뜻입니다. 은행이나 택배사를 사칭한 문자가 대표적입니다.",
+      "example_en": "That text about a missed package was a phishing scam.",
+      "example_ko": "택배를 못 받았다는 그 문자는 피싱 사기였다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "websites that you frequent",
+      "category": "colloquial",
+      "meaning_ko": "자주 방문하는 웹사이트",
+      "explanation_ko": "frequent는 형용사(잦은)뿐 아니라 동사로 '~에 자주 가다'라는 뜻도 있습니다. 동사일 때는 강세가 뒤로 가서 '프리퀜트'처럼 발음하기도 합니다.",
+      "example_en": "She frequents the coffee shop on the corner.",
+      "example_ko": "그녀는 모퉁이 커피숍에 자주 간다.",
+      "sentence_no": 10
+    },
+    {
+      "phrase": "wild west",
+      "category": "metaphor",
+      "meaning_ko": "무법지대, 규칙이 없는 혼란한 영역",
+      "explanation_ko": "법과 질서가 자리 잡기 전의 미국 서부 개척 시대에 빗댄 표현입니다. 규제가 아직 없는 새로운 산업(AI, 암호화폐 등)을 말할 때 자주 씁니다.",
+      "example_en": "Crypto used to be the wild west of finance.",
+      "example_ko": "암호화폐는 한때 금융계의 무법지대였다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "have their hands on",
+      "category": "idiom",
+      "meaning_ko": "~을 손에 넣다, 보유하다",
+      "explanation_ko": "get/have one's hands on은 '구하기 어렵거나 위험한 것을 손에 넣다'라는 뉘앙스입니다.",
+      "example_en": "I finally got my hands on the new iPhone.",
+      "example_ko": "드디어 새 아이폰을 손에 넣었다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "quote-unquote",
+      "category": "colloquial",
+      "meaning_ko": "이른바, 소위",
+      "explanation_ko": "말하면서 손가락으로 따옴표를 그리는 것과 같은 표현으로, 그 단어를 남의 말이나 전문 용어로 쓰고 있다거나 살짝 비꼬는 느낌을 줍니다.",
+      "example_en": "He's my quote-unquote friend.",
+      "example_ko": "그는 소위 내 '친구'야.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "break out",
+      "category": "phrasal_verb",
+      "meaning_ko": "(갇힌 곳에서) 빠져나오다, 탈출하다",
+      "explanation_ko": "원래 감옥 탈출에 쓰는 말이고, 여기서는 AI가 격리된 테스트 환경(샌드박스)의 제한을 뚫고 나왔다는 뜻입니다. 전쟁·화재가 '발발하다'라는 뜻도 있습니다.",
+      "example_en": "Two prisoners broke out of jail last night.",
+      "example_ko": "어젯밤 죄수 두 명이 탈옥했다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "it's not crazy to say",
+      "category": "colloquial",
+      "meaning_ko": "~라고 해도 과언이 아니다",
+      "explanation_ko": "'그렇게 말해도 미친 소리가 아니다', 즉 충분히 그럴 만하다는 구어 표현입니다.",
+      "example_en": "It's not crazy to say he's the best player of his generation.",
+      "example_ko": "그가 이 세대 최고의 선수라고 해도 과언이 아니다.",
+      "sentence_no": 12
+    },
+    {
+      "phrase": "preview of coming attractions",
+      "category": "cultural",
+      "meaning_ko": "앞으로 벌어질 일의 예고편",
+      "explanation_ko": "원래 영화관에서 본편 전에 보여주는 '개봉 예정작 예고편'을 뜻합니다. 비유적으로 '앞으로 이런 일이 더 많아질 것'이라는 의미로 씁니다.",
+      "example_en": "This heat wave is just a preview of coming attractions.",
+      "example_ko": "이번 폭염은 앞으로 닥칠 일의 예고편일 뿐이다.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "on the go",
+      "category": "idiom",
+      "meaning_ko": "이동 중에, 바쁘게 돌아다니는 중에",
+      "explanation_ko": "이동하면서 쓰는 제품이나 서비스 광고에 자주 나옵니다. 예: snacks on the go(이동하며 먹는 간식).",
+      "example_en": "This app lets you check your email on the go.",
+      "example_ko": "이 앱으로 이동 중에도 이메일을 확인할 수 있다.",
+      "sentence_no": 15
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "get ahead of",
+      "sounds_like": "게러헤덥",
+      "tip_ko": "get의 t가 모음 사이에서 부드러운 ㄹ처럼 변하고, of는 '업'처럼 약하게 붙여 말합니다."
+    },
+    {
+      "phrase": "taken down for fixes",
+      "sounds_like": "테이큰 다운 퍼 픽시즈",
+      "tip_ko": "for는 '포'가 아니라 '퍼'로 약하게 발음합니다. taken의 -en은 거의 'ㄴ' 소리만 남습니다."
+    },
+    {
+      "phrase": "bad actors",
+      "sounds_like": "배댁털즈",
+      "tip_ko": "bad의 d가 actors의 a와 이어져 '배댁-'처럼 들립니다."
+    },
+    {
+      "phrase": "what we can do",
+      "sounds_like": "왓위큰두",
+      "tip_ko": "can은 강세가 없으면 '큰'처럼 약하게 발음합니다. 강하게 '캔'이라고 하면 can't로 오해받을 수 있습니다."
+    },
+    {
+      "phrase": "get used to",
+      "sounds_like": "겟유스투",
+      "tip_ko": "used to의 d는 발음하지 않고 '유스투'로 이어 말합니다. 's'는 [s]로 소리 나고 [z]가 아닙니다."
+    },
+    {
+      "phrase": "quote-unquote",
+      "sounds_like": "쿼우런쿼웃",
+      "tip_ko": "quote의 t가 뒤 모음과 이어지며 ㄹ처럼 약해져 한 단어처럼 빠르게 들립니다."
+    }
+  ],
+  "createdAt": "2026-12-21T03:00:44.333Z"
+}
