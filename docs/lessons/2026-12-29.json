@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-29",
+  "type": "news",
+  "topic": "ocean environment",
+  "videoId": "wjbUiLGJcWc",
+  "title": "How bringing back sea stars could help restore the Pacific's kelp forests",
+  "channel": "PBS NewsHour",
+  "seconds": 271,
+  "title_ko": "불가사리의 귀환, 태평양 켈프 숲을 되살릴 수 있을까",
+  "summary_ko": "캘리포니아 연안의 켈프 숲은 지난 10여 년 사이 95%가 사라졌습니다. 바다 폭염과 소모성 질병으로 해바라기불가사리가 떼죽음을 당하자, 그 먹이였던 보라성게가 폭증해 켈프를 먹어 치웠기 때문입니다. 연구진은 불가사리를 실험실에서 번식시켜 몬터레이만에 다시 풀어놓는 방법으로 생태계를 복원하려 합니다.",
+  "level": "B2",
+  "wordCount": 687,
+  "sentences": [
+    {
+      "start": 0,
+      "end": 2.33,
+      "speaker": "Anchor",
+      "en": "Now to underwater forests.",
+      "ko": "이번에는 바닷속 숲 이야기입니다."
+    },
+    {
+      "start": 2.41,
+      "end": 8.81,
+      "speaker": "Anchor",
+      "en": "Landmark study is under way off the coast of California to restore kelp forests, which provide vital habitats",
+      "ko": "캘리포니아 앞바다에서 켈프 숲을 복원하기 위한 획기적인 연구가 진행 중입니다. 켈프 숲은 꼭 필요한 서식지를 제공하는데요,"
+    },
+    {
+      "start": 8.47,
+      "end": 15.11,
+      "speaker": "Anchor",
+      "en": "for marine life, help protect coastlines, and absorb vast amounts of planet-warming carbon dioxide.",
+      "ko": "해양 생물의 보금자리가 될 뿐 아니라 해안선을 보호하고, 지구를 데우는 이산화탄소도 대량으로 흡수합니다."
+    },
+    {
+      "start": 15.01,
+      "end": 18.71,
+      "speaker": "Anchor",
+      "en": "Along the Pacific coast, kelp forests have rapidly disappeared.",
+      "ko": "태평양 연안을 따라 켈프 숲이 빠르게 사라졌습니다."
+    },
+    {
+      "start": 18.79,
+      "end": 25.19,
+      "speaker": "Anchor",
+      "en": "Climate Central's Ben Tracey shows us a daring plan to bring them back using a little star power.",
+      "ko": "클라이밋 센트럴의 벤 트레이시 기자가 '스타 파워'를 살짝 빌려 켈프 숲을 되살리려는 대담한 계획을 소개합니다."
+    },
+    {
+      "start": 25.03,
+      "end": 27.29,
+      "speaker": "Anchor",
+      "en": "It's part of our series, Tipping Point.",
+      "ko": "저희 연속 기획 '티핑 포인트'의 일환입니다."
+    },
+    {
+      "start": 28.81,
+      "end": 38.03,
+      "speaker": "Ben Tracey / Diver",
+      "en": "Off the coast of Monterey, California, a team of researchers is getting ready for its first dive of the day. Dive number one. Stars in the water.",
+      "ko": "캘리포니아 몬터레이 앞바다에서 연구팀이 오늘의 첫 잠수를 준비하고 있습니다. \"첫 번째 잠수. 불가사리 입수.\""
+    },
+    {
+      "start": 41.11,
+      "end": 51.95,
+      "speaker": "Ben Tracey",
+      "en": "Each diver carries a bag holding the stars of this show to the ocean floor. They place them in cages with a generous open-door policy. So did...",
+      "ko": "잠수부들은 저마다 이 쇼의 주인공들이 담긴 가방을 해저로 가져갑니다. 그리고 문을 활짝 열어 둔 우리 안에 넣어 줍니다. 그래서 혹시..."
+    },
+    {
+      "start": 51.67,
+      "end": 57.17,
+      "speaker": "Ben Tracey / Ashley Kidd",
+      "en": "...any of the stars kind of go walking about? We did have a star that decided to go for a walk today.",
+      "ko": "...돌아다닌 불가사리가 있었나요? \"네, 오늘 산책을 나가기로 한 녀석이 하나 있었어요.\""
+    },
+    {
+      "start": 57.73,
+      "end": 65.99,
+      "speaker": "Ben Tracey",
+      "en": "Ashley Kidd is co-founder of the nonprofit Sunflower Star Laboratory, her team is working to restore this critically endangered species",
+      "ko": "애슐리 키드는 비영리 단체 '해바라기불가사리 연구소'의 공동 설립자입니다. 그녀의 팀은 심각한 멸종 위기에 처한 이 종을 복원하려고 애쓰고 있습니다."
+    },
+    {
+      "start": 66.55,
+      "end": 72.17,
+      "speaker": "Ben Tracey / Ashley Kidd",
+      "en": "which look a little like underwater aliens, to the California coast. They are...",
+      "ko": "바닷속 외계인처럼 보이기도 하는 이 종을 캘리포니아 해안으로 돌려보내려는 것이죠. \"이 친구들은...\""
+    },
+    {
+      "start": 71.95,
+      "end": 76.43,
+      "speaker": "Ashley Kidd",
+      "en": "...a sea star, but the cool thing with these guys is they have more than five arms.",
+      "ko": "...불가사리인데요, 멋진 점은 팔이 다섯 개보다 많다는 거예요."
+    },
+    {
+      "start": 76.09,
+      "end": 78.05,
+      "speaker": "Ashley Kidd",
+      "en": "They can have up to 24 arms.",
+      "ko": "팔이 최대 24개까지 있을 수 있어요."
+    },
+    {
+      "start": 78.01,
+      "end": 82.43,
+      "speaker": "Ashley Kidd / Ben Tracey",
+      "en": "And we want to bring them back. These sea...",
+      "ko": "그리고 저희는 이들을 되살리고 싶어요. 이 바다의..."
+    },
+    {
+      "start": 82.09,
+      "end": 92.75,
+      "speaker": "Ben Tracey",
+      "en": "...stars all but vanish back in 2013, when a growing ocean heat wave fueled by climate change spiked water temperatures along the West Coast. That allowed for",
+      "ko": "...별들은 2013년에 거의 자취를 감췄습니다. 기후 변화로 거세진 해양 폭염이 서부 연안의 수온을 급격히 끌어올린 때였죠. 그로 인해"
+    },
+    {
+      "start": 92.41,
+      "end": 101.03,
+      "speaker": "Ben Tracey",
+      "en": "the spread of a deadly wasting disease that dissolved their bodies and wiped out more than 90 percent of the Pacific population.",
+      "ko": "몸을 녹여 버리는 치명적인 소모성 질병이 퍼졌고, 태평양 개체군의 90% 이상이 전멸했습니다."
+    },
+    {
+      "start": 101.41,
+      "end": 109.07,
+      "speaker": "Ruvane Bank / Ben Tracey",
+      "en": "There were 6 billion sunflower stars from Alaska down to Baja, California. 6 billion with a B. Ruvane Bank...",
+      "ko": "알래스카에서 바하 칼리포르니아까지 해바라기불가사리가 60억 마리나 있었어요. 600만이 아니라 무려 60'억'이요. 루베인 뱅크는..."
+    },
+    {
+      "start": 108.79,
+      "end": 119.03,
+      "speaker": "Ben Tracey",
+      "en": "...is also a co-founder of the lab. He says when the sunflower stars vanished and ocean heat intensified, an entire ecosystem collapsed.",
+      "ko": "...역시 이 연구소의 공동 설립자입니다. 그는 해바라기불가사리가 사라지고 바다의 열기가 심해지면서 생태계 전체가 무너졌다고 말합니다."
+    },
+    {
+      "start": 119.35,
+      "end": 123.71,
+      "speaker": "Ruvane Bank",
+      "en": "95 percent of our kelp forests have disappeared in the last 10 to 12 years.",
+      "ko": "지난 10~12년 사이에 우리 켈프 숲의 95%가 사라졌습니다."
+    },
+    {
+      "start": 124.75,
+      "end": 132.95,
+      "speaker": "Ben Tracey",
+      "en": "Kelp forests are the redwoods of the sea, often taller than a 10-story building, and growing at up to 2 feet per day. They",
+      "ko": "켈프 숲은 바다의 레드우드라 할 만합니다. 10층 건물보다 높은 경우가 많고, 하루에 최대 60cm씩 자랍니다. 이 숲은"
+    },
+    {
+      "start": 132.67,
+      "end": 141.29,
+      "speaker": "Ben Tracey",
+      "en": "provide critical habitats for marine life, while contributing to the ocean's ecological engine that produces half of the oxygen on Earth.",
+      "ko": "해양 생물에게 매우 중요한 서식지를 제공하고, 지구 산소의 절반을 만들어 내는 바다의 생태 엔진에도 힘을 보탭니다."
+    },
+    {
+      "start": 141.61,
+      "end": 145.49,
+      "speaker": "Ben Tracey / Ruvane Bank",
+      "en": "They also mitigate the impacts of climate change. Kelp forests",
+      "ko": "기후 변화의 영향도 줄여 줍니다. \"켈프 숲은"
+    },
+    {
+      "start": 145.09,
+      "end": 151.25,
+      "speaker": "Ruvane Bank / Ben Tracey",
+      "en": "sequester worldwide 200 million tons of carbon dioxide every year. That's the",
+      "ko": "전 세계적으로 매년 2억 톤의 이산화탄소를 가둬 둡니다.\" 이산화탄소는 바로"
+    },
+    {
+      "start": 150.97,
+      "end": 155.27,
+      "speaker": "Ben Tracey",
+      "en": "planet-warming gas released when we burn fossil fuels. But those",
+      "ko": "화석 연료를 태울 때 나오는, 지구를 데우는 기체입니다. 그런데 그"
+    },
+    {
+      "start": 155.23,
+      "end": 167.27,
+      "speaker": "Ben Tracey",
+      "en": "kelp forests that help sequester it have also been devoured by purple sea urchins, whose populations exploded after their main predator, the sunflower sea star, disappeared.",
+      "ko": "이산화탄소를 가두는 켈프 숲을 보라성게가 먹어 치우기까지 했습니다. 주요 포식자인 해바라기불가사리가 사라진 뒤 성게 수가 폭발적으로 늘어난 것이죠."
+    },
+    {
+      "start": 167.65,
+      "end": 173.93,
+      "speaker": "Ben Tracey",
+      "en": "Scientists hope bringing the stars back will create what they call a halo of fear.",
+      "ko": "과학자들은 불가사리를 되돌려 놓으면 이른바 '공포의 후광'이 생길 것으로 기대합니다."
+    },
+    {
+      "start": 173.83,
+      "end": 178.55,
+      "speaker": "Ruvane Bank",
+      "en": "Because urchins and other grazers smell a sunflower star coming, and they take off in fear.",
+      "ko": "성게를 비롯해 해조류를 뜯어 먹는 동물들은 해바라기불가사리가 다가오는 냄새를 맡으면 겁에 질려 달아나거든요."
+    },
+    {
+      "start": 178.57,
+      "end": 184.61,
+      "speaker": "Ruvane Bank",
+      "en": "They hide more. They eat less, up to 16 feet in every direction. So it's not only that they eat",
+      "ko": "더 많이 숨고, 더 적게 먹어요. 사방으로 최대 5m 가까이까지요. 그러니까 불가사리는 단지"
+    },
+    {
+      "start": 184.27,
+      "end": 189.83,
+      "speaker": "Ruvane Bank",
+      "en": "a lot of these things, they're really a great deterrent. They eat urchins, and they scare urchins. So this",
+      "ko": "성게를 많이 먹기만 하는 게 아니라, 정말 훌륭한 억제책이기도 해요. 성게를 먹기도 하고 겁주기도 하죠. 자, 여기 이"
+    },
+    {
+      "start": 189.73,
+      "end": 192.71,
+      "speaker": "Ruvane Bank",
+      "en": "ridiculous alien monster here is Titan.",
+      "ko": "말도 안 되게 생긴 외계 괴물이 바로 '타이탄'입니다."
+    },
+    {
+      "start": 192.73,
+      "end": 196.85,
+      "speaker": "Ben Tracey",
+      "en": "Back at the lab, we saw how voracious their appetites can be.",
+      "ko": "연구소로 돌아와서, 우리는 이들의 식욕이 얼마나 왕성한지 직접 보았습니다."
+    },
+    {
+      "start": 196.63,
+      "end": 198.89,
+      "speaker": "Ben Tracey / Ruvane Bank",
+      "en": "You want to demonstrate that real quick? Yeah.",
+      "ko": "잠깐 시범을 보여 주시겠어요? \"네.\""
+    },
+    {
+      "start": 199.21,
+      "end": 202.67,
+      "speaker": "Ben Tracey",
+      "en": "Bank placed a purple urchin on one of Titan's arms.",
+      "ko": "뱅크가 타이탄의 팔 하나에 보라성게를 올려놓았습니다."
+    },
+    {
+      "start": 202.75,
+      "end": 206.69,
+      "speaker": "",
+      "en": "That urchin's a goner. He's funneling it straight to his mouth. They use",
+      "ko": "저 성게는 이제 끝장이네요. 곧장 입으로 옮기고 있어요. 이들은"
+    },
+    {
+      "start": 206.47,
+      "end": 212.63,
+      "speaker": "Ben Tracey",
+      "en": "their hundreds of little feet like a hydraulic system, to devour 3 to 4 urchins a day.",
+      "ko": "수백 개의 작은 발을 유압 장치처럼 사용해 하루에 성게 서너 마리를 먹어 치웁니다."
+    },
+    {
+      "start": 213.13,
+      "end": 220.49,
+      "speaker": "Ben Tracey",
+      "en": "Researchers are now pioneering complex breeding techniques to raise a new generation of stars in these tanks.",
+      "ko": "연구진은 이제 복잡한 번식 기술을 개척해 이 수조에서 새로운 세대의 불가사리를 키우고 있습니다."
+    },
+    {
+      "start": 220.81,
+      "end": 226.79,
+      "speaker": "Ben Tracey / Ruvane Bank",
+      "en": "You probably have more sunflower sea stars in here than in most parts of Monterey Bay. Yeah, than in any part of",
+      "ko": "몬터레이만의 웬만한 곳보다 여기에 해바라기불가사리가 더 많겠네요. \"네, 그 어느 곳보다도 많죠."
+    },
+    {
+      "start": 226.63,
+      "end": 231.35,
+      "speaker": "Ruvane Bank",
+      "en": "Monterey Bay, because the number of known sunflower stars in Monterey Bay is zero.",
+      "ko": "몬터레이만에서 확인된 해바라기불가사리는 0마리니까요.\""
+    },
+    {
+      "start": 231.85,
+      "end": 235.13,
+      "speaker": "Ben Tracey",
+      "en": "These field experiments are a first in California.",
+      "ko": "이런 현장 실험은 캘리포니아에서 처음입니다."
+    },
+    {
+      "start": 235.33,
+      "end": 243.17,
+      "speaker": "Ben Tracey",
+      "en": "Allowing the stars to roam the ocean floor for short periods of time to see how they respond and how those urchins react.",
+      "ko": "불가사리를 짧은 시간 동안 해저에 풀어놓고, 이들이 어떻게 반응하는지, 또 성게는 어떻게 반응하는지 살펴보는 것입니다."
+    },
+    {
+      "start": 243.31,
+      "end": 248.75,
+      "speaker": "Ben Tracey",
+      "en": "The hope is to permanently reintroduce them to Monterey Bay in the next few years.",
+      "ko": "앞으로 몇 년 안에 몬터레이만에 영구적으로 다시 정착시키는 것이 목표입니다."
+    },
+    {
+      "start": 249.31,
+      "end": 255.59,
+      "speaker": "Ruvane Bank",
+      "en": "Restoring the sunflower star is the single most important step we can take to saving our beleaguered kelp forests here",
+      "ko": "해바라기불가사리 복원은 위기에 처한 이곳의 켈프 숲을 살리기 위해 우리가 할 수 있는 가장 중요한 단 하나의 조치입니다."
+    },
+    {
+      "start": 255.25,
+      "end": 259.91,
+      "speaker": "Ruvane Bank / Ben Tracey",
+      "en": "in California. For the \"PBS NewsHour,\" I'm Ben Tracey with Climate Central.",
+      "ko": "이곳 캘리포니아에서요. PBS 뉴스아워, 클라이밋 센트럴의 벤 트레이시였습니다."
+    }
+  ],
+  "expressions": [
+    {
+      "phrase": "Now to ...",
+      "category": "news_jargon",
+      "meaning_ko": "이번에는 ~ 소식입니다",
+      "explanation_ko": "앵커가 다음 소식으로 넘어갈 때 쓰는 말입니다. 'Now we turn to ...'를 줄인 형태로, 주어와 동사 없이도 자연스럽습니다.",
+      "example_en": "Now to the latest on the election.",
+      "example_ko": "이번에는 선거 관련 최신 소식입니다.",
+      "sentence_no": 0
+    },
+    {
+      "phrase": "star power",
+      "category": "wordplay",
+      "meaning_ko": "스타의 영향력, 스타 파워",
+      "explanation_ko": "원래는 유명인이 사람을 끌어모으는 힘을 뜻합니다. 여기서는 불가사리(sea star)의 힘이라는 뜻을 겹친 말장난입니다. 뒤에 나오는 'the stars of this show'(이 쇼의 주인공)도 같은 말장난입니다.",
+      "example_en": "The movie relied on star power to sell tickets.",
+      "example_ko": "그 영화는 스타 파워에 기대어 표를 팔았다.",
+      "sentence_no": 4
+    },
+    {
+      "phrase": "tipping point",
+      "category": "metaphor",
+      "meaning_ko": "돌이킬 수 없는 전환점, 임계점",
+      "explanation_ko": "작은 변화가 쌓이다가 한순간에 큰 변화로 넘어가는 지점을 뜻합니다. 기후 뉴스에서는 넘어서면 되돌리기 어려운 한계점을 가리킵니다. 여기서는 기획 시리즈의 제목입니다.",
+      "example_en": "The housing crisis has reached a tipping point.",
+      "example_ko": "주택 위기가 임계점에 이르렀다.",
+      "sentence_no": 5
+    },
+    {
+      "phrase": "open-door policy",
+      "category": "wordplay",
+      "meaning_ko": "문호 개방 정책, 누구나 드나들 수 있는 방침",
+      "explanation_ko": "보통은 직원이 언제든 상사를 찾아가 이야기할 수 있는 회사 방침이나 개방 정책을 뜻합니다. 여기서는 우리의 문이 실제로 열려 있어 불가사리가 마음대로 나갈 수 있다는 것을 재치 있게 표현했습니다.",
+      "example_en": "My boss has an open-door policy, so feel free to drop by.",
+      "example_ko": "우리 상사는 언제든 찾아와도 된다는 주의니까 편하게 들르세요.",
+      "sentence_no": 7
+    },
+    {
+      "phrase": "all but",
+      "category": "idiom",
+      "meaning_ko": "거의 ~하다, ~한 것이나 다름없다",
+      "explanation_ko": "동사나 형용사 앞에서는 'almost'의 뜻입니다. 'all but vanished'는 '사라진 것만 빼고'가 아니라 '거의 사라졌다'입니다. 단, 'all but one'처럼 명사나 수 앞에서는 '~을 제외한 전부'라는 뜻입니다.",
+      "example_en": "The deal is all but done.",
+      "example_ko": "그 계약은 거의 성사된 거나 다름없다.",
+      "sentence_no": 14
+    },
+    {
+      "phrase": "wipe out",
+      "category": "phrasal_verb",
+      "meaning_ko": "전멸시키다, 완전히 없애다",
+      "explanation_ko": "질병, 재해, 전쟁 등이 무언가를 싹 없애 버릴 때 씁니다. 뉴스에서 매우 자주 나오며, 돈이나 저축이 전부 날아갔을 때도 씁니다.",
+      "example_en": "The medical bills wiped out their savings.",
+      "example_ko": "병원비 때문에 그들은 저축한 돈을 모두 날렸다.",
+      "sentence_no": 15
+    },
+    {
+      "phrase": "billion with a B",
+      "category": "colloquial",
+      "meaning_ko": "(million이 아니라) 진짜 billion, 무려 십억 단위",
+      "explanation_ko": "million과 billion은 발음이 비슷해서 'B로 시작하는 billion'이라고 짚어 주는 말입니다. 잘못 들은 게 아니라 정말 그렇게 큰 숫자라고 강조하는 효과가 있습니다.",
+      "example_en": "The company lost $2 billion. That's billion with a B.",
+      "example_ko": "그 회사는 20억 달러를 잃었어요. 백만이 아니라 무려 십억 단위로요.",
+      "sentence_no": 16
+    },
+    {
+      "phrase": "the redwoods of the sea",
+      "category": "metaphor",
+      "meaning_ko": "바다의 레드우드(거대한 나무숲)",
+      "explanation_ko": "레드우드는 캘리포니아 해안에서 자라는, 세계에서 가장 키가 큰 나무입니다. 켈프가 그만큼 높이 자라고 지역을 상징하는 존재라는 비유입니다. 'the A of B' 형태의 비유는 뉴스에 자주 쓰입니다.",
+      "example_en": "Coral reefs are often called the rainforests of the sea.",
+      "example_ko": "산호초는 흔히 바다의 열대우림이라고 불린다.",
+      "sentence_no": 19
+    },
+    {
+      "phrase": "halo of fear",
+      "category": "metaphor",
+      "meaning_ko": "공포의 후광, 포식자 주변에 생기는 공포 영역",
+      "explanation_ko": "halo는 성인의 머리 주위에 둥글게 그려지는 후광입니다. 불가사리가 있기만 해도 주변의 성게가 겁을 먹고 덜 먹게 되는 둥근 영역을 비유한 말입니다. 일상 관용구는 아닙니다.",
+      "example_en": "The predator creates a halo of fear around itself.",
+      "example_ko": "그 포식자는 자기 주변에 공포의 영역을 만들어 낸다.",
+      "sentence_no": 25
+    },
+    {
+      "phrase": "take off",
+      "category": "phrasal_verb",
+      "meaning_ko": "급히 떠나다, 달아나다",
+      "explanation_ko": "비행기의 '이륙하다'로 익숙하지만, 구어에서는 사람이나 동물이 갑자기 자리를 뜬다는 뜻으로도 많이 씁니다. 'I gotta take off.'는 '나 이제 가 봐야 해'입니다.",
+      "example_en": "The cat took off when it heard the vacuum.",
+      "example_ko": "고양이는 청소기 소리를 듣자 후다닥 달아났다.",
+      "sentence_no": 26
+    },
+    {
+      "phrase": "real quick",
+      "category": "colloquial",
+      "meaning_ko": "잠깐만, 얼른",
+      "explanation_ko": "문법적으로는 'really quickly'가 맞지만 미국 구어에서는 'real quick'을 아주 흔하게 씁니다. 부탁을 가볍게 들리게 해 줍니다. 격식 있는 글에서는 피하세요.",
+      "example_en": "Can I ask you something real quick?",
+      "example_ko": "잠깐 뭐 하나 물어봐도 돼요?",
+      "sentence_no": 31
+    },
+    {
+      "phrase": "a goner",
+      "category": "slang",
+      "meaning_ko": "끝장난 사람이나 것, 가망 없는 존재",
+      "explanation_ko": "곧 죽거나 망할 것이 확실한 대상을 가리키는 비격식 표현입니다. 욕은 아니며 농담조로 자주 씁니다. 다만 실제로 위독한 사람에게 쓰면 매우 무례합니다.",
+      "example_en": "I dropped my phone in the lake. It's a goner.",
+      "example_ko": "휴대폰을 호수에 빠뜨렸어. 이제 끝났지 뭐.",
+      "sentence_no": 33
+    },
+    {
+      "phrase": "funnel A to B",
+      "category": "metaphor",
+      "meaning_ko": "A를 B로 몰아 보내다, 집중시켜 옮기다",
+      "explanation_ko": "funnel은 '깔때기'입니다. 깔때기로 붓듯 한곳으로 보낸다는 뜻의 동사로 씁니다. 뉴스에서는 자금을 어딘가로 흘려보낸다는 뜻으로도 자주 나옵니다.",
+      "example_en": "They funneled money to a secret account.",
+      "example_ko": "그들은 비밀 계좌로 돈을 빼돌렸다.",
+      "sentence_no": 33
+    }
+  ],
+  "pronunciation_tips": [
+    {
+      "phrase": "want to (demonstrate)",
+      "sounds_like": "wanna",
+      "tip_ko": "구어에서는 t가 사라져 '워너'처럼 이어집니다. 'You want to'도 '유 워너'로 한 번에 붙여 말해 보세요."
+    },
+    {
+      "phrase": "kind of go",
+      "sounds_like": "kinda go",
+      "tip_ko": "of의 v 소리가 떨어져 '카인더'처럼 들립니다. 별 뜻 없이 말을 부드럽게 하는 표현이므로 약하고 빠르게 지나가세요."
+    },
+    {
+      "phrase": "wiped out",
+      "sounds_like": "wipe-tout",
+      "tip_ko": "wiped의 -ed는 t 소리이고, 뒤의 out과 이어져 '와입타웃'처럼 들립니다. 강세는 out에 둡니다."
+    },
+    {
+      "phrase": "all but vanish",
+      "sounds_like": "all buh(t) vanish",
+      "tip_ko": "but의 t는 터뜨리지 않고 숨을 살짝 막았다가 바로 vanish로 넘어갑니다. vanish는 윗니를 아랫입술에 대고 v를 분명히 내세요."
+    },
+    {
+      "phrase": "a lot of these",
+      "sounds_like": "a lodda these",
+      "tip_ko": "lot의 t가 모음 사이에서 부드러운 r에 가깝게 변하고 of는 약해져 '얼라러 디즈'처럼 들립니다."
+    },
+    {
+      "phrase": "That urchin's a goner",
+      "sounds_like": "that urchin-za goner",
+      "tip_ko": "urchin's의 z 소리가 a와 이어져 '어친저 고너'처럼 들립니다. 강세는 URchin과 GOner에 두세요."
+    }
+  ],
+  "createdAt": "2026-12-23T02:04:01.194Z"
+}
